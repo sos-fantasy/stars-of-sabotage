@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Raiders 16, Browns 13 (week 12)",
+ "description": "The Raiders will want a word with Fernando Mendoza about 6 sacks, 4 incompletions and 8 carries. Top 7 saboteurs from Raiders 16, Browns 13 (week 12). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Raiders 16, Browns 13 (week 12), with Sabotage points: 1. Fernando Mendoza LV 46; 2. Deshaun Watson CLE 45; T-3. Ashton Jeanty LV 21; T-3. Browns defense CLE 21; 5. Malachi Corley CLE 17; 6. Quinshon Judkins CLE 16; 7. Raiders defense LV 14."
+}

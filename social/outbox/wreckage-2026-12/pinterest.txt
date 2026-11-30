@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from the 9 Sunday afternoon games of week 12",
+ "description": "The Chargers will want a word with DJ Uiagalelei about 4 fumbles (2 lost), 19 incompletions, 1 interception, 2 sacks and 5 carries. Top 7 saboteurs from the 9 Sunday afternoon games of week 12. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from the 9 Sunday afternoon games of week 12, with Sabotage points: 1. DJ Uiagalelei LAC 111; 2. C.J. Stroud HOU 84; 3. Sam Darnold SEA 83; 4. Michael Penix Jr. ATL 82; 5. Kyle McCord MIA 72; 6. Josh Johnson ARI 67; 7. Tyler Shough NO 60."
+}
