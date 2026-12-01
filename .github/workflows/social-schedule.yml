@@ -51,6 +51,8 @@ jobs:
             data/scores-*.json
             data/defense-*.json
             data/games-*.json
+            data/depth.json
+            data/records.json
             assets/social
           sparse-checkout-cone-mode: false
 

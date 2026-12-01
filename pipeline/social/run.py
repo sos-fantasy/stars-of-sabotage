@@ -111,8 +111,10 @@ def write_outbox(card: dict, mode: str) -> Path:
 def team_charts(cfg: dict, depth: dict | None) -> dict | None:
     """Rotation settings for the nightly team charts, or None when they cannot run."""
     start = cfg.get("team_charts_start")
-    if not depth or not start or cfg["mode"].get("team", "off") == "off":
+    if cfg["mode"].get("team", "off") == "off" or not start:
         return None
+    if not depth:  # team charts are on but the data is missing: fail loudly, never skip quietly
+        raise SystemExit("team charts are on but depth.json is missing from the data folder")
     from datetime import date
     return {"start": date.fromisoformat(str(start)), "order": team_chart.rotation(depth["teams"])}
 
