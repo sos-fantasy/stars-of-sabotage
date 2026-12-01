@@ -29,6 +29,7 @@ import card_html  # noqa: E402
 import post_times as schedule  # noqa: E402
 import awards  # noqa: E402
 import dream  # noqa: E402
+import leaders  # noqa: E402
 import team_chart  # noqa: E402
 import top7  # noqa: E402
 
@@ -57,6 +58,8 @@ def done_ids() -> set[str]:
 
 
 def build_card(slot: dict, data: dict, season: int) -> dict:
+    if slot["type"] == "leaders":
+        return leaders.build(data, season, slot["week"], slot["which"])
     if slot["type"] == "dream":
         return dream.build(data, season, slot["week"])
     if slot["type"] == "award":
@@ -75,7 +78,7 @@ def write_outbox(card: dict, mode: str) -> Path:
     d = OUTBOX / card["id"]
     d.mkdir(parents=True, exist_ok=True)
     team, award = card["type"] == "team", card["type"] == "award"
-    mod = {"team": team_chart, "award": awards, "dream": dream}.get(card["type"])
+    mod = {"team": team_chart, "award": awards, "dream": dream, "leaders": leaders}.get(card["type"])
     html = mod.card_html if mod else card_html.top_card
     trim = render_fit(lambda t: html(card, t), d / "card.jpg")
     caps = mod.captions(card) if mod else top7.captions(card)
@@ -89,6 +92,8 @@ def write_outbox(card: dict, mode: str) -> Path:
                  [{"stat": r[0], "n": r[1], "each": r[2], "pts": r[3]} for r in card["rows"]] if award else
                  [{"slot": r["slot"], "names": [x["name"] for x in r["picks"]], "pts": r["pts"]} for r in card["rows"]]
                  if card["type"] == "dream" else
+                 [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]]
+                 if card["type"] == "leaders" else
                  [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]]),
     }
     (d / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")
@@ -114,7 +119,8 @@ def cmd_build(a) -> int:
     data["depth"] = team_chart.load_depth(Path(a.data)) if depth_file.exists() else None
     all_slots = schedule.slots(data["games"], season, team_charts(cfg, data["depth"]),
                                awards_on=cfg["mode"].get("award", "off") != "off",
-                               dream_on=cfg["mode"].get("dream", "off") != "off")
+                               dream_on=cfg["mode"].get("dream", "off") != "off",
+                               leaders_on=cfg["mode"].get("leaders", "off") != "off")
     todo = [s for s in all_slots if s["id"] == a.card] if a.card else schedule.due(all_slots, now, done_ids())
     todo = [t for t in todo if cfg["mode"].get(t["type"], "off") != "off"]
     print(f"{now.isoformat(timespec='minutes')}: {len(todo)} card(s) due: {', '.join(t['id'] for t in todo) or 'none'}")

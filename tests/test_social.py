@@ -368,3 +368,26 @@ def test_dream_wreck_due_wednesday_noon():
     import dream
     games = [{"week": 12, "gameday": "2026-11-30", "gametime": "20:15"}]
     assert dream.slot(games, 2026)[0]["due"] == datetime(2026, 12, 2, 12, tzinfo=ET)
+
+
+def test_leaderboard_totals_rotation_and_times():
+    import leaders
+    d = {"scores": [], "defense": [], "meta": {"weeks": []},
+         "games": [{"game_id": "g", "week": w, "gameday": day, "gametime": "20:15", "home_team": "A", "away_team": "B",
+                    "home_score": 1, "away_score": 0} for w, day in ((1, "2026-09-14"), (2, "2026-09-21"))]}
+    # Season totals: player a 30 + 25 = 55 over two weeks; week 3 is ignored.
+    for pid, wk, inc in [("a", 1, 15), ("a", 2, 10), ("a", 3, 50), ("b", 1, 20), ("c", 2, 12), ("d", 1, 11),
+                         ("e", 2, 9), ("f", 1, 8)]:
+        d["scores"].append(row(player_id=pid, player_display_name=pid.upper(), week=wk, n_incomplete=inc,
+                               pts_incomplete=inc * 2, sabotage_pts=inc * 2))
+    cat = next(c for c in leaders.CATEGORIES if c[0] == "incompletions")
+    got = {x["name"]: x["pts"] for x in leaders.totals(d, 2, cat)}
+    assert got == {"A": 25, "B": 20, "C": 12, "D": 11, "E": 9, "F": 8}
+    pts = next(c for c in leaders.CATEGORIES if c[0] == "saboteurs")
+    assert {x["name"]: x["pts"] for x in leaders.totals(d, 2, pts)}["A"] == 50
+    # Rotation: Tuesday and Saturday take consecutive categories and never repeat within a week.
+    assert leaders.category(1, "tue")[0] == "saboteurs" and leaders.category(1, "sat")[0] == "incompletions"
+    assert leaders.category(2, "tue")[0] == "rb"
+    due = {s["id"]: s["due"] for s in leaders.slots(d["games"], 2026)}
+    assert due["leaders-tue-2026-01"] == datetime(2026, 9, 15, 12, tzinfo=ET)   # Tuesday noon
+    assert due["leaders-sat-2026-01"] == datetime(2026, 9, 19, 13, tzinfo=ET)   # Saturday 1 PM

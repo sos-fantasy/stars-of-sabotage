@@ -11,6 +11,8 @@ Team charts (nightly): 5 PM running backs, 7 PM wide receivers, 9 PM tight ends,
 night in nickname order from the start date, every day from the start date through the day
 after the last scheduled game.
 
+Leaderboards: Tuesday noon and Saturday 1 PM, one category each, rotating.
+
 The Dream Wreck: Wednesday noon, two days after the week's last game.
 
 Award cards: Tuesday 1 PM (Saboteur), Wednesday 9 AM (Best Non-QB) and 1 PM (Butterfingers),
@@ -35,7 +37,7 @@ def _at(d: date, hour: int) -> datetime:
 
 
 def slots(games: list[dict], season: int, teams: dict | None = None, awards_on: bool = False,
-          dream_on: bool = False) -> list[dict]:
+          dream_on: bool = False, leaders_on: bool = False) -> list[dict]:
     out, taken = [], {}
     standalone = sorted((g for g in games if not is_sunday_afternoon(g)),
                         key=lambda g: (g["gameday"], g.get("gametime") or ""))
@@ -55,6 +57,9 @@ def slots(games: list[dict], season: int, teams: dict | None = None, awards_on: 
     for week, sunday in sundays.items():
         out.append({"id": f"wreckage-{season}-{week:02d}", "type": "wreckage", "week": week,
                     "due": _at(date.fromisoformat(sunday) + timedelta(days=1), 9)})
+    if leaders_on:
+        from leaders import slots as leader_slots
+        out += leader_slots(games, season)
     if dream_on:
         from dream import slot as dream_slots
         out += dream_slots(games, season)
