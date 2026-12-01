@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_12_CAR_TB",
+ "type": "game",
+ "season": 2026,
+ "week": 12,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-01T14:00:53+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Baker Mayfield",
+   "team": "TB",
+   "pts": 82
+  },
+  {
+   "rank": "2",
+   "name": "Buccaneers defense",
+   "team": "TB",
+   "pts": 42
+  },
+  {
+   "rank": "3",
+   "name": "Chuba Hubbard",
+   "team": "CAR",
+   "pts": 33
+  },
+  {
+   "rank": "T-4",
+   "name": "Bucky Irving",
+   "team": "TB",
+   "pts": 26
+  },
+  {
+   "rank": "T-4",
+   "name": "Chase McLaughlin",
+   "team": "TB",
+   "pts": 26
+  },
+  {
+   "rank": "6",
+   "name": "Bryce Young",
+   "team": "CAR",
+   "pts": 24
+  },
+  {
+   "rank": "7",
+   "name": "Panthers defense",
+   "team": "CAR",
+   "pts": 21
+  }
+ ]
+}

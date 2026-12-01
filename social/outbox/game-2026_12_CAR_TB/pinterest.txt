@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Panthers 38, Buccaneers 20 (week 12)",
+ "description": "Baker Mayfield led the wreckage with 15 incompletions, 6 sacks, 2 interceptions and 2 carries. Top 7 saboteurs from Panthers 38, Buccaneers 20 (week 12). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Panthers 38, Buccaneers 20 (week 12), with Sabotage points: 1. Baker Mayfield TB 82; 2. Buccaneers defense TB 42; 3. Chuba Hubbard CAR 33; T-4. Bucky Irving TB 26; T-4. Chase McLaughlin TB 26; 6. Bryce Young CAR 24; 7. Panthers defense CAR 21."
+}
