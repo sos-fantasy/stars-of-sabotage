@@ -336,3 +336,35 @@ def test_award_skips_and_schedule():
     assert due["award-butterfingers-2026-11"] == datetime(2026, 11, 25, 13, tzinfo=ET)
     assert due["award-kicker-2026-11"] == datetime(2026, 11, 26, 9, tzinfo=ET)
     assert due["award-defense-2026-11"] == datetime(2026, 11, 26, 13, tzinfo=ET)
+
+
+def test_dream_wreck_lineup_hand_checked():
+    import dream
+
+    def P(i, pos, pts, team="AAA"):
+        return {"id": i, "name": i, "team": team, "pos": pos, "pts": pts}
+    players = [P("Q1", "QB", 98), P("Q2", "QB", 96), P("Q3", "QB", 30),
+               P("R1", "RB", 38), P("R2", "RB", 37), P("R3", "RB", 34), P("R4", "RB", 20),
+               P("W1", "WR", 32), P("W2", "WR", 24), P("W3", "WR", 24, "BBB"), P("T1", "TE", 19), P("T2", "TE", 5),
+               P("K1", "K", 24, "IND"), P("K2", "K", 24, "MIN")]
+    defs = [{"name": "Titans", "team": "TEN", "pts": 42, "points_allowed": 51},
+            {"name": "Jets", "team": "NYJ", "pts": 42, "points_allowed": 38}]
+    rows = dream.lineup(players, defs)
+    got = [(r["slot"], [p["name"] for p in r["picks"]], r["pts"]) for r in rows]
+    assert got == [
+        ("QB", ["Q1"], 98), ("RB", ["R1"], 38), ("RB", ["R2"], 37), ("WR", ["W1"], 32),
+        ("WR", ["W2", "W3"], 24),              # tie for WR2: both shown
+        ("TE", ["T1"], 19),
+        ("FLEX", ["R3"], 34),                   # filled before SUPERFLEX: best remaining W/R/T
+        ("SUPERFLEX", ["Q2"], 96),              # best remaining Q/W/R/T
+        ("K", ["K1", "K2"], 24),                # tie: both shown
+        ("DEF", ["Titans"], 42),                # tie: more points allowed (51 over 38)
+    ]
+    # 98+38+37+32+24+19+34+96+24+42 = 444
+    assert sum(r[2] for r in got) == 444
+
+
+def test_dream_wreck_due_wednesday_noon():
+    import dream
+    games = [{"week": 12, "gameday": "2026-11-30", "gametime": "20:15"}]
+    assert dream.slot(games, 2026)[0]["due"] == datetime(2026, 12, 2, 12, tzinfo=ET)

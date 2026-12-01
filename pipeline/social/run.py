@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import card_html  # noqa: E402
 import post_times as schedule  # noqa: E402
 import awards  # noqa: E402
+import dream  # noqa: E402
 import team_chart  # noqa: E402
 import top7  # noqa: E402
 
@@ -56,6 +57,8 @@ def done_ids() -> set[str]:
 
 
 def build_card(slot: dict, data: dict, season: int) -> dict:
+    if slot["type"] == "dream":
+        return dream.build(data, season, slot["week"])
     if slot["type"] == "award":
         return awards.build(data, season, slot["week"], slot["award"])
     if slot["type"] == "team":
@@ -72,9 +75,10 @@ def write_outbox(card: dict, mode: str) -> Path:
     d = OUTBOX / card["id"]
     d.mkdir(parents=True, exist_ok=True)
     team, award = card["type"] == "team", card["type"] == "award"
-    html = team_chart.card_html if team else awards.card_html if award else card_html.top_card
+    mod = {"team": team_chart, "award": awards, "dream": dream}.get(card["type"])
+    html = mod.card_html if mod else card_html.top_card
     trim = render_fit(lambda t: html(card, t), d / "card.jpg")
-    caps = team_chart.captions(card) if team else awards.captions(card) if award else top7.captions(card)
+    caps = mod.captions(card) if mod else top7.captions(card)
     for platform, text in caps.items():
         (d / f"{platform}.txt").write_text(text + "\n", encoding="utf-8")
     meta = {
@@ -83,6 +87,8 @@ def write_outbox(card: dict, mode: str) -> Path:
         "built": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "rows": ([{"name": r["name"], "vals": r["vals"], "total": r["total"]} for r in card["rows"]] if team else
                  [{"stat": r[0], "n": r[1], "each": r[2], "pts": r[3]} for r in card["rows"]] if award else
+                 [{"slot": r["slot"], "names": [x["name"] for x in r["picks"]], "pts": r["pts"]} for r in card["rows"]]
+                 if card["type"] == "dream" else
                  [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]]),
     }
     (d / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")
@@ -107,7 +113,8 @@ def cmd_build(a) -> int:
     depth_file = Path(a.data) / "depth.json"
     data["depth"] = team_chart.load_depth(Path(a.data)) if depth_file.exists() else None
     all_slots = schedule.slots(data["games"], season, team_charts(cfg, data["depth"]),
-                               awards_on=cfg["mode"].get("award", "off") != "off")
+                               awards_on=cfg["mode"].get("award", "off") != "off",
+                               dream_on=cfg["mode"].get("dream", "off") != "off")
     todo = [s for s in all_slots if s["id"] == a.card] if a.card else schedule.due(all_slots, now, done_ids())
     todo = [t for t in todo if cfg["mode"].get(t["type"], "off") != "off"]
     print(f"{now.isoformat(timespec='minutes')}: {len(todo)} card(s) due: {', '.join(t['id'] for t in todo) or 'none'}")
