@@ -1,0 +1,6 @@
+{
+ "title": "49ers running back carries by week 2026, Christian McCaffrey 140 carries",
+ "description": "Christian McCaffrey leads the 49ers running backs with 140 carries in 11 games. He had 13 carries in week 12, the team's last game. 49ers running backs, rushing attempts by week, 2026 season. Bye: week 8. 49ers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=SF",
+ "alt_text": "Line chart of 49ers running backs rushing attempts by week. Christian McCaffrey: 140 total, week 1 10, week 2 10, week 3 15, week 4 15, week 5 11, week 6 16, week 7 7, week 9 18, week 10 13, week 11 12, week 12 13; Kaelon Black: 88 total, week 1 14, week 2 7, week 3 4, week 4 6, week 5 6, week 6 8, week 7 12, week 9 11, week 10 11, week 11 6, week 12 3; Jordan James: 10 total, week 1 0, week 2 4, week 3 0, week 4 0, week 5 0, week 6 0, week 7 1, week 9 3, week 10 0, week 11 2, week 12 0."
+}
