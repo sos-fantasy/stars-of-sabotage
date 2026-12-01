@@ -1,0 +1,6 @@
+{
+ "title": "DJ Uiagalelei, Saboteur of the Week for week 12 of 2026",
+ "description": "Film study this week will be short and painful, and DJ Uiagalelei is the whole syllabus. 19 incompletions, 2 sacks, 1 interception, 4 fumbles (2 lost), and 5 carries. 111 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=12&to=12",
+ "alt_text": "Stars of Sabotage Saboteur of the Week card for week 12: DJ Uiagalelei, LAC. Incompletions 19, 38 points; Interception 1, 10 points; Sacks taken 2, 10 points; Fumbles 4, 28 points; Fumbles lost 2, 20 points; Carries 5, 5 points. Total 111 sabotage points."
+}
