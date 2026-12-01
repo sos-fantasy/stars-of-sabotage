@@ -391,3 +391,35 @@ def test_leaderboard_totals_rotation_and_times():
     due = {s["id"]: s["due"] for s in leaders.slots(d["games"], 2026)}
     assert due["leaders-tue-2026-01"] == datetime(2026, 9, 15, 12, tzinfo=ET)   # Tuesday noon
     assert due["leaders-sat-2026-01"] == datetime(2026, 9, 19, 13, tzinfo=ET)   # Saturday 1 PM
+
+
+def test_comparison_pair_is_stable_and_never_repeats():
+    import compare
+    top10 = [{"id": f"p{i}", "rank": i + 1, "name": f"P{i}"} for i in range(10)]
+    a, b = compare.choose(top10, "2026-9-QB", set())
+    again = compare.choose(top10, "2026-9-QB", set())
+    assert (a["id"], b["id"]) == (again[0]["id"], again[1]["id"])        # same pair on a re-run
+    assert a["rank"] < b["rank"]                                          # higher-ranked player on the left
+    other = compare.choose(top10, "2026-9-QB", {frozenset((a["id"], b["id"]))})
+    assert {other[0]["id"], other[1]["id"]} != {a["id"], b["id"]}         # a used pair is skipped
+    used = {frozenset(p) for p in __import__("itertools").combinations([x["id"] for x in top10], 2)}
+    with pytest.raises(top7.CardError):
+        compare.choose(top10, "2026-9-QB", used)
+    games = [{"week": 12, "gameday": "2026-11-30"}]
+    assert compare.slots(games, 2026)[0]["due"] == datetime(2026, 12, 6, 9, tzinfo=ET)  # Sunday 9 AM
+
+
+def test_comparison_season_lines_hand_checked():
+    import compare
+    d = {"scores": [
+        # Willis-like: week 1 10 inc (20) + 3 sacks (15) = 35; week 2 5 inc (10) + 1 fumble lost (7+10) = 27.
+        row(player_id="w", player_display_name="W", position="QB", week=1, n_incomplete=10, pts_incomplete=20,
+            n_sacks=3, pts_sacks=15, sabotage_pts=35),
+        row(player_id="w", player_display_name="W", position="QB", week=2, n_incomplete=5, pts_incomplete=10,
+            n_fumbles=1, pts_fumble=7, n_fumbles_lost=1, pts_fumble_lost=10, sabotage_pts=27),
+        row(player_id="r", player_display_name="R", position="QB", week=1, n_incomplete=20, pts_incomplete=40,
+            sabotage_pts=40)]}
+    lines = {x["name"]: x for x in compare.season_lines(d, 2, "QB")}
+    w = lines["W"]
+    assert (w["pts"], w["games"], w["n_incomplete"], w["n_sacks"], w["n_fumbles_lost"], w["rank"]) == (62, 2, 15, 3, 1, 1)
+    assert lines["R"]["rank"] == 2

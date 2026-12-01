@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import card_html  # noqa: E402
 import post_times as schedule  # noqa: E402
 import awards  # noqa: E402
+import compare  # noqa: E402
 import dream  # noqa: E402
 import leaders  # noqa: E402
 import team_chart  # noqa: E402
@@ -58,6 +59,8 @@ def done_ids() -> set[str]:
 
 
 def build_card(slot: dict, data: dict, season: int) -> dict:
+    if slot["type"] == "compare":
+        return compare.build(data, season, slot["week"])
     if slot["type"] == "leaders":
         return leaders.build(data, season, slot["week"], slot["which"])
     if slot["type"] == "dream":
@@ -78,7 +81,8 @@ def write_outbox(card: dict, mode: str) -> Path:
     d = OUTBOX / card["id"]
     d.mkdir(parents=True, exist_ok=True)
     team, award = card["type"] == "team", card["type"] == "award"
-    mod = {"team": team_chart, "award": awards, "dream": dream, "leaders": leaders}.get(card["type"])
+    mod = {"team": team_chart, "award": awards, "dream": dream, "leaders": leaders,
+           "compare": compare}.get(card["type"])
     html = mod.card_html if mod else card_html.top_card
     trim = render_fit(lambda t: html(card, t), d / "card.jpg")
     caps = mod.captions(card) if mod else top7.captions(card)
@@ -94,8 +98,12 @@ def write_outbox(card: dict, mode: str) -> Path:
                  if card["type"] == "dream" else
                  [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]]
                  if card["type"] == "leaders" else
+                 [{"name": p["name"], "team": p["team"], "pts": p["pts"]} for p in (card["a"], card["b"])]
+                 if card["type"] == "compare" else
                  [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]]),
     }
+    if card.get("pair"):
+        meta["pair"] = card["pair"]  # comparison cards: lets later weeks skip a pair already used
     (d / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")
     return d
 
@@ -120,7 +128,8 @@ def cmd_build(a) -> int:
     all_slots = schedule.slots(data["games"], season, team_charts(cfg, data["depth"]),
                                awards_on=cfg["mode"].get("award", "off") != "off",
                                dream_on=cfg["mode"].get("dream", "off") != "off",
-                               leaders_on=cfg["mode"].get("leaders", "off") != "off")
+                               leaders_on=cfg["mode"].get("leaders", "off") != "off",
+                               compare_on=cfg["mode"].get("compare", "off") != "off")
     todo = [s for s in all_slots if s["id"] == a.card] if a.card else schedule.due(all_slots, now, done_ids())
     todo = [t for t in todo if cfg["mode"].get(t["type"], "off") != "off"]
     print(f"{now.isoformat(timespec='minutes')}: {len(todo)} card(s) due: {', '.join(t['id'] for t in todo) or 'none'}")

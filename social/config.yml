@@ -10,6 +10,7 @@ mode:
   game: live
   wreckage: live
   team: live   # nightly depth chart usage cards (owner, December 1, 2026)
+  compare: live  # two top-10 players head to head, Sunday 9 AM (owner, December 1, 2026)
   leaders: live  # season leaderboards, Tuesday noon and Saturday 1 PM (owner, December 1, 2026)
   dream: live  # The Dream Wreck, Wednesday noon (owner, December 1, 2026)
   award: live  # Saboteur, Best Non-QB, Butterfingers, Kicker, Defense of the week (owner, December 1, 2026)
