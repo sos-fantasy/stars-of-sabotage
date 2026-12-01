@@ -423,3 +423,49 @@ def test_comparison_season_lines_hand_checked():
     w = lines["W"]
     assert (w["pts"], w["games"], w["n_incomplete"], w["n_sacks"], w["n_fumbles_lost"], w["rank"]) == (62, 2, 15, 3, 1, 1)
     assert lines["R"]["rank"] == 2
+
+
+def _records():
+    rec = lambda v, name: {"scope": "game", "value": v, "unit": "points", "tied": 1, "text": f"{name} line.",
+                           "holders": [{"name": name, "team": "DET", "season": 2017, "week": 6, "opp": "NO", "games": None}]}
+    return {"stats": [
+        {"stat": "sabotage_pts", "label": "Total Sabotage points", "records": [rec(187, "Matthew Stafford"),
+                                                                                {**rec(1367, "Jameis Winston"), "scope": "season"}]},
+        {"stat": "n_ints", "label": "Interceptions thrown", "records": [rec(7, "Ty Detmer"),
+                                                                        {**rec(30, "Jameis Winston"), "scope": "season"}]}],
+        "alerts": []}
+
+
+def test_superstar_rotation_and_record_takeover():
+    import superstar
+    r = _records()
+    assert [superstar.pick(r, w)[1]["value"] for w in (1, 2, 3, 4, 5)] == [187, 1367, 7, 30, 187]  # one a week, wraps
+    r["alerts"] = [{"week": 4, "stat": "sabotage_pts", "scope": "season", "title": "Record broken", "text": "New!"}]
+    s, rec, alert = superstar.pick(r, 4)
+    assert rec["value"] == 1367 and alert["text"] == "New!"   # a record broken that week takes the slot
+    assert superstar.pick(r, 3)[2] is None                    # other weeks keep the rotation
+
+
+def test_superstar_chips_add_up(tmp_path):
+    import json as _j
+    import superstar
+    cols = ["player_id", "player_display_name", "position", "team", "opponent_team", "week", "n_incomplete", "n_sacks",
+            "n_carries", "n_receptions", "n_targets", "n_fumbles", "n_fumbles_lost", "n_ints", "n_pick_sixes",
+            "n_fg_missed", "n_pat_missed", "pts_incomplete", "pts_sacks", "pts_carries", "pts_receptions", "pts_fumble",
+            "pts_fumble_lost", "pts_int", "pts_pick_six", "pts_kicking", "sabotage_pts"]
+    # Stafford 2017 week 6: 27 inc x2 = 54, 3 INT x10 = 30, 2 pick sixes +21 = 42, 5 sacks x5 = 25,
+    # 2 fumbles x7 = 14, 2 lost +10 = 20, 2 carries = 2. Total 187. Kevin Hogan that week: 117.
+    staff = {"player_id": "s", "player_display_name": "Matthew Stafford", "position": "QB", "team": "DET",
+             "opponent_team": "NO", "week": 6, "n_incomplete": 27, "n_sacks": 5, "n_carries": 2, "n_receptions": 0,
+             "n_targets": 0, "n_fumbles": 2, "n_fumbles_lost": 2, "n_ints": 3, "n_pick_sixes": 2, "n_fg_missed": 0,
+             "n_pat_missed": 0, "pts_incomplete": 54, "pts_sacks": 25, "pts_carries": 2, "pts_receptions": 0,
+             "pts_fumble": 14, "pts_fumble_lost": 20, "pts_int": 30, "pts_pick_six": 42, "pts_kicking": 0,
+             "sabotage_pts": 187}
+    hogan = {**{c: 0 for c in cols}, "player_id": "h", "player_display_name": "Kevin Hogan", "position": "QB",
+             "team": "CLE", "opponent_team": "HOU", "week": 6, "n_incomplete": 50, "pts_incomplete": 100,
+             "n_carries": 17, "pts_carries": 17, "sabotage_pts": 117}
+    (tmp_path / "scores-2017.json").write_text(_j.dumps({"cols": cols, "rows": [[r[c] for c in cols] for r in (staff, hogan)]}))
+    stat, rec = _records()["stats"][0], _records()["stats"][0]["records"][0]
+    chips, fact = superstar._chips(tmp_path, stat, rec, rec["holders"][0])
+    assert sum(c[2] for c in chips) == 187
+    assert fact == "Stafford finished 70 ahead of Kevin Hogan (117), the next best that week."

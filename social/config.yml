@@ -10,6 +10,7 @@ mode:
   game: live
   wreckage: live
   team: live   # nightly depth chart usage cards (owner, December 1, 2026)
+  superstar: live  # one all-time record a week, Saturday 9 AM, 1080 x 1080 (owner, December 1, 2026)
   compare: live  # two top-10 players head to head, Sunday 9 AM (owner, December 1, 2026)
   leaders: live  # season leaderboards, Tuesday noon and Saturday 1 PM (owner, December 1, 2026)
   dream: live  # The Dream Wreck, Wednesday noon (owner, December 1, 2026)
