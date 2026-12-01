@@ -98,16 +98,31 @@ def _chips(data_dir: Path, stat: dict, rec: dict, h: dict) -> tuple[list[tuple],
     return chips, fact
 
 
+def _solo(r: dict) -> bool:
+    return r["tied"] == 1 and len(r["holders"]) == 1
+
+
 def pick(rec: dict, week: int) -> tuple[dict, dict, dict | None]:
-    """(stat, record, alert). A record broken or tied this week wins the slot."""
+    """(stat, record, alert). A record broken outright this week wins the slot. Tied records
+    are skipped, in the rotation and as alerts (owner, December 1, 2026)."""
     for a in rec.get("alerts") or []:
-        if a.get("week") == week:
+        if a.get("week") == week and a.get("kind") == "broken":
             for s, r in _records(rec):
-                if s["stat"] == a["stat"] and r["scope"] == a["scope"]:
+                if s["stat"] == a["stat"] and r["scope"] == a["scope"] and _solo(r):
                     return s, r, a
-    allr = _records(rec)
+    allr = [(s, r) for s, r in _records(rec) if _solo(r)]
+    if not allr:
+        raise CardError("no single-holder records")
     s, r = allr[(week - 1) % len(allr)]
     return s, r, None
+
+
+WHAT = {  # the large headline above the number: "MOST <what> IN A GAME/SEASON"
+    "sabotage_pts": "SABOTAGE POINTS", "n_incomplete": "INCOMPLETE PASSES", "n_sacks": "SACKS TAKEN",
+    "n_ints": "INTERCEPTIONS THROWN", "n_pick_sixes": "PICK SIXES THROWN", "n_fumbles": "FUMBLES",
+    "n_fumbles_lost": "FUMBLES LOST", "n_fg_missed": "MISSED FIELD GOALS", "n_pat_missed": "MISSED EXTRA POINTS",
+    "points_allowed": "POINTS ALLOWED BY A DEFENSE", "n_carries": "CARRIES", "n_receptions": "CATCHES",
+}
 
 
 def build(data: dict, season: int, week: int) -> dict:
@@ -133,6 +148,7 @@ def build(data: dict, season: int, week: int) -> dict:
         eyebrow = f"SUPER STARS · {alert['title'].upper()}"
     return {"id": f"superstar-{season}-{week:02d}", "type": "superstar", "season": season, "week": week,
             "status": "final", "stat": s["stat"], "label": s["label"], "scope": r["scope"], "scope_word": scope_word,
+            "what": f"MOST {WHAT[s['stat']]} IN A {'GAME' if r['scope'] == 'game' else 'SEASON'}",
             "value": r["value"], "unit": r["unit"], "name": h["name"] if single else f"{r['tied']} share it",
             "holders": holders, "single": single, "ctx": ctx if single else f"{s['label'].upper()} · {r['value']:,} {r['unit'].upper()}",
             "chips": chips, "text": alert["text"] if alert else r["text"], "fact": fact, "eyebrow": eyebrow,
@@ -165,7 +181,7 @@ def captions(card: dict) -> dict:
 
 
 def card_html(card: dict, trim: int = 0) -> str:
-    from card_html import _u, sub_html
+    from card_html import _u
 
     names = card["name"].split(" ", 1) if card["single"] else [card["name"]]
     longest = max(len(x) for x in names)
@@ -175,6 +191,7 @@ def card_html(card: dict, trim: int = 0) -> str:
     chips = "" if trim >= 2 else "".join(
         f'<span class="chip"><b>{n}</b> {escape(l)} <i>= {p}</i></span>' for n, l, p in card["chips"])
     text_px = (30, 27, 25)[min(trim, 2)]
+    what_px = 64 if len(card["what"]) <= 24 else 54
     fact = "" if trim >= 1 or not card["fact"] else f'<p class="fact">{escape(card["fact"])}</p>'
     holders = "" if card["single"] else "<br>".join(
         f"{escape(h['name'])} · {h['team']} · {h['season']}" + (f" WK {h['week']}" if h.get("week") else "")
@@ -190,7 +207,8 @@ def card_html(card: dict, trim: int = 0) -> str:
 .head{{padding:44px 72px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:24px}}
 .eb{{font-size:24px;letter-spacing:6px;color:#f2b705;font-weight:700}} .sub{{font-size:22px;letter-spacing:3px;color:#a39b8a;margin-top:10px}}
 .mascot{{width:120px;height:134px;flex:none}}
-.big{{padding:0 72px;display:flex;align-items:flex-end;gap:28px;margin-top:{-30 if len(card['scope_word'] + card['label']) <= 44 else 16}px}}
+.what{{margin-top:14px;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:{what_px}px;line-height:1;text-transform:uppercase}}
+.big{{padding:0 72px;display:flex;align-items:flex-end;gap:28px;margin-top:22px}}
 .val{{font-family:Anton,Impact,sans-serif;font-size:{val_px}px;line-height:.82;color:#f2b705}}
 .who{{display:flex;flex-direction:column;gap:8px;padding-bottom:14px;min-width:0}}
 .nm{{font-family:Anton,Impact,sans-serif;font-size:{name_px}px;line-height:.95;text-transform:uppercase;white-space:nowrap}}
@@ -204,7 +222,7 @@ def card_html(card: dict, trim: int = 0) -> str:
 .word{{font-family:Anton,Impact,sans-serif;font-size:32px;line-height:1;text-transform:uppercase}} .word span{{color:#f2b705}}
 .url{{font-size:15px;letter-spacing:3px;color:#a39b8a;margin-top:4px}} .legal{{text-align:right;color:#a39b8a;line-height:1.5}}
 </style></head><body><div class="card"><div class="bar0"></div>
-<div class="head"><div><div class="eb">{escape(card['eyebrow'])}</div><div class="sub">{sub_html(card['scope_word'] + ' · ' + card['label'].upper())}</div></div>
+<div class="head"><div><div class="eb">{escape(card['eyebrow'])}</div><h1 class="what">{escape(card['what'])}</h1></div>
 <img class="mascot" src="{_u('whoopsie.webp')}" alt=""></div>
 <div class="big"><span class="val">{val}</span><div class="who"><span class="nm">{"<br>".join(escape(x) for x in names)}</span>
 <span class="ctx">{escape(card['ctx']) if card['single'] else holders}</span></div></div>

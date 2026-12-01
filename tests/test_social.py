@@ -440,10 +440,18 @@ def test_superstar_rotation_and_record_takeover():
     import superstar
     r = _records()
     assert [superstar.pick(r, w)[1]["value"] for w in (1, 2, 3, 4, 5)] == [187, 1367, 7, 30, 187]  # one a week, wraps
-    r["alerts"] = [{"week": 4, "stat": "sabotage_pts", "scope": "season", "title": "Record broken", "text": "New!"}]
+    r["alerts"] = [{"week": 4, "kind": "broken", "stat": "sabotage_pts", "scope": "season", "title": "Record broken",
+                    "text": "New!"}]
     s, rec, alert = superstar.pick(r, 4)
     assert rec["value"] == 1367 and alert["text"] == "New!"   # a record broken that week takes the slot
     assert superstar.pick(r, 3)[2] is None                    # other weeks keep the rotation
+    # Tied records are skipped (owner, Dec 1, 2026): in the rotation and as a tied-this-week alert.
+    r["stats"][1]["records"][0]["tied"] = 2                   # Detmer's 7 is now shared
+    assert [superstar.pick(r, w)[1]["value"] for w in (1, 2, 3, 4)][:3] == [187, 1367, 30]
+    r["alerts"] = [{"week": 2, "kind": "tied", "stat": "n_ints", "scope": "game", "title": "Record tied", "text": "x"}]
+    assert superstar.pick(r, 2)[2] is None
+    s, rec, _ = superstar.pick(r, 1)
+    assert superstar.WHAT[s["stat"]] == "SABOTAGE POINTS"
 
 
 def test_superstar_chips_add_up(tmp_path):
