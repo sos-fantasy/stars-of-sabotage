@@ -9,6 +9,7 @@
 mode:
   game: live
   wreckage: live
+  team: live   # nightly depth chart usage cards (owner, December 1, 2026)
 
 platforms: [instagram, facebook]
 
@@ -16,3 +17,6 @@ platforms: [instagram, facebook]
 # Every live card is added to the feed; Pinterest reads it within 24 hours (no API approval needed).
 # Turn this off if Pinterest gets cards another way (Instagram link or the API), or Pins will double.
 pinterest_feed: true
+
+# Nightly team charts start with the 49ers on this date, then one team a night in nickname order.
+team_charts_start: 2026-12-01

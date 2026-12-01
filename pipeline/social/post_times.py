@@ -7,6 +7,10 @@ Two games due in the same slot are spaced an hour apart in kickoff order.
 
 Sunday Wreckage: Monday 9 AM ET after that week's Sunday afternoon games.
 
+Team charts (nightly): 5 PM running backs, 7 PM wide receivers, 9 PM tight ends, one team a
+night in nickname order from the start date, every day from the start date through the day
+after the last scheduled game.
+
 A card stays due for WINDOW after its slot so a late data refresh or a missed
 hourly run still posts it the same day.
 """
@@ -25,7 +29,7 @@ def _at(d: date, hour: int) -> datetime:
     return datetime.combine(d, time(hour, 0), tzinfo=ET)
 
 
-def slots(games: list[dict], season: int) -> list[dict]:
+def slots(games: list[dict], season: int, teams: dict | None = None) -> list[dict]:
     out, taken = [], {}
     standalone = sorted((g for g in games if not is_sunday_afternoon(g)),
                         key=lambda g: (g["gameday"], g.get("gametime") or ""))
@@ -45,6 +49,16 @@ def slots(games: list[dict], season: int) -> list[dict]:
     for week, sunday in sundays.items():
         out.append({"id": f"wreckage-{season}-{week:02d}", "type": "wreckage", "week": week,
                     "due": _at(date.fromisoformat(sunday) + timedelta(days=1), 9)})
+    if teams and games:
+        from team_chart import KINDS, team_for
+        last = max(date.fromisoformat(g["gameday"]) for g in games) + timedelta(days=1)
+        day = teams["start"]
+        while day <= last:
+            team = team_for(day, teams["start"], teams["order"])
+            for pos, (hour, *_rest) in KINDS.items():
+                out.append({"id": f"team-{pos.lower()}-{day.isoformat()}-{team}", "type": "team", "team": team,
+                            "pos": pos, "day": day, "week": None, "due": _at(day, hour)})
+            day += timedelta(days=1)
     return sorted(out, key=lambda s: s["due"])
 
 

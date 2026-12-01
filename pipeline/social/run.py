@@ -27,6 +27,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import card_html  # noqa: E402
 import post_times as schedule  # noqa: E402
+import team_chart  # noqa: E402
 import top7  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -54,6 +55,8 @@ def done_ids() -> set[str]:
 
 
 def build_card(slot: dict, data: dict, season: int) -> dict:
+    if slot["type"] == "team":
+        return team_chart.build(data["depth"], slot["team"], slot["pos"], slot["day"], season)
     if slot["type"] == "game":
         game = next(g for g in data["games"] if g["game_id"] == slot["game_id"])
         return top7.game_card(data, game, season)
@@ -65,18 +68,30 @@ def write_outbox(card: dict, mode: str) -> Path:
 
     d = OUTBOX / card["id"]
     d.mkdir(parents=True, exist_ok=True)
-    trim = render_fit(lambda t: card_html.top_card(card, t), d / "card.jpg")
-    caps = top7.captions(card)
+    team = card["type"] == "team"
+    html = team_chart.card_html if team else card_html.top_card
+    trim = render_fit(lambda t: html(card, t), d / "card.jpg")
+    caps = team_chart.captions(card) if team else top7.captions(card)
     for platform, text in caps.items():
         (d / f"{platform}.txt").write_text(text + "\n", encoding="utf-8")
     meta = {
         "id": card["id"], "type": card["type"], "season": card["season"], "week": card["week"],
         "status": card["status"], "mode": mode, "trim": trim,
         "built": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "rows": [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]],
+        "rows": ([{"name": r["name"], "vals": r["vals"], "total": r["total"]} for r in card["rows"]] if team else
+                 [{"rank": r["rank"], "name": r["name"], "team": r["team"], "pts": r["pts"]} for r in card["rows"]]),
     }
     (d / "meta.json").write_text(json.dumps(meta, indent=1) + "\n")
     return d
+
+
+def team_charts(cfg: dict, depth: dict | None) -> dict | None:
+    """Rotation settings for the nightly team charts, or None when they cannot run."""
+    start = cfg.get("team_charts_start")
+    if not depth or not start or cfg["mode"].get("team", "off") == "off":
+        return None
+    from datetime import date
+    return {"start": date.fromisoformat(str(start)), "order": team_chart.rotation(depth["teams"])}
 
 
 def cmd_build(a) -> int:
@@ -85,7 +100,9 @@ def cmd_build(a) -> int:
     season = int(a.season or meta.get("season") or meta.get("current_season"))
     data = top7.load(Path(a.data), season)
     now = datetime.fromisoformat(a.now) if a.now else datetime.now(timezone.utc)
-    all_slots = schedule.slots(data["games"], season)
+    depth_file = Path(a.data) / "depth.json"
+    data["depth"] = team_chart.load_depth(Path(a.data)) if depth_file.exists() else None
+    all_slots = schedule.slots(data["games"], season, team_charts(cfg, data["depth"]))
     todo = [s for s in all_slots if s["id"] == a.card] if a.card else schedule.due(all_slots, now, done_ids())
     todo = [t for t in todo if cfg["mode"].get(t["type"], "off") != "off"]
     print(f"{now.isoformat(timespec='minutes')}: {len(todo)} card(s) due: {', '.join(t['id'] for t in todo) or 'none'}")
@@ -113,7 +130,7 @@ def cmd_build(a) -> int:
                     import feed
                     pin = json.loads((d / "pinterest.txt").read_text(encoding="utf-8"))
                     feed.add({"id": card["id"], "title": pin["title"], "description": pin["description"],
-                              "link": feed.card_link(card["id"], card["season"], card["week"]),
+                              "link": card.get("link") or feed.card_link(card["id"], card["season"], card["week"]),
                               "image": SITE + f"{card['id']}.jpg", "image_bytes": (d / "card.jpg").stat().st_size})
         except top7.CardError as e:
             # Data not ready (no final score yet) is normal early in the window: retry next hour.

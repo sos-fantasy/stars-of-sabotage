@@ -229,3 +229,47 @@ def test_publish_never_reposts_a_logged_card(tmp_path, monkeypatch):
     monkeypatch.setitem(sys.modules, "meta", types.SimpleNamespace(publish_instagram=boom, publish_facebook=boom))
     assert run.cmd_publish(types.SimpleNamespace(wait=0)) == 0
     assert not pending.exists()  # dropped from the queue
+
+
+def _depth():
+    # Bears RBs, weeks 1-3 and 5 (bye week 4). Rows: [week, carries, targets, snap %, pts, played].
+    def u(*c):
+        return [[w, n, 0, 50, n, 1] for w, n in zip([1, 2, 3, 5], c)]
+    return {"week": 6, "teams": {
+        "CHI": {"games": [1, 2, 3, 5], "RB": [
+            {"id": "a", "name": "Starter", "rank": 1}, {"id": "b", "name": "Backup", "rank": 2},
+            {"id": "c", "name": "Third", "rank": 3}, {"id": "d", "name": "Fourth", "rank": 4},
+            {"id": "e", "name": "Fifth", "rank": 5}],
+            "usage": {"a": u(18, 16, 20, 9), "b": u(10, 10, 30, 0), "c": u(0, 4, 5, 13), "d": u(0, 0, 0, 1),
+                      "e": u(0, 0, 0, 0)}},
+        "SF": {}, "BUF": {}, "CIN": {}}}
+
+
+def test_team_chart_matches_site_rules():
+    import team_chart as tc
+    from datetime import date
+    c = tc.build(_depth(), "CHI", "RB", date(2026, 12, 2), 2026)
+    # Top 4 by season total (57, 50, 22, 1; Fifth has 0), shown in depth chart order.
+    assert [r["name"] for r in c["rows"]] == ["Starter", "Backup", "Third", "Fourth"]
+    assert c["left"] == 1 and c["byes"] == [4] and c["weeks"] == [1, 2, 3, 5]
+    s = c["rows"][0]  # 18+16+20+9 = 63; last 3 = (16+20+9)/3 = 15.0; last game 9
+    assert (s["total"], s["last3"], s["last"]) == (63, 15.0, 9)
+    caps = tc.captions(c)
+    assert caps["instagram"].startswith("Starter leads the Bears running backs with 63 carries in 4 games.")
+    assert "Bye: week 4." in caps["facebook"] and "—" not in caps["instagram"] + caps["facebook"]
+    assert c["id"] == "team-rb-2026-12-02-CHI" and c["link"].endswith("depth.html?team=CHI")
+
+
+def test_team_rotation_and_times():
+    import team_chart as tc
+    from datetime import date
+    order = tc.rotation(["CIN", "SF", "BUF", "CHI"])
+    assert order == ["SF", "CHI", "CIN", "BUF"]  # 49ers, Bears, Bengals, Bills
+    start = date(2026, 12, 1)
+    assert [tc.team_for(date(2026, 12, d), start, order) for d in (1, 2, 5)] == ["SF", "CHI", "SF"]
+    games = [g("x", "2026-12-02", "20:15", 13)]
+    s = {x["id"]: x["due"] for x in schedule.slots(games, 2026, {"start": start, "order": order})}
+    assert s["team-rb-2026-12-01-SF"] == datetime(2026, 12, 1, 17, tzinfo=ET)
+    assert s["team-wr-2026-12-01-SF"] == datetime(2026, 12, 1, 19, tzinfo=ET)
+    assert s["team-te-2026-12-02-CHI"] == datetime(2026, 12, 2, 21, tzinfo=ET)
+    assert "team-rb-2026-12-04-BUF" not in s  # nothing after the day following the last game
