@@ -273,3 +273,66 @@ def test_team_rotation_and_times():
     assert s["team-wr-2026-12-01-SF"] == datetime(2026, 12, 1, 19, tzinfo=ET)
     assert s["team-te-2026-12-02-CHI"] == datetime(2026, 12, 2, 21, tzinfo=ET)
     assert "team-rb-2026-12-04-BUF" not in s  # nothing after the day following the last game
+
+
+def _award_data():
+    def p(name, pos, team, opp, **kw):
+        r = row(player_display_name=name, position=pos, team=team, opponent_team=opp, week=11,
+                player_id=name, **kw)
+        return r
+    scores = [
+        # 19 inc x2 = 38, 1 INT x10 = 10, pick six +21, 5 sacks x5 = 25, 4 carries = 4. Total 98.
+        p("Fernando Mendoza", "QB", "LV", "DEN", n_incomplete=19, pts_incomplete=38, n_ints=1, pts_int=10,
+          n_pick_sixes=1, pts_pick_six=21, n_sacks=5, pts_sacks=25, n_carries=4, pts_carries=4, sabotage_pts=98),
+        # 1 fumble 7 + lost 10 + 13 carries + 4 catches x2 = 8. Total 38.
+        p("Derrick Henry", "RB", "BAL", "PIT", n_fumbles=1, pts_fumble=7, n_fumbles_lost=1, pts_fumble_lost=10,
+          n_carries=13, pts_carries=13, n_receptions=4, pts_receptions=8, sabotage_pts=38),
+        # 2 fumbles x7 = 14 + 1 lost 10 = 24 fumble points; 3 catches x2 = 6. Total 30.
+        p("LaJohntay Wester", "WR", "BAL", "PIT", n_fumbles=2, pts_fumble=14, n_fumbles_lost=1, pts_fumble_lost=10,
+          n_receptions=3, pts_receptions=6, sabotage_pts=30),
+        # Missed PAT 16 + missed FG from 45 (14). Kicking 30.
+        p("Spencer Shrader", "K", "IND", "KC", n_fg_missed=1, n_pat_missed=1, pts_kicking=30, sabotage_pts=30),
+    ]
+    defense = [{"team": "TEN", "opponent": "DAL", "week": 11, "points_allowed": 51, "pa_bucket": "35+", "sabotage_pts": 42},
+               {"team": "NYG", "opponent": "WAS", "week": 11, "points_allowed": 17, "pa_bucket": "14-20", "sabotage_pts": 21}]
+    games = [{"game_id": "x", "week": 11, "gameday": "2026-11-23", "gametime": "20:15", "home_team": "TB",
+              "away_team": "CAR", "home_score": 20, "away_score": 10}]
+    return {"scores": scores, "defense": defense, "games": games, "meta": {"weeks": []}}
+
+
+def test_award_cards_hand_checked():
+    import awards
+    d = _award_data()
+    s = awards.build(d, 2026, 11, "saboteur")
+    assert s["name"] == "Fernando Mendoza" and s["big"] == 98 and sum(r[3] for r in s["rows"]) == 98
+    assert [r[0] for r in s["rows"]] == ["Incompletions", "Interception", "Pick six", "Sacks taken", "Carries"]
+    assert "Mendoza" in s["joke"] and "19 incompletions" not in s["joke"]  # numbers live in the table
+    n = awards.build(d, 2026, 11, "nonqb")  # Saboteur is a QB, so the site's non-QB pick: Henry (38)
+    assert n["name"] == "Derrick Henry" and n["big"] == 38
+    b = awards.build(d, 2026, 11, "butterfingers")
+    assert b["name"] == "LaJohntay Wester" and b["big"] == 24 and b["total"] == 30
+    k = awards.build(d, 2026, 11, "kicker")  # FG 30 - 16 for the PAT = 14
+    assert k["rows"] == [("Missed field goal", 1, "x 14", 14), ("Missed extra point", 1, "x 16", 16)] and k["big"] == 30
+    assert "tidy day" not in k["text"].lower()
+    df = awards.build(d, 2026, 11, "defense")
+    assert df["name"] == "Titans defense" and df["rows"] == [("Points allowed", 51, "35+", 42)]
+    caps = awards.captions(b)
+    assert caps["instagram"].startswith("LaJohntay Wester (BAL) wins the Butterfingers Award for week 11.")
+    assert "—" not in "".join(caps.values())
+
+
+def test_award_skips_and_schedule():
+    import awards
+    d = _award_data()
+    d["scores"] = [r for r in d["scores"] if r["player_display_name"] != "LaJohntay Wester"]
+    with pytest.raises(top7.CardError, match="nobody qualified"):  # no one with 2+ fumbles
+        awards.build(d, 2026, 11, "butterfingers")
+    d["games"][0]["home_score"] = None
+    with pytest.raises(top7.CardError, match="not all final"):
+        awards.build(d, 2026, 11, "saboteur")
+    due = {s["id"]: s["due"] for s in awards.slots(_award_data()["games"], 2026)}
+    assert due["award-saboteur-2026-11"] == datetime(2026, 11, 24, 13, tzinfo=ET)   # Tuesday 1 PM
+    assert due["award-nonqb-2026-11"] == datetime(2026, 11, 25, 9, tzinfo=ET)
+    assert due["award-butterfingers-2026-11"] == datetime(2026, 11, 25, 13, tzinfo=ET)
+    assert due["award-kicker-2026-11"] == datetime(2026, 11, 26, 9, tzinfo=ET)
+    assert due["award-defense-2026-11"] == datetime(2026, 11, 26, 13, tzinfo=ET)

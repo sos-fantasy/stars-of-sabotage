@@ -207,20 +207,29 @@ def _plural(n: int, one: str, many: str | None = None) -> str:
 
 
 def stat_line(r: dict) -> str:
+    """Every scored stat, so the line always adds up to the points that follow it.
+    Lost fumbles and pick sixes ride along with the stat they belong to (owner rule:
+    no card or story may list parts that sum to less than the total; the Joe Milton
+    week 9 line showed 83 of his 93 points)."""
     parts = []
     if r["n_incomplete"]:
         parts.append(_plural(r["n_incomplete"], "incompletion"))
     if r["n_sacks"]:
         parts.append(_plural(r["n_sacks"], "sack"))
     if r["n_ints"]:
-        parts.append(_plural(r["n_ints"], "interception"))
+        w, six = _plural(r["n_ints"], "interception"), int(r.get("n_pick_sixes") or 0)
+        if six:
+            w += " (returned for a touchdown)" if r["n_ints"] == 1 else f" ({six} {'a pick six' if six == 1 else 'pick sixes'})"
+        parts.append(w)
     if r["n_fumbles"]:
-        parts.append(_plural(r["n_fumbles"], "fumble"))
+        w, lost = _plural(r["n_fumbles"], "fumble"), int(r.get("n_fumbles_lost") or 0)
+        if lost:
+            w += " (lost)" if r["n_fumbles"] == 1 else f" ({lost} lost)"
+        parts.append(w)
     if r["n_carries"]:
         parts.append(_plural(r["n_carries"], "carry", "carries"))
     if r["n_receptions"]:
         parts.append(_plural(r["n_receptions"], "catch", "catches"))
-    parts = parts[:4]
     if len(parts) > 1:
         return (", ".join(parts[:-1]) + ", and " + parts[-1]).capitalize()
     return parts[0].capitalize() if parts else "A quiet box score"

@@ -11,6 +11,9 @@ Team charts (nightly): 5 PM running backs, 7 PM wide receivers, 9 PM tight ends,
 night in nickname order from the start date, every day from the start date through the day
 after the last scheduled game.
 
+Award cards: Tuesday 1 PM (Saboteur), Wednesday 9 AM (Best Non-QB) and 1 PM (Butterfingers),
+Thursday 9 AM (Kicker) and 1 PM (Defense), counted from the day after the week's last game.
+
 A card stays due for WINDOW after its slot so a late data refresh or a missed
 hourly run still posts it the same day.
 """
@@ -29,7 +32,7 @@ def _at(d: date, hour: int) -> datetime:
     return datetime.combine(d, time(hour, 0), tzinfo=ET)
 
 
-def slots(games: list[dict], season: int, teams: dict | None = None) -> list[dict]:
+def slots(games: list[dict], season: int, teams: dict | None = None, awards_on: bool = False) -> list[dict]:
     out, taken = [], {}
     standalone = sorted((g for g in games if not is_sunday_afternoon(g)),
                         key=lambda g: (g["gameday"], g.get("gametime") or ""))
@@ -49,6 +52,9 @@ def slots(games: list[dict], season: int, teams: dict | None = None) -> list[dic
     for week, sunday in sundays.items():
         out.append({"id": f"wreckage-{season}-{week:02d}", "type": "wreckage", "week": week,
                     "due": _at(date.fromisoformat(sunday) + timedelta(days=1), 9)})
+    if awards_on:
+        from awards import slots as award_slots
+        out += award_slots(games, season)
     if teams and games:
         from team_chart import KINDS, team_for
         last = max(date.fromisoformat(g["gameday"]) for g in games) + timedelta(days=1)

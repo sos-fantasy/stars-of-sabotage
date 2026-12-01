@@ -70,6 +70,14 @@ def test_kick_line_and_stat_line():
     assert stories.kick_line(r) == "Missed from 43 and 47, 1 extra point missed or blocked"
     s = {"n_incomplete": 18, "n_sacks": 8, "n_ints": 0, "n_fumbles": 3, "n_carries": 6, "n_receptions": 0}
     assert stories.stat_line(s) == "18 incompletions, 8 sacks, 3 fumbles, and 6 carries"
+    # DJ Uiagalelei, 2026 week 12: 19 inc x2 = 38, 2 sacks x5 = 10, 1 INT x10 = 10, 4 fumbles x7 = 28,
+    # 2 lost +10 = 20, 5 carries = 5. Total 111. The old line stopped at 4 stats (86 points).
+    u = {"n_incomplete": 19, "n_sacks": 2, "n_ints": 1, "n_pick_sixes": 0, "n_fumbles": 4, "n_fumbles_lost": 2,
+         "n_carries": 5, "n_receptions": 0}
+    assert stories.stat_line(u) == "19 incompletions, 2 sacks, 1 interception, 4 fumbles (2 lost), and 5 carries"
+    one = {"n_incomplete": 0, "n_sacks": 0, "n_ints": 1, "n_pick_sixes": 1, "n_fumbles": 1, "n_fumbles_lost": 1,
+           "n_carries": 0, "n_receptions": 0}
+    assert stories.stat_line(one) == "1 interception (returned for a touchdown), and 1 fumble (lost)"
 
 
 def _p(pid, pos, pts, **kw):
