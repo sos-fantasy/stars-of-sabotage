@@ -155,9 +155,21 @@ def build(data: dict, season: int, week: int) -> dict:
             "alert": bool(alert), "link": PAGE}
 
 
+def _pin_title(card: dict) -> str:
+    h = card["holders"][0]
+    what = WHAT[card["stat"]].lower().replace("sabotage", "Sabotage")
+    where = "game" if card["scope"] == "game" else "season"
+    if card["scope"] == "game" and h.get("opp"):
+        ctx = f"{card['value']:,}, {stories.nick(h['team'], h['season'])} vs {stories.nick(h['opp'], h['season'])} {h['season']}"
+    else:
+        ctx = f"{card['value']:,} in {h['season']}"
+    t = f"{card['name']}, most {what} in an NFL {where} since 1999 ({ctx})"
+    return t if len(t) <= 100 else f"{card['name']}, most {what} in an NFL {where} ({ctx})"[:100]
+
+
 def captions(card: dict) -> dict:
     scope = "single game" if card["scope"] == "game" else "single season"
-    head = f"The {scope} record for {card['label'].lower()} stands at {card['value']:,} {card['unit']}."
+    head = f"The {scope} record for {card['label'].lower().replace('sabotage', 'Sabotage')} stands at {card['value']:,} {card['unit']}."
     body = f"{card['text']} {card['fact']}".strip()
     who = card["name"]
     if not card["single"]:
@@ -166,9 +178,10 @@ def captions(card: dict) -> dict:
         body += f" Shared by {who}."
     chips = ", ".join(f"{n} {l} ({p} points)" for n, l, p in card["chips"])
     pin = {
-        "title": (f"{card['name']} holds the {scope} {card['label'].lower()} record in Sabotage scoring" if card["single"]
-                  else f"The {scope} {card['label'].lower()} record in Sabotage scoring, shared by {len(card['holders'])}"),
-        "description": f"{head} {body} Every record since 1999 at starsofsabotage.com.",
+        # Keyword first (owner, Dec 1, 2026): name, what the record is, the number, team and year.
+        "title": _pin_title(card),
+        "description": f"{body} {head} The worst plays in NFL history since 1999, ranked by Sabotage fantasy "
+                       f"football scoring, at starsofsabotage.com.",
         "link": card["link"],
         "alt_text": f"Stars of Sabotage Super Star card: {who}, {card['value']:,} {card['unit']}, "
                     f"{scope} record for {card['label'].lower()}." + (f" Breakdown: {chips}." if chips else ""),

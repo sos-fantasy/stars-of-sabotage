@@ -162,7 +162,9 @@ def cmd_build(a) -> int:
                 shutil.copy(d / "card.jpg", AUTO / f"{card['id']}.jpg")
                 if card["id"] not in pending:
                     pending.append(card["id"])
-                if cfg.get("pinterest_feed") and (d / "pinterest.txt").exists():
+                pin_types = cfg.get("pinterest_types")  # evergreen types only (owner, Dec 1, 2026)
+                if cfg.get("pinterest_feed") and (d / "pinterest.txt").exists() and (
+                        not pin_types or card["type"] in pin_types):
                     import feed
                     pin = json.loads((d / "pinterest.txt").read_text(encoding="utf-8"))
                     feed.add({"id": card["id"], "title": pin["title"], "description": pin["description"],

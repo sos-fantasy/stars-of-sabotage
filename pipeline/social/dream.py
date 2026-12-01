@@ -110,7 +110,10 @@ def captions(card: dict) -> dict:
              f"{_names(best)} led the way with {best['pts']}.")
     alt = "; ".join(f"{r['slot']} {_names(r)} {_teams(r)} {r['pts']}" for r in card["rows"])
     pin = {
-        "title": f"The Dream Wreck, the best Sabotage lineup from week {card['week']} of {card['season']}",
+        # Keyword first (owner, Dec 1, 2026): the search phrase, the week, then the biggest names.
+        "title": top7.fit_names(f"Worst fantasy football lineup of week {card['week']} {card['season']}, ",
+                                [_names(r) if r["slot"] != "DEF" else f"{_names(r)} defense"
+                                 for r in sorted(card["rows"], key=lambda r: -r["pts"])]),
         "description": f"{first} The highest-scoring fantasy lineup you could have started if the worst plays won. "
                        f"Every player ranked at starsofsabotage.com.",
         "link": card["link"],

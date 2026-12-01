@@ -94,8 +94,11 @@ def captions(card: dict) -> dict:
     alt_rows = "; ".join(f"{r['name']}: {r['total']} total, " + ", ".join(
         f"week {w} {v}" for w, v in zip(weeks, r["vals"])) for r in card["rows"])
     pin = {
-        "title": f"{nick} {pos_words} {unit} by week, {card['season']} fantasy football usage",
-        "description": f"{line} Every team's depth chart and weekly usage at starsofsabotage.com.",
+        # Keyword first (owner, Dec 1, 2026): team, position, stat, season, then the leader.
+        "title": (lambda t: t if len(t) <= 100 else t.split(",")[0])(
+            f"{nick} {pos_words[:-1]} {plural} by week {card['season']}, {lead['name']} {_n(lead['total'], single, plural)}"),
+        "description": f"{line} {mid} {nick} depth chart, snap counts and fantasy football usage for every NFL team "
+                       f"at starsofsabotage.com.",
         "link": card["link"],
         "alt_text": f"Line chart of {nick} {pos_words} {unit} by week. {alt_rows}.",
     }

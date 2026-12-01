@@ -334,3 +334,14 @@ def pinterest_caption(card: dict, mid: str) -> dict:
         "link": "https://starsofsabotage.com/",
         "alt_text": f"Stars of Sabotage card ranking the top {n} saboteurs from {where}, with Sabotage points: {rows}.",
     }
+
+
+def fit_names(prefix: str, names: list[str], suffix: str = "", limit: int = 100) -> str:
+    """'prefix A, B and C suffix' with as many names as fit in Pinterest's 100-character title."""
+    for k in range(min(3, len(names)), 0, -1):
+        ns = names[:k]
+        joined = ns[0] if k == 1 else ", ".join(ns[:-1]) + " and " + ns[-1]
+        s = f"{prefix}{joined}{suffix}"
+        if len(s) <= limit:
+            return s
+    return (prefix + suffix)[:limit]

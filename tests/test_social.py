@@ -477,3 +477,24 @@ def test_superstar_chips_add_up(tmp_path):
     chips, fact = superstar._chips(tmp_path, stat, rec, rec["holders"][0])
     assert sum(c[2] for c in chips) == 187
     assert fact == "Stafford finished 70 ahead of Kevin Hogan (117), the next best that week."
+
+
+def test_pin_titles_keyword_first_and_within_limits():
+    import leaders
+    assert top7.fit_names("Most fumbles in the NFL 2026, ", ["Tyler Shough", "Bo Nix", "Deshaun Watson"],
+                          " lead through week 11") == "Most fumbles in the NFL 2026, Tyler Shough, Bo Nix and Deshaun Watson lead through week 11"
+    long = top7.fit_names("x" * 80, ["Aaaaaaaaaaaa", "Bbbbbbbbbbbb", "Cccccccccccc"], " zz")
+    assert len(long) <= 100 and long.endswith("Aaaaaaaaaaaa zz")          # drops names to fit 100
+    for kw in leaders.PIN_KW.values():
+        assert ":" not in kw and len(kw) < 45
+    assert not any(kw.startswith("Worst fantasy") for kw in leaders.PIN_KW.values())
+
+
+def test_pinterest_feed_only_evergreen_types():
+    cfg = yaml_cfg()
+    assert set(cfg["pinterest_types"]) == {"superstar", "leaders", "team", "dream"}
+
+
+def yaml_cfg():
+    import yaml
+    return yaml.safe_load((Path(__file__).resolve().parents[1] / "social" / "config.yml").read_text())

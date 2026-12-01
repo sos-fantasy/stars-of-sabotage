@@ -122,6 +122,18 @@ PHRASE = {  # "Top 10 ..." in captions
 }
 
 
+PIN_KW = {  # what someone would type into Pinterest search
+    # Accurate on its own: RB/WR/TE Sabotage points include catches and carries, so those are rankings,
+    # not "worst" lists. Kicker points are missed kicks; defense points are points allowed.
+    "saboteurs": "Worst plays in the NFL", "incompletions": "Most incompletions in the NFL",
+    "rb": "Sabotage fantasy rankings, running backs", "sacks": "Most sacks taken in the NFL",
+    "wr": "Sabotage fantasy rankings, wide receivers", "ints": "Most interceptions thrown in the NFL",
+    "te": "Sabotage fantasy rankings, tight ends", "fumbles": "Most fumbles in the NFL",
+    "def": "Worst NFL defenses", "lost": "Most fumbles lost in the NFL", "k": "Most missed kicks in the NFL",
+    "catches": "Most catches in the NFL", "carries": "Most carries in the NFL",
+}
+
+
 def captions(card: dict) -> dict:
     tail = ("Provisional until stat corrections close Thursday." if card["status"] != "final" else "Final numbers.")
     phrase = PHRASE[card["cat"]]
@@ -129,8 +141,11 @@ def captions(card: dict) -> dict:
     lines = "\n".join(f"{r['rank']}. {r['name']} ({r['team']}) {r['pts']}" for r in card["rows"])
     alt = "; ".join(f"{r['rank']}. {r['name']} {r['team']} {r['pts']}" for r in card["rows"])
     pin = {
-        "title": f"Fantasy football leaderboard, top {card['n']} {phrase}, {card['season']} season",
-        "description": f"{head} {card['fact']} Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+        # Keyword first (owner, Dec 1, 2026): the search phrase, the season, then the leaders' names.
+        "title": top7.fit_names(f"{PIN_KW[card['cat']]} {card['season']}, ", [r["name"] for r in card["rows"]],
+                                f" lead through week {card['week']}"),
+        "description": f"{head} {card['fact']} " + ", ".join(f"{r['name']} ({r['team']}) {r['pts']}" for r in card["rows"][:5]) +
+                       f". Fantasy football where the worst plays score, every NFL player ranked at starsofsabotage.com.",
         "link": card["link"],
         "alt_text": f"Stars of Sabotage leaderboard, top {card['n']} {phrase}, weeks 1 to {card['week']} of {card['season']}: {alt}.",
     }
