@@ -30,7 +30,6 @@ import stories  # noqa: E402
 import top7  # noqa: E402
 from top7 import CardError, game_done  # noqa: E402
 
-ART = (Path(__file__).resolve().parent / "art" / "family-fade.webp").as_uri()
 SITE = "https://starsofsabotage.com"
 
 # kind: (days after the week's last game, hour ET, eyebrow, stories kind)
@@ -235,12 +234,9 @@ def card_html(card: dict, trim: int = 0) -> str:
 
     lines = _name_lines(card["name"])
     longest = max(len(x) for x in lines)
-    width = 556 if trim < 2 else 936  # beside the art, or full width once the art is dropped
-    size = min(146, int(width / (0.47 * longest)))
-    if trim >= 1:
-        size = min(size, 118)
+    # No header art (owner, December 1, 2026): the name gets the full 936 px width.
+    size = min((146, 118, 96)[min(trim, 2)], int(936 / (0.47 * longest)))
     sub = f"WEEK {card['week']} · {card['season']} · VS {card['opp']}"
-    art = "" if trim >= 2 else f'<img class="art" src="{ART}" alt="">'
     head = "".join(f'<span class="{"r" if k else "l"}">{escape(h)}</span>' for k, h in enumerate(card["heads"]))
     body = "".join(
         f'<div class="tr"><span>{escape(str(a))}</span><span class="r">{b}</span><span class="r dim">{escape(str(c))}</span>'
@@ -260,7 +256,6 @@ def card_html(card: dict, trim: int = 0) -> str:
 .eb{{font-size:26px;letter-spacing:6px;color:#f2b705;font-weight:700}} .sub{{font-size:22px;letter-spacing:3px;color:#a39b8a}}
 h1.nm{{margin:26px 0 0;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:{size}px;line-height:.92;color:#f2b705;text-transform:uppercase;white-space:nowrap;overflow:hidden}}
 .chip{{display:flex;gap:14px;align-items:center;margin-top:12px}} .chip b{{border:2px solid #ece6d8;padding:6px 14px;font-size:24px}} .chip span{{font-size:24px;color:#a39b8a}}
-.art{{width:380px;height:380px;flex:none;margin:-20px -40px 0 0}}
 .joke{{margin:32px 72px 0;font-size:29px;line-height:1.45}}
 .tbl{{margin:32px 72px 0}} .th,.tr{{display:grid;grid-template-columns:minmax(0,1fr) 120px 170px 150px;gap:16px}}
 .th{{padding:0 0 12px;border-bottom:3px solid #f2b705;font-size:18px;letter-spacing:3px;color:#f2b705;font-weight:700}}
@@ -275,7 +270,7 @@ h1.nm{{margin:26px 0 0;font-family:Anton,Impact,sans-serif;font-weight:400;font-
 </style></head><body><div class="card"><div class="bar0"></div>
 <div class="head"><div class="mid"><div class="eb">{escape(card['eyebrow'])}</div><div class="sub">{sub_html(sub)}</div>
 <h1 class="nm">{"<br>".join(escape(x) for x in lines)}</h1>
-<div class="chip"><b>{escape(card['team'])}</b><span>{escape(card['pos'])} · {escape(card['nick'])}</span></div></div>{art}</div>
+<div class="chip"><b>{escape(card['team'])}</b><span>{escape(card['pos'])} · {escape(card['nick'])}</span></div></div></div>
 <p class="joke">{escape(card['joke'])}</p>
 <div class="tbl"><div class="th">{head}</div>{body}</div>{note}
 <div class="grow"></div>
