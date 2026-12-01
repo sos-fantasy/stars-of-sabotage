@@ -86,8 +86,9 @@ def captions(card: dict) -> dict:
     weeks = card["weeks"]
     last_wk = weeks[-1]
     hot = max(card["rows"], key=lambda r: r["last"])
+    who = "He" if hot is lead else hot["name"]
     line = (f"{lead['name']} leads the {nick} {pos_words} with {_n(lead['total'], single, plural)} "
-            f"in {len(weeks)} games. Last game (week {last_wk}): {hot['name']} had {_n(hot['last'], single, plural)}.")
+            f"in {len(weeks)} games. {who} had {_n(hot['last'], single, plural)} in week {last_wk}, the team's last game.")
     bye = f" Bye: week {', '.join(map(str, card['byes']))}." if card["byes"] else ""
     mid = f"{nick} {pos_words}, {unit} by week, {card['season']} season.{bye}"
     alt_rows = "; ".join(f"{r['name']}: {r['total']} total, " + ", ".join(
