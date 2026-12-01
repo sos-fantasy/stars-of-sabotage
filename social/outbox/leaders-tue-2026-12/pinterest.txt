@@ -1,0 +1,6 @@
+{
+ "title": "Most fumbles lost in the NFL 2026, Jonathan Taylor and Tyler Shough lead through week 12",
+ "description": "Top 8 in fumbles lost through week 12 of the 2026 season. Jonathan Taylor and Tyler Shough are tied at 4. 6 of the top 8 are quarterbacks. Jonathan Taylor (IND) 4, Tyler Shough (NO) 4, Baker Mayfield (TB) 3, Bo Nix (DEN) 3, D'Andre Swift (CHI) 3. Fantasy football where the worst plays score, every NFL player ranked at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=1&to=12",
+ "alt_text": "Stars of Sabotage leaderboard, top 8 in fumbles lost, weeks 1 to 12 of 2026: T-1. Jonathan Taylor IND 4; T-1. Tyler Shough NO 4; T-3. Baker Mayfield TB 3; T-3. Bo Nix DEN 3; T-3. D'Andre Swift CHI 3; T-3. Daniel Jones IND 3; T-3. Deshaun Watson CLE 3; T-3. Malik Willis MIA 3."
+}

@@ -1,0 +1,60 @@
+{
+ "id": "leaders-tue-2026-12",
+ "type": "leaders",
+ "season": 2026,
+ "week": 12,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-01T17:00:48+00:00",
+ "rows": [
+  {
+   "rank": "T-1",
+   "name": "Jonathan Taylor",
+   "team": "IND",
+   "pts": 4
+  },
+  {
+   "rank": "T-1",
+   "name": "Tyler Shough",
+   "team": "NO",
+   "pts": 4
+  },
+  {
+   "rank": "T-3",
+   "name": "Baker Mayfield",
+   "team": "TB",
+   "pts": 3
+  },
+  {
+   "rank": "T-3",
+   "name": "Bo Nix",
+   "team": "DEN",
+   "pts": 3
+  },
+  {
+   "rank": "T-3",
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "pts": 3
+  },
+  {
+   "rank": "T-3",
+   "name": "Daniel Jones",
+   "team": "IND",
+   "pts": 3
+  },
+  {
+   "rank": "T-3",
+   "name": "Deshaun Watson",
+   "team": "CLE",
+   "pts": 3
+  },
+  {
+   "rank": "T-3",
+   "name": "Malik Willis",
+   "team": "MIA",
+   "pts": 3
+  }
+ ]
+}
