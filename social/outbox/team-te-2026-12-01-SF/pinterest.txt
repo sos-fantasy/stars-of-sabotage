@@ -1,0 +1,6 @@
+{
+ "title": "49ers tight end targets by week 2026, George Kittle 73 targets",
+ "description": "George Kittle leads the 49ers tight ends with 73 targets in 11 games. He had 8 targets in week 12, the team's last game. 49ers tight ends, targets by week, 2026 season. Bye: week 8. 49ers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=SF",
+ "alt_text": "Line chart of 49ers tight ends targets by week. George Kittle: 73 total, week 1 5, week 2 4, week 3 7, week 4 6, week 5 6, week 6 8, week 7 10, week 9 7, week 10 9, week 11 3, week 12 8; Luke Farrell: 9 total, week 1 2, week 2 0, week 3 1, week 4 0, week 5 1, week 6 0, week 7 1, week 9 1, week 10 0, week 11 1, week 12 2; Brayden Willis: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 9 0, week 10 0, week 11 0, week 12 0; Jake Tonges: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 9 0, week 10 0, week 11 0, week 12 0."
+}
