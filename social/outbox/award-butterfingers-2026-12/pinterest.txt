@@ -1,0 +1,6 @@
+{
+ "title": "Patrick Mahomes, Butterfingers Award for week 12 of 2026",
+ "description": "Patrick Mahomes kept the turf crowded with footballs. 2 fumbles, 14 points from fumbles alone. 48 Sabotage points in all. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=12&to=12",
+ "alt_text": "Stars of Sabotage Butterfingers Award card for week 12: Patrick Mahomes, KC. Fumbles 2, 14 points. Total 14 fumble points."
+}
