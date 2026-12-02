@@ -1,0 +1,83 @@
+{
+ "id": "dream-2026-12",
+ "type": "dream",
+ "season": 2026,
+ "week": 12,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-02T17:00:41+00:00",
+ "rows": [
+  {
+   "slot": "QB",
+   "names": [
+    "DJ Uiagalelei"
+   ],
+   "pts": 111
+  },
+  {
+   "slot": "RB",
+   "names": [
+    "Blake Corum"
+   ],
+   "pts": 36
+  },
+  {
+   "slot": "RB",
+   "names": [
+    "Javonte Williams"
+   ],
+   "pts": 35
+  },
+  {
+   "slot": "WR",
+   "names": [
+    "Garrett Wilson"
+   ],
+   "pts": 25
+  },
+  {
+   "slot": "WR",
+   "names": [
+    "DeVonta Smith"
+   ],
+   "pts": 22
+  },
+  {
+   "slot": "TE",
+   "names": [
+    "Tucker Kraft"
+   ],
+   "pts": 23
+  },
+  {
+   "slot": "FLEX",
+   "names": [
+    "James Cook"
+   ],
+   "pts": 34
+  },
+  {
+   "slot": "SUPERFLEX",
+   "names": [
+    "Bo Nix"
+   ],
+   "pts": 110
+  },
+  {
+   "slot": "K",
+   "names": [
+    "Chase McLaughlin"
+   ],
+   "pts": 26
+  },
+  {
+   "slot": "DEF",
+   "names": [
+    "Cowboys",
+    "Lions"
+   ],
+   "pts": 42
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "title": "Worst fantasy football lineup of week 12 2026, DJ Uiagalelei, Bo Nix and Cowboys / Lions defense",
+ "description": "Week 12's Dream Wreck adds up to 464 points of pure damage. DJ Uiagalelei led the way with 111. The highest-scoring fantasy lineup you could have started if the worst plays won. Every player ranked at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=12&to=12",
+ "alt_text": "Stars of Sabotage Dream Wreck lineup for week 12: QB DJ Uiagalelei LAC 111; RB Blake Corum LA 36; RB Javonte Williams DAL 35; WR Garrett Wilson NYJ 25; WR DeVonta Smith PHI 22; TE Tucker Kraft GB 23; FLEX James Cook BUF 34; SUPERFLEX Bo Nix DEN 110; K Chase McLaughlin TB 26; DEF Cowboys / Lions DAL / DET 42. Total 464."
+}
