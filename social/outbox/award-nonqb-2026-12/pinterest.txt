@@ -1,0 +1,6 @@
+{
+ "title": "Blake Corum, Best Non-QB Saboteur for week 12 of 2026",
+ "description": "Blake Corum spent the game auditioning for the other team's highlight package. 32 carries, and 2 catches. 36 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=12&to=12",
+ "alt_text": "Stars of Sabotage Best Non-QB Saboteur card for week 12: Blake Corum, LA. Carries 32, 32 points; Catches 2, 4 points. Total 36 sabotage points."
+}

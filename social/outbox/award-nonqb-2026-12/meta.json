@@ -1,0 +1,24 @@
+{
+ "id": "award-nonqb-2026-12",
+ "type": "award",
+ "season": 2026,
+ "week": 12,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-02T14:00:45+00:00",
+ "rows": [
+  {
+   "stat": "Carries",
+   "n": 32,
+   "each": "x 1",
+   "pts": 32
+  },
+  {
+   "stat": "Catches",
+   "n": 2,
+   "each": "x 2",
+   "pts": 4
+  }
+ ]
+}
