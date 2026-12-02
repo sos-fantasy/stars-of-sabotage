@@ -1,0 +1,6 @@
+{
+ "title": "49ers wide receiver targets by week 2026, Mike Evans 54 targets",
+ "description": "Mike Evans leads the 49ers wide receivers with 54 targets in 11 games. He had 8 targets in week 12, the team's last game. 49ers wide receivers, targets by week, 2026 season. Bye: week 8. 49ers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=SF",
+ "alt_text": "Line chart of 49ers wide receivers targets by week. Mike Evans: 54 total, week 1 7, week 2 3, week 3 6, week 4 8, week 5 10, week 6 5, week 7 0, week 9 0, week 10 0, week 11 7, week 12 8; Deebo Samuel: 35 total, week 1 7, week 2 4, week 3 0, week 4 6, week 5 3, week 6 0, week 7 0, week 9 0, week 10 3, week 11 4, week 12 8; Keenan Allen: 14 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 9 0, week 10 7, week 11 4, week 12 3; Jordan Watkins: 17 total, week 1 0, week 2 0, week 3 2, week 4 0, week 5 0, week 6 1, week 7 6, week 9 4, week 10 3, week 11 1, week 12 0."
+}
