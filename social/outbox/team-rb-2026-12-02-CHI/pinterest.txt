@@ -1,0 +1,6 @@
+{
+ "title": "Bears running back carries by week 2026, D'Andre Swift 177 carries",
+ "description": "D'Andre Swift leads the Bears running backs with 177 carries in 11 games. He had 9 carries in week 12, the team's last game. Bears running backs, rushing attempts by week, 2026 season. Bye: week 10. Bears depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CHI",
+ "alt_text": "Line chart of Bears running backs rushing attempts by week. D'Andre Swift: 177 total, week 1 18, week 2 16, week 3 20, week 4 15, week 5 9, week 6 16, week 7 22, week 8 27, week 9 12, week 11 13, week 12 9; Kyle Monangai: 76 total, week 1 10, week 2 10, week 3 10, week 4 30, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 11 8, week 12 8; Roschon Johnson: 29 total, week 1 0, week 2 0, week 3 0, week 4 4, week 5 5, week 6 13, week 7 2, week 8 5, week 9 0, week 11 0, week 12 0; Zavier Scott: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 11 0, week 12 0."
+}
