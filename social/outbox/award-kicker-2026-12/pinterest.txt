@@ -1,0 +1,6 @@
+{
+ "title": "Chase McLaughlin, Kicker of the Week for week 12 of 2026",
+ "description": "The uprights stood still. Chase McLaughlin still found a way around them. Missed from 50 and 46. 26 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=12&to=12",
+ "alt_text": "Stars of Sabotage Kicker of the Week card for week 12: Chase McLaughlin, TB. Missed field goals 2, 26 points. Total 26 kicking points."
+}
