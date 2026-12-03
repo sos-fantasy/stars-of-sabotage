@@ -1,0 +1,6 @@
+{
+ "title": "Bengals running back carries by week 2026, Chase Brown 131 carries",
+ "description": "Chase Brown leads the Bengals running backs with 131 carries in 11 games. Samaje Perine had 14 carries in week 12, the team's last game. Bengals running backs, rushing attempts by week, 2026 season. Bye: week 6. Bengals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CIN",
+ "alt_text": "Line chart of Bengals running backs rushing attempts by week. Chase Brown: 131 total, week 1 16, week 2 20, week 3 13, week 4 9, week 5 13, week 7 11, week 8 12, week 9 9, week 10 10, week 11 6, week 12 12; Samaje Perine: 72 total, week 1 5, week 2 2, week 3 3, week 4 3, week 5 14, week 7 4, week 8 4, week 9 11, week 10 6, week 11 6, week 12 14; Tahj Brooks: 6 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 7 3, week 8 0, week 9 0, week 10 3, week 11 0, week 12 0."
+}
