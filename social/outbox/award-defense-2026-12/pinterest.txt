@@ -1,0 +1,6 @@
+{
+ "title": "Cowboys defense, Defense of the Week for week 12 of 2026",
+ "description": "The Eagles scored 39 points and have a Cowboys defense to thank for them. 42 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=12&to=12",
+ "alt_text": "Stars of Sabotage Defense of the Week card for week 12: Cowboys defense, DAL. Points allowed 39, 42 points. Total 42 sabotage points."
+}
