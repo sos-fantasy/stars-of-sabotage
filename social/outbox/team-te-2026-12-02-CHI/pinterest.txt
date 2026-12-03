@@ -1,0 +1,6 @@
+{
+ "title": "Bears tight end targets by week 2026, Colston Loveland 61 targets",
+ "description": "Colston Loveland leads the Bears tight ends with 61 targets in 11 games. Sam Roush had 5 targets in week 12, the team's last game. Bears tight ends, targets by week, 2026 season. Bye: week 10. Bears depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CHI",
+ "alt_text": "Line chart of Bears tight ends targets by week. Colston Loveland: 61 total, week 1 2, week 2 3, week 3 4, week 4 9, week 5 5, week 6 7, week 7 12, week 8 9, week 9 6, week 11 3, week 12 1; Sam Roush: 13 total, week 1 0, week 2 3, week 3 1, week 4 1, week 5 0, week 6 0, week 7 0, week 8 0, week 9 2, week 11 1, week 12 5; Stephen Carlson: 4 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 11 0, week 12 4; Cole Kmet: 14 total, week 1 3, week 2 1, week 3 1, week 4 2, week 5 2, week 6 2, week 7 3, week 8 0, week 9 0, week 11 0, week 12 0."
+}
