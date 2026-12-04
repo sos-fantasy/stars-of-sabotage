@@ -1,0 +1,6 @@
+{
+ "title": "Bengals wide receiver targets by week 2026, Ja'Marr Chase 101 targets",
+ "description": "Ja'Marr Chase leads the Bengals wide receivers with 101 targets in 11 games. He had 5 targets in week 12, the team's last game. Bengals wide receivers, targets by week, 2026 season. Bye: week 6. Bengals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CIN",
+ "alt_text": "Line chart of Bengals wide receivers targets by week. Ja'Marr Chase: 101 total, week 1 4, week 2 9, week 3 12, week 4 3, week 5 10, week 7 7, week 8 16, week 9 12, week 10 14, week 11 9, week 12 5; Tee Higgins: 76 total, week 1 6, week 2 10, week 3 7, week 4 16, week 5 4, week 7 7, week 8 11, week 9 6, week 10 6, week 11 3, week 12 0; Dohnte Meyers: 31 total, week 1 1, week 2 1, week 3 5, week 4 9, week 5 2, week 7 2, week 8 3, week 9 3, week 10 2, week 11 2, week 12 1; Mitchell Tinsley: 9 total, week 1 0, week 2 0, week 3 0, week 4 7, week 5 0, week 7 1, week 8 0, week 9 1, week 10 0, week 11 0, week 12 0."
+}
