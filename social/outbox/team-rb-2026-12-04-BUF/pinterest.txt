@@ -1,0 +1,6 @@
+{
+ "title": "Bills running back carries by week 2026, James Cook III 241 carries",
+ "description": "James Cook III leads the Bills running backs with 241 carries in 11 games. He had 32 carries in week 12, the team's last game. Bills running backs, rushing attempts by week, 2026 season. Bye: week 7. Bills depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=BUF",
+ "alt_text": "Line chart of Bills running backs rushing attempts by week. James Cook III: 241 total, week 1 13, week 2 21, week 3 24, week 4 12, week 5 25, week 6 22, week 8 21, week 9 31, week 10 18, week 11 22, week 12 32; Ty Johnson: 8 total, week 1 0, week 2 0, week 3 0, week 4 1, week 5 0, week 6 1, week 8 4, week 9 1, week 10 0, week 11 1, week 12 0; Ray Davis: 21 total, week 1 1, week 2 0, week 3 0, week 4 1, week 5 2, week 6 1, week 8 6, week 9 2, week 10 3, week 11 1, week 12 4."
+}

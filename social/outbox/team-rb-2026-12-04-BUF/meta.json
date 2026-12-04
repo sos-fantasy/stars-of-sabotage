@@ -1,0 +1,63 @@
+{
+ "id": "team-rb-2026-12-04-BUF",
+ "type": "team",
+ "season": 2026,
+ "week": 13,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-04T22:00:58+00:00",
+ "rows": [
+  {
+   "name": "James Cook III",
+   "vals": [
+    13,
+    21,
+    24,
+    12,
+    25,
+    22,
+    21,
+    31,
+    18,
+    22,
+    32
+   ],
+   "total": 241
+  },
+  {
+   "name": "Ty Johnson",
+   "vals": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    4,
+    1,
+    0,
+    1,
+    0
+   ],
+   "total": 8
+  },
+  {
+   "name": "Ray Davis",
+   "vals": [
+    1,
+    0,
+    0,
+    1,
+    2,
+    1,
+    6,
+    2,
+    3,
+    1,
+    4
+   ],
+   "total": 21
+  }
+ ]
+}
