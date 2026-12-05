@@ -1,0 +1,6 @@
+{
+ "title": "Bills tight end targets by week 2026, Dalton Kincaid 43 targets",
+ "description": "Dalton Kincaid leads the Bills tight ends with 43 targets in 11 games. He had 2 targets in week 12, the team's last game. Bills tight ends, targets by week, 2026 season. Bye: week 7. Bills depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=BUF",
+ "alt_text": "Line chart of Bills tight ends targets by week. Dalton Kincaid: 43 total, week 1 6, week 2 8, week 3 3, week 4 2, week 5 2, week 6 8, week 8 6, week 9 3, week 10 3, week 11 0, week 12 2; Dawson Knox: 24 total, week 1 1, week 2 2, week 3 1, week 4 2, week 5 3, week 6 1, week 8 2, week 9 5, week 10 3, week 11 3, week 12 1; Keleki Latu: 5 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 8 0, week 9 1, week 10 0, week 11 4, week 12 0; Jackson Hawes: 4 total, week 1 0, week 2 0, week 3 1, week 4 0, week 5 0, week 6 0, week 8 2, week 9 1, week 10 0, week 11 0, week 12 0."
+}
