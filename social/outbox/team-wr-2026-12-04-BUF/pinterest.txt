@@ -1,0 +1,6 @@
+{
+ "title": "Bills wide receiver targets by week 2026, Khalil Shakir 60 targets",
+ "description": "Khalil Shakir leads the Bills wide receivers with 60 targets in 11 games. DJ Moore had 6 targets in week 12, the team's last game. Bills wide receivers, targets by week, 2026 season. Bye: week 7. Bills depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=BUF",
+ "alt_text": "Line chart of Bills wide receivers targets by week. DJ Moore: 54 total, week 1 8, week 2 0, week 3 10, week 4 2, week 5 0, week 6 0, week 8 7, week 9 5, week 10 6, week 11 10, week 12 6; Khalil Shakir: 60 total, week 1 6, week 2 6, week 3 3, week 4 8, week 5 3, week 6 6, week 8 6, week 9 4, week 10 3, week 11 9, week 12 6; Keon Coleman: 41 total, week 1 1, week 2 6, week 3 2, week 4 7, week 5 2, week 6 6, week 8 3, week 9 6, week 10 3, week 11 4, week 12 1; Joshua Palmer: 12 total, week 1 2, week 2 3, week 3 0, week 4 4, week 5 0, week 6 2, week 8 1, week 9 0, week 10 0, week 11 0, week 12 0."
+}
