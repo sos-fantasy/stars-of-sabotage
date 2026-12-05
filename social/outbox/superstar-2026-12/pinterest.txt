@@ -1,0 +1,6 @@
+{
+ "title": "Kris Brown, most missed field goals in an NFL season since 1999 (14 in 2001)",
+ "description": "Kris Brown came up empty on 14 field goal tries in 2001. Somewhere a holder is still spinning the laces and wondering what he did wrong. Brown finished 2 ahead of Rian Lindell (12), the next best that season. The single season record for field goals missed or blocked stands at 14 missed field goals. The worst plays in NFL history since 1999, ranked by Sabotage fantasy football scoring, at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/super-stars.html",
+ "alt_text": "Stars of Sabotage Super Star card: Kris Brown, 14 missed field goals, single season record for field goals missed or blocked. Breakdown: 14 missed FGs (206 points), 3 missed PATs (48 points)."
+}
