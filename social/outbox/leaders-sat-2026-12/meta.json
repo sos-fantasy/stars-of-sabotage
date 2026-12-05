@@ -1,0 +1,72 @@
+{
+ "id": "leaders-sat-2026-12",
+ "type": "leaders",
+ "season": 2026,
+ "week": 12,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-05T18:00:36+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Trey Smack",
+   "team": "GB",
+   "pts": 136
+  },
+  {
+   "rank": "2",
+   "name": "Harrison Butker",
+   "team": "KC",
+   "pts": 116
+  },
+  {
+   "rank": "3",
+   "name": "Eddy Pineiro",
+   "team": "SF",
+   "pts": 112
+  },
+  {
+   "rank": "4",
+   "name": "Ryan Fitzgerald",
+   "team": "CAR",
+   "pts": 108
+  },
+  {
+   "rank": "5",
+   "name": "Brandon Aubrey",
+   "team": "DAL",
+   "pts": 106
+  },
+  {
+   "rank": "6",
+   "name": "Drew Stevens",
+   "team": "WAS",
+   "pts": 100
+  },
+  {
+   "rank": "7",
+   "name": "Dominic Zvada",
+   "team": "NYG",
+   "pts": 96
+  },
+  {
+   "rank": "8",
+   "name": "Nick Folk",
+   "team": "ATL",
+   "pts": 82
+  },
+  {
+   "rank": "9",
+   "name": "Daniel Carlson",
+   "team": "MIA",
+   "pts": 80
+  },
+  {
+   "rank": "10",
+   "name": "Jason Myers",
+   "team": "SEA",
+   "pts": 76
+  }
+ ]
+}
