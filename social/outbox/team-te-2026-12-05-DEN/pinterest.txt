@@ -1,0 +1,6 @@
+{
+ "title": "Broncos tight end targets by week 2026, Evan Engram 40 targets",
+ "description": "Evan Engram leads the Broncos tight ends with 40 targets in 11 games. He had 2 targets in week 12, the team's last game. Broncos tight ends, targets by week, 2026 season. Bye: week 10. Broncos depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=DEN",
+ "alt_text": "Line chart of Broncos tight ends targets by week. Evan Engram: 40 total, week 1 5, week 2 1, week 3 2, week 4 5, week 5 4, week 6 2, week 7 3, week 8 3, week 9 5, week 11 8, week 12 2; Adam Trautman: 13 total, week 1 3, week 2 0, week 3 0, week 4 1, week 5 0, week 6 0, week 7 1, week 8 2, week 9 3, week 11 1, week 12 2; Nate Adkins: 11 total, week 1 0, week 2 3, week 3 2, week 4 0, week 5 0, week 6 0, week 7 0, week 8 2, week 9 0, week 11 2, week 12 2."
+}
