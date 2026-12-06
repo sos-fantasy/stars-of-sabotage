@@ -1,0 +1,6 @@
+{
+ "title": "Isaiah Likely vs Tyler Higbee, fantasy football stats through week 12 of 2026",
+ "description": "Isaiah Likely (NYG) vs Tyler Higbee (LA), two of the top 10 TEs in Sabotage points through week 12. Isaiah Likely leads by 30 (128 to 98). The biggest gap: Isaiah Likely has 39 more targets. Compare any players at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/compare.html?ids=00-0037838,00-0033110&season=2026",
+ "alt_text": "Stars of Sabotage comparison card, Isaiah Likely vs Tyler Higbee: Fumbles 2 to 2; Fumbles lost 0 to 2; Targets 85 to 46; Catches 57 to 32; Sabotage points 128 to 98."
+}
