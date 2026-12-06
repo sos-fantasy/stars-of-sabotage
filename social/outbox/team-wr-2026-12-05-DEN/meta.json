@@ -1,0 +1,80 @@
+{
+ "id": "team-wr-2026-12-05-DEN",
+ "type": "team",
+ "season": 2026,
+ "week": 13,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-06T00:00:41+00:00",
+ "rows": [
+  {
+   "name": "Jaylen Waddle",
+   "vals": [
+    3,
+    10,
+    7,
+    6,
+    5,
+    7,
+    7,
+    6,
+    1,
+    6,
+    8
+   ],
+   "total": 66
+  },
+  {
+   "name": "Courtland Sutton",
+   "vals": [
+    5,
+    4,
+    7,
+    6,
+    3,
+    3,
+    5,
+    4,
+    9,
+    2,
+    8
+   ],
+   "total": 56
+  },
+  {
+   "name": "Pat Bryant",
+   "vals": [
+    6,
+    1,
+    2,
+    3,
+    0,
+    0,
+    0,
+    0,
+    5,
+    4,
+    7
+   ],
+   "total": 28
+  },
+  {
+   "name": "Troy Franklin",
+   "vals": [
+    1,
+    2,
+    1,
+    0,
+    2,
+    1,
+    2,
+    2,
+    4,
+    2,
+    1
+   ],
+   "total": 18
+  }
+ ]
+}
