@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from the 11 Sunday afternoon games of week 13",
+ "description": "Trevor Lawrence put up 99 Sabotage points on 20 incompletions, 3 interceptions, 2 fumbles, 2 sacks and 5 carries. Top 7 saboteurs from the 11 Sunday afternoon games of week 13. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from the 11 Sunday afternoon games of week 13, with Sabotage points: 1. Trevor Lawrence JAX 99; 2. Kedon Slovis ARI 83; 3. Joe Burrow CIN 80; 4. Spencer Rattler NO 58; T-5. Andy Dalton ATL 57; T-5. J.J. McCarthy NYG 57; 7. Joe Milton III PHI 56."
+}

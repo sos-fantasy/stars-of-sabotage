@@ -1,0 +1,54 @@
+{
+ "id": "wreckage-2026-13",
+ "type": "wreckage",
+ "season": 2026,
+ "week": 13,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-07T14:01:06+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Trevor Lawrence",
+   "team": "JAX",
+   "pts": 99
+  },
+  {
+   "rank": "2",
+   "name": "Kedon Slovis",
+   "team": "ARI",
+   "pts": 83
+  },
+  {
+   "rank": "3",
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "pts": 80
+  },
+  {
+   "rank": "4",
+   "name": "Spencer Rattler",
+   "team": "NO",
+   "pts": 58
+  },
+  {
+   "rank": "T-5",
+   "name": "Andy Dalton",
+   "team": "ATL",
+   "pts": 57
+  },
+  {
+   "rank": "T-5",
+   "name": "J.J. McCarthy",
+   "team": "NYG",
+   "pts": 57
+  },
+  {
+   "rank": "7",
+   "name": "Joe Milton III",
+   "team": "PHI",
+   "pts": 56
+  }
+ ]
+}
