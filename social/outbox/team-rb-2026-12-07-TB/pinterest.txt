@@ -1,0 +1,6 @@
+{
+ "title": "Buccaneers running back carries by week 2026, Bucky Irving 230 carries",
+ "description": "Bucky Irving leads the Buccaneers running backs with 230 carries in 12 games. He had 30 carries in week 13, the team's last game. Buccaneers running backs, rushing attempts by week, 2026 season. Bye: week 10. Buccaneers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=TB",
+ "alt_text": "Line chart of Buccaneers running backs rushing attempts by week. Bucky Irving: 230 total, week 1 8, week 2 17, week 3 15, week 4 16, week 5 21, week 6 19, week 7 24, week 8 27, week 9 20, week 11 18, week 12 15, week 13 30; Sean Tucker: 15 total, week 1 0, week 2 0, week 3 0, week 4 3, week 5 5, week 6 0, week 7 7, week 8 0, week 9 0, week 11 0, week 12 0, week 13 0; Josh Williams: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 11 0, week 12 0, week 13 0; Kenny Gainwell: 67 total, week 1 5, week 2 2, week 3 3, week 4 3, week 5 4, week 6 2, week 7 14, week 8 25, week 9 5, week 11 4, week 12 0, week 13 0."
+}
