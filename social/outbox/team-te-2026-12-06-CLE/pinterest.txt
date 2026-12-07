@@ -1,0 +1,6 @@
+{
+ "title": "Browns tight end targets by week 2026, Harold Fannin Jr. 69 targets",
+ "description": "Harold Fannin Jr. leads the Browns tight ends with 69 targets in 11 games. He had 7 targets in week 12, the team's last game. Browns tight ends, targets by week, 2026 season. Bye: week 11. Browns depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CLE",
+ "alt_text": "Line chart of Browns tight ends targets by week. Harold Fannin Jr.: 69 total, week 1 3, week 2 6, week 3 9, week 4 5, week 5 4, week 6 3, week 7 9, week 8 12, week 9 2, week 10 9, week 12 7; Blake Whiteheart: 8 total, week 1 1, week 2 2, week 3 0, week 4 0, week 5 0, week 6 1, week 7 0, week 8 1, week 9 1, week 10 1, week 12 1; Carsen Ryan: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0; Zaire Mitchell-Paden: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0."
+}
