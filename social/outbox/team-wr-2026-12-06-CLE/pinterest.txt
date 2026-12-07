@@ -1,0 +1,6 @@
+{
+ "title": "Browns wide receiver targets by week 2026, KC Concepcion 71 targets",
+ "description": "KC Concepcion leads the Browns wide receivers with 71 targets in 11 games. He had 8 targets in week 12, the team's last game. Browns wide receivers, targets by week, 2026 season. Bye: week 11. Browns depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CLE",
+ "alt_text": "Line chart of Browns wide receivers targets by week. Denzel Boston: 62 total, week 1 4, week 2 7, week 3 4, week 4 7, week 5 7, week 6 5, week 7 8, week 8 11, week 9 7, week 10 2, week 12 0; KC Concepcion: 71 total, week 1 5, week 2 6, week 3 9, week 4 8, week 5 1, week 6 6, week 7 10, week 8 4, week 9 6, week 10 8, week 12 8; Jerry Jeudy: 40 total, week 1 4, week 2 1, week 3 0, week 4 3, week 5 7, week 6 4, week 7 4, week 8 1, week 9 4, week 10 4, week 12 8; Tylan Wallace: 11 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 1, week 7 0, week 8 1, week 9 1, week 10 2, week 12 6."
+}
