@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_13_HOU_PIT",
+ "type": "game",
+ "season": 2026,
+ "week": 13,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-07T18:05:19+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "C.J. Stroud",
+   "team": "HOU",
+   "pts": 45
+  },
+  {
+   "rank": "2",
+   "name": "Mason Rudolph",
+   "team": "PIT",
+   "pts": 33
+  },
+  {
+   "rank": "3",
+   "name": "Jaylen Warren",
+   "team": "PIT",
+   "pts": 24
+  },
+  {
+   "rank": "4",
+   "name": "David Montgomery",
+   "team": "HOU",
+   "pts": 15
+  },
+  {
+   "rank": "T-5",
+   "name": "Steelers defense",
+   "team": "PIT",
+   "pts": 14
+  },
+  {
+   "rank": "T-5",
+   "name": "Texans defense",
+   "team": "HOU",
+   "pts": 14
+  },
+  {
+   "rank": "T-5",
+   "name": "Woody Marks",
+   "team": "HOU",
+   "pts": 14
+  }
+ ]
+}

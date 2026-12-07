@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Steelers 13, Texans 10 (week 13)",
+ "description": "Nobody broke more things than C.J. Stroud: 14 incompletions, 1 interception, 1 sack and 2 carries, worth 45 points. Top 7 saboteurs from Steelers 13, Texans 10 (week 13). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Steelers 13, Texans 10 (week 13), with Sabotage points: 1. C.J. Stroud HOU 45; 2. Mason Rudolph PIT 33; 3. Jaylen Warren PIT 24; 4. David Montgomery HOU 15; T-5. Steelers defense PIT 14; T-5. Texans defense HOU 14; T-5. Woody Marks HOU 14."
+}
