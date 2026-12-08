@@ -1,0 +1,6 @@
+{
+ "title": "Top 6 fantasy football saboteurs from Seahawks 36, Cowboys 10 (week 13)",
+ "description": "Dak Prescott turned 2 interceptions, 1 fumble (lost), 8 incompletions, 2 sacks and 4 carries into 67 Sabotage points. Top 6 saboteurs from Seahawks 36, Cowboys 10 (week 13). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 6 saboteurs from Seahawks 36, Cowboys 10 (week 13), with Sabotage points: 1. Dak Prescott DAL 67; 2. Cowboys defense DAL 42; 3. Zach Charbonnet SEA 34; 4. Javonte Williams DAL 20; T-5. Emanuel Wilson SEA 16; T-5. Jason Myers SEA 16."
+}

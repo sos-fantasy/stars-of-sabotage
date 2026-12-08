@@ -1,0 +1,48 @@
+{
+ "id": "game-2026_13_DAL_SEA",
+ "type": "game",
+ "season": 2026,
+ "week": 13,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-08T14:01:02+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Dak Prescott",
+   "team": "DAL",
+   "pts": 67
+  },
+  {
+   "rank": "2",
+   "name": "Cowboys defense",
+   "team": "DAL",
+   "pts": 42
+  },
+  {
+   "rank": "3",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
+   "pts": 34
+  },
+  {
+   "rank": "4",
+   "name": "Javonte Williams",
+   "team": "DAL",
+   "pts": 20
+  },
+  {
+   "rank": "T-5",
+   "name": "Emanuel Wilson",
+   "team": "SEA",
+   "pts": 16
+  },
+  {
+   "rank": "T-5",
+   "name": "Jason Myers",
+   "team": "SEA",
+   "pts": 16
+  }
+ ]
+}
