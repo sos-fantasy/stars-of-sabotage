@@ -1,0 +1,6 @@
+{
+ "title": "Most catches in the NFL 2026, CeeDee Lamb, Trey McBride and Jaxon Smith-Njigba lead through week 13",
+ "description": "Top 10 in catches through week 13 of the 2026 season. CeeDee Lamb leads Trey McBride by 4. 9 of the top 10 are wide receivers. CeeDee Lamb (DAL) 100, Trey McBride (ARI) 96, Jaxon Smith-Njigba (SEA) 88, Amon-Ra St. Brown (DET) 83, Ja'Marr Chase (CIN) 82. Fantasy football where the worst plays score, every NFL player ranked at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=1&to=13",
+ "alt_text": "Stars of Sabotage leaderboard, top 10 in catches, weeks 1 to 13 of 2026: 1. CeeDee Lamb DAL 100; 2. Trey McBride ARI 96; 3. Jaxon Smith-Njigba SEA 88; 4. Amon-Ra St. Brown DET 83; 5. Ja'Marr Chase CIN 82; 6. Chris Olave NO 76; 7. Malik Nabers NYG 71; 8. Puka Nacua LA 70; 9. Justin Jefferson MIN 68; 10. Tetairoa McMillan CAR 66."
+}
