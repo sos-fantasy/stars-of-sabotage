@@ -1,0 +1,42 @@
+{
+ "id": "award-saboteur-2026-13",
+ "type": "award",
+ "season": 2026,
+ "week": 13,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-08T18:03:20+00:00",
+ "rows": [
+  {
+   "stat": "Incompletions",
+   "n": 20,
+   "each": "x 2",
+   "pts": 40
+  },
+  {
+   "stat": "Interceptions",
+   "n": 3,
+   "each": "x 10",
+   "pts": 30
+  },
+  {
+   "stat": "Sacks taken",
+   "n": 2,
+   "each": "x 5",
+   "pts": 10
+  },
+  {
+   "stat": "Fumbles",
+   "n": 2,
+   "each": "x 7",
+   "pts": 14
+  },
+  {
+   "stat": "Carries",
+   "n": 5,
+   "each": "x 1",
+   "pts": 5
+  }
+ ]
+}

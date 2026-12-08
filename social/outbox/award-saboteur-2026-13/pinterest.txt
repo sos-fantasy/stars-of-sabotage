@@ -1,0 +1,6 @@
+{
+ "title": "Trevor Lawrence, Saboteur of the Week for week 13 of 2026",
+ "description": "Trevor Lawrence kept both offenses guessing, mostly his own. 20 incompletions, 2 sacks, 3 interceptions, 2 fumbles, and 5 carries. 99 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=13&to=13",
+ "alt_text": "Stars of Sabotage Saboteur of the Week card for week 13: Trevor Lawrence, JAX. Incompletions 20, 40 points; Interceptions 3, 30 points; Sacks taken 2, 10 points; Fumbles 2, 14 points; Carries 5, 5 points. Total 99 sabotage points."
+}
