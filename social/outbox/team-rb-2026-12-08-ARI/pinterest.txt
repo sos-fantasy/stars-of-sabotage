@@ -1,0 +1,6 @@
+{
+ "title": "Cardinals running back carries by week 2026, Tyler Allgeier 151 carries",
+ "description": "Tyler Allgeier leads the Cardinals running backs with 151 carries in 13 games. He had 29 carries in week 13, the team's last game. Cardinals running backs, rushing attempts by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=ARI",
+ "alt_text": "Line chart of Cardinals running backs rushing attempts by week. Tyler Allgeier: 151 total, week 1 17, week 2 5, week 3 2, week 4 8, week 5 3, week 6 18, week 7 8, week 8 11, week 9 17, week 10 5, week 11 7, week 12 21, week 13 29; Bam Knight: 48 total, week 1 0, week 2 2, week 3 0, week 4 0, week 5 1, week 6 15, week 7 7, week 8 3, week 9 0, week 10 5, week 11 7, week 12 8, week 13 0; Evan Hull: 6 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 2, week 13 4; Jeremiyah Love: 76 total, week 1 11, week 2 9, week 3 21, week 4 14, week 5 12, week 6 0, week 7 0, week 8 9, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0."
+}
