@@ -1,0 +1,84 @@
+{
+ "id": "team-te-2026-12-07-TB",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-08T02:00:39+00:00",
+ "rows": [
+  {
+   "name": "Cade Otton",
+   "vals": [
+    5,
+    6,
+    6,
+    6,
+    4,
+    2,
+    1,
+    0,
+    8,
+    3,
+    8,
+    4
+   ],
+   "total": 53
+  },
+  {
+   "name": "Bauer Sharp",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    4,
+    1
+   ],
+   "total": 7
+  },
+  {
+   "name": "Payne Durham",
+   "vals": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 2
+  },
+  {
+   "name": "Ko Kieft",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 0
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "title": "Buccaneers tight end targets by week 2026, Cade Otton 53 targets",
+ "description": "Cade Otton leads the Buccaneers tight ends with 53 targets in 12 games. He had 4 targets in week 13, the team's last game. Buccaneers tight ends, targets by week, 2026 season. Bye: week 10. Buccaneers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=TB",
+ "alt_text": "Line chart of Buccaneers tight ends targets by week. Cade Otton: 53 total, week 1 5, week 2 6, week 3 6, week 4 6, week 5 4, week 6 2, week 7 1, week 8 0, week 9 8, week 11 3, week 12 8, week 13 4; Bauer Sharp: 7 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 1, week 7 0, week 8 0, week 9 0, week 11 1, week 12 4, week 13 1; Payne Durham: 2 total, week 1 0, week 2 0, week 3 1, week 4 0, week 5 1, week 6 0, week 7 0, week 8 0, week 9 0, week 11 0, week 12 0, week 13 0; Ko Kieft: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 11 0, week 12 0, week 13 0."
+}
