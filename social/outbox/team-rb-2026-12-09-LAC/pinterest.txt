@@ -1,0 +1,6 @@
+{
+ "title": "Chargers running back carries by week 2026, Omarion Hampton 176 carries",
+ "description": "Omarion Hampton leads the Chargers running backs with 176 carries in 12 games. He had 16 carries in week 13, the team's last game. Chargers running backs, rushing attempts by week, 2026 season. Bye: week 7. Chargers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LAC",
+ "alt_text": "Line chart of Chargers running backs rushing attempts by week. Omarion Hampton: 176 total, week 1 12, week 2 23, week 3 15, week 4 9, week 5 14, week 6 7, week 8 9, week 9 13, week 10 22, week 11 14, week 12 22, week 13 16; Keaton Mitchell: 52 total, week 1 4, week 2 5, week 3 8, week 4 10, week 5 6, week 6 2, week 8 4, week 9 7, week 10 3, week 11 0, week 12 0, week 13 3; Kimani Vidal: 50 total, week 1 0, week 2 0, week 3 1, week 4 5, week 5 8, week 6 7, week 8 8, week 9 7, week 10 2, week 11 7, week 12 5, week 13 0."
+}
