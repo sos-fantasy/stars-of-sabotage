@@ -1,0 +1,6 @@
+{
+ "title": "Trevor Lawrence, Butterfingers Award for week 13 of 2026",
+ "description": "The 2 fumbles from Trevor Lawrence gave the defense plenty to scramble for. 0 lost, 14 points. 99 Sabotage points in all. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=13&to=13",
+ "alt_text": "Stars of Sabotage Butterfingers Award card for week 13: Trevor Lawrence, JAX. Fumbles 2, 14 points. Total 14 fumble points."
+}
