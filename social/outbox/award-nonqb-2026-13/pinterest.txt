@@ -1,0 +1,6 @@
+{
+ "title": "Tony Pollard, Best Non-QB Saboteur for week 13 of 2026",
+ "description": "Tony Pollard put in the kind of shift that makes an offensive coordinator stare at the ceiling. 37 carries, and 1 catch. 39 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=13&to=13",
+ "alt_text": "Stars of Sabotage Best Non-QB Saboteur card for week 13: Tony Pollard, TEN. Carries 37, 37 points; Catch 1, 2 points. Total 39 sabotage points."
+}
