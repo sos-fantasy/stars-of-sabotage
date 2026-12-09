@@ -1,0 +1,84 @@
+{
+ "id": "dream-2026-13",
+ "type": "dream",
+ "season": 2026,
+ "week": 13,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-09T17:00:53+00:00",
+ "rows": [
+  {
+   "slot": "QB",
+   "names": [
+    "Trevor Lawrence"
+   ],
+   "pts": 99
+  },
+  {
+   "slot": "RB",
+   "names": [
+    "Tony Pollard"
+   ],
+   "pts": 39
+  },
+  {
+   "slot": "RB",
+   "names": [
+    "Tyler Allgeier"
+   ],
+   "pts": 38
+  },
+  {
+   "slot": "WR",
+   "names": [
+    "Justin Jefferson"
+   ],
+   "pts": 26
+  },
+  {
+   "slot": "WR",
+   "names": [
+    "Chris Godwin Jr."
+   ],
+   "pts": 25
+  },
+  {
+   "slot": "TE",
+   "names": [
+    "Trey McBride"
+   ],
+   "pts": 23
+  },
+  {
+   "slot": "FLEX",
+   "names": [
+    "Bucky Irving"
+   ],
+   "pts": 36
+  },
+  {
+   "slot": "SUPERFLEX",
+   "names": [
+    "Kedon Slovis"
+   ],
+   "pts": 83
+  },
+  {
+   "slot": "K",
+   "names": [
+    "Cam Little",
+    "Dominic Zvada",
+    "Eddy Pineiro"
+   ],
+   "pts": 16
+  },
+  {
+   "slot": "DEF",
+   "names": [
+    "Dolphins"
+   ],
+   "pts": 42
+  }
+ ]
+}
