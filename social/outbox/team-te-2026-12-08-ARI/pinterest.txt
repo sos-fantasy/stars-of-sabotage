@@ -1,0 +1,6 @@
+{
+ "title": "Cardinals tight end targets by week 2026, Trey McBride 126 targets",
+ "description": "Trey McBride leads the Cardinals tight ends with 126 targets in 13 games. He had 4 targets in week 13, the team's last game. Cardinals tight ends, targets by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=ARI",
+ "alt_text": "Line chart of Cardinals tight ends targets by week. Trey McBride: 126 total, week 1 13, week 2 10, week 3 11, week 4 12, week 5 10, week 6 9, week 7 13, week 8 8, week 9 8, week 10 5, week 11 14, week 12 9, week 13 4; Elijah Higgins: 24 total, week 1 0, week 2 0, week 3 3, week 4 2, week 5 3, week 6 3, week 7 3, week 8 4, week 9 2, week 10 0, week 11 1, week 12 3, week 13 0; Hunter Long: 6 total, week 1 0, week 2 0, week 3 1, week 4 1, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 2, week 11 1, week 12 0, week 13 1; Teagan Quitoriano: 3 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 2, week 6 0, week 7 0, week 8 0, week 9 1, week 10 0, week 11 0, week 12 0, week 13 0."
+}
