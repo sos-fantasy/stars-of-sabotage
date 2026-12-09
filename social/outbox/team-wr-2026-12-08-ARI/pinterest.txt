@@ -1,0 +1,6 @@
+{
+ "title": "Cardinals wide receiver targets by week 2026, Michael Wilson 88 targets",
+ "description": "Michael Wilson leads the Cardinals wide receivers with 88 targets in 13 games. Harrison Wallace III had 10 targets in week 13, the team's last game. Cardinals wide receivers, targets by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=ARI",
+ "alt_text": "Line chart of Cardinals wide receivers targets by week. Harrison Wallace III: 23 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 1, week 11 7, week 12 5, week 13 10; Simi Fehoko: 17 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 1, week 9 1, week 10 2, week 11 5, week 12 7, week 13 1; Michael Wilson: 88 total, week 1 7, week 2 7, week 3 17, week 4 13, week 5 7, week 6 7, week 7 8, week 8 15, week 9 7, week 10 0, week 11 0, week 12 0, week 13 0; Kendrick Bourne: 38 total, week 1 8, week 2 3, week 3 3, week 4 0, week 5 8, week 6 8, week 7 6, week 8 2, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0."
+}
