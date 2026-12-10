@@ -1,0 +1,18 @@
+{
+ "id": "award-kicker-2026-13",
+ "type": "award",
+ "season": 2026,
+ "week": 13,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-10T14:00:41+00:00",
+ "rows": [
+  {
+   "stat": "Missed extra point",
+   "n": 1,
+   "each": "x 16",
+   "pts": 16
+  }
+ ]
+}

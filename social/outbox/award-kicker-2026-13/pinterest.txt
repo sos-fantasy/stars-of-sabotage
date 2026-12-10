@@ -1,0 +1,6 @@
+{
+ "title": "Cam Little, Kicker of the Week for week 13 of 2026",
+ "description": "Cam Little kept the scoreboard operator guessing. 1 extra point missed or blocked. 16 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=13&to=13",
+ "alt_text": "Stars of Sabotage Kicker of the Week card for week 13: Cam Little, JAX. Missed extra point 1, 16 points. Total 16 kicking points."
+}
