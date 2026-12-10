@@ -1,0 +1,6 @@
+{
+ "title": "Chargers wide receiver targets by week 2026, Tre' Harris 53 targets",
+ "description": "Tre' Harris leads the Chargers wide receivers with 53 targets in 12 games. Ladd McConkey had 9 targets in week 13, the team's last game. Chargers wide receivers, targets by week, 2026 season. Bye: week 7. Chargers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LAC",
+ "alt_text": "Line chart of Chargers wide receivers targets by week. Ladd McConkey: 47 total, week 1 7, week 2 3, week 3 5, week 4 2, week 5 0, week 6 1, week 8 6, week 9 0, week 10 0, week 11 8, week 12 6, week 13 9; Quentin Johnston: 40 total, week 1 6, week 2 5, week 3 6, week 4 2, week 5 0, week 6 3, week 8 4, week 9 4, week 10 1, week 11 2, week 12 3, week 13 4; Tre' Harris: 53 total, week 1 6, week 2 3, week 3 7, week 4 5, week 5 4, week 6 0, week 8 3, week 9 7, week 10 5, week 11 2, week 12 8, week 13 3; KeAndre Lambert-Smith: 16 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 9, week 8 0, week 9 4, week 10 0, week 11 0, week 12 3, week 13 0."
+}

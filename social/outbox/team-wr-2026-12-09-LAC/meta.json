@@ -1,0 +1,84 @@
+{
+ "id": "team-wr-2026-12-09-LAC",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 2,
+ "built": "2026-12-10T00:00:49+00:00",
+ "rows": [
+  {
+   "name": "Ladd McConkey",
+   "vals": [
+    7,
+    3,
+    5,
+    2,
+    0,
+    1,
+    6,
+    0,
+    0,
+    8,
+    6,
+    9
+   ],
+   "total": 47
+  },
+  {
+   "name": "Quentin Johnston",
+   "vals": [
+    6,
+    5,
+    6,
+    2,
+    0,
+    3,
+    4,
+    4,
+    1,
+    2,
+    3,
+    4
+   ],
+   "total": 40
+  },
+  {
+   "name": "Tre' Harris",
+   "vals": [
+    6,
+    3,
+    7,
+    5,
+    4,
+    0,
+    3,
+    7,
+    5,
+    2,
+    8,
+    3
+   ],
+   "total": 53
+  },
+  {
+   "name": "KeAndre Lambert-Smith",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    0,
+    4,
+    0,
+    0,
+    3,
+    0
+   ],
+   "total": 16
+  }
+ ]
+}
