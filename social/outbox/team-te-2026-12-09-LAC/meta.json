@@ -1,0 +1,66 @@
+{
+ "id": "team-te-2026-12-09-LAC",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-10T02:01:07+00:00",
+ "rows": [
+  {
+   "name": "David Njoku",
+   "vals": [
+    5,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    2,
+    5
+   ],
+   "total": 19
+  },
+  {
+   "name": "Charlie Kolar",
+   "vals": [
+    0,
+    3,
+    0,
+    0,
+    4,
+    6,
+    4,
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "total": 26
+  },
+  {
+   "name": "Oronde Gadsden",
+   "vals": [
+    2,
+    2,
+    3,
+    8,
+    1,
+    5,
+    5,
+    3,
+    1,
+    0,
+    1,
+    1
+   ],
+   "total": 32
+  }
+ ]
+}

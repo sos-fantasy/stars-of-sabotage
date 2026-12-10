@@ -1,0 +1,6 @@
+{
+ "title": "Chargers tight end targets by week 2026, Oronde Gadsden 32 targets",
+ "description": "Oronde Gadsden leads the Chargers tight ends with 32 targets in 12 games. David Njoku had 5 targets in week 13, the team's last game. Chargers tight ends, targets by week, 2026 season. Bye: week 7. Chargers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LAC",
+ "alt_text": "Line chart of Chargers tight ends targets by week. David Njoku: 19 total, week 1 5, week 2 3, week 3 0, week 4 0, week 5 0, week 6 0, week 8 0, week 9 0, week 10 0, week 11 4, week 12 2, week 13 5; Charlie Kolar: 26 total, week 1 0, week 2 3, week 3 0, week 4 0, week 5 4, week 6 6, week 8 4, week 9 3, week 10 3, week 11 1, week 12 1, week 13 1; Oronde Gadsden: 32 total, week 1 2, week 2 2, week 3 3, week 4 8, week 5 1, week 6 5, week 8 5, week 9 3, week 10 1, week 11 0, week 12 1, week 13 1."
+}
