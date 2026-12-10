@@ -1,0 +1,84 @@
+{
+ "id": "team-rb-2026-12-10-KC",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-10T22:00:49+00:00",
+ "rows": [
+  {
+   "name": "Kenneth Walker III",
+   "vals": [
+    23,
+    24,
+    18,
+    22,
+    19,
+    14,
+    21,
+    18,
+    0,
+    0,
+    0,
+    20
+   ],
+   "total": 179
+  },
+  {
+   "name": "Emmett Johnson",
+   "vals": [
+    8,
+    2,
+    6,
+    0,
+    3,
+    0,
+    1,
+    6,
+    22,
+    23,
+    17,
+    1
+   ],
+   "total": 89
+  },
+  {
+   "name": "Jaydn Ott",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    5,
+    0,
+    0
+   ],
+   "total": 8
+  },
+  {
+   "name": "Brashard Smith",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 0
+  }
+ ]
+}

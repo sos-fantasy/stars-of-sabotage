@@ -1,0 +1,6 @@
+{
+ "title": "Chiefs running back carries by week 2026, Kenneth Walker III 179 carries",
+ "description": "Kenneth Walker III leads the Chiefs running backs with 179 carries in 12 games. He had 20 carries in week 13, the team's last game. Chiefs running backs, rushing attempts by week, 2026 season. Bye: week 5. Chiefs depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=KC",
+ "alt_text": "Line chart of Chiefs running backs rushing attempts by week. Kenneth Walker III: 179 total, week 1 23, week 2 24, week 3 18, week 4 22, week 6 19, week 7 14, week 8 21, week 9 18, week 10 0, week 11 0, week 12 0, week 13 20; Emmett Johnson: 89 total, week 1 8, week 2 2, week 3 6, week 4 0, week 6 3, week 7 0, week 8 1, week 9 6, week 10 22, week 11 23, week 12 17, week 13 1; Jaydn Ott: 8 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 0, week 7 0, week 8 0, week 9 3, week 10 0, week 11 5, week 12 0, week 13 0; Brashard Smith: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0."
+}
