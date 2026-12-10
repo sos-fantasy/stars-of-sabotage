@@ -1,0 +1,6 @@
+{
+ "title": "Dolphins defense, Defense of the Week for week 13 of 2026",
+ "description": "The Dolphins defense showed up dressed for the game and watched it like spectators. 41 allowed to the Broncos. 42 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=13&to=13",
+ "alt_text": "Stars of Sabotage Defense of the Week card for week 13: Dolphins defense, MIA. Points allowed 41, 42 points. Total 42 sabotage points."
+}
