@@ -1,0 +1,6 @@
+{
+ "title": "Top 8 fantasy football saboteurs from Vikings 10, Patriots 9 (week 14)",
+ "description": "Kirk Cousins turned 14 incompletions, 2 interceptions, 1 fumble (lost), 2 sacks and 2 carries into 77 Sabotage points. Top 8 saboteurs from Vikings 10, Patriots 9 (week 14). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 8 saboteurs from Vikings 10, Patriots 9 (week 14), with Sabotage points: 1. Kirk Cousins MIN 77; 2. Tommy DeVito NE 72; 3. Rhamondre Stevenson NE 21; 4. Aaron Jones MIN 16; T-5. Jordan Mason MIN 14; T-5. Justin Jefferson MIN 14; T-5. Patriots defense NE 14; T-5. Vikings defense MIN 14."
+}

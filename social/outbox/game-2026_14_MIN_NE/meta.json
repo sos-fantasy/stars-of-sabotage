@@ -1,0 +1,60 @@
+{
+ "id": "game-2026_14_MIN_NE",
+ "type": "game",
+ "season": 2026,
+ "week": 14,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-11T14:00:42+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "pts": 77
+  },
+  {
+   "rank": "2",
+   "name": "Tommy DeVito",
+   "team": "NE",
+   "pts": 72
+  },
+  {
+   "rank": "3",
+   "name": "Rhamondre Stevenson",
+   "team": "NE",
+   "pts": 21
+  },
+  {
+   "rank": "4",
+   "name": "Aaron Jones",
+   "team": "MIN",
+   "pts": 16
+  },
+  {
+   "rank": "T-5",
+   "name": "Jordan Mason",
+   "team": "MIN",
+   "pts": 14
+  },
+  {
+   "rank": "T-5",
+   "name": "Justin Jefferson",
+   "team": "MIN",
+   "pts": 14
+  },
+  {
+   "rank": "T-5",
+   "name": "Patriots defense",
+   "team": "NE",
+   "pts": 14
+  },
+  {
+   "rank": "T-5",
+   "name": "Vikings defense",
+   "team": "MIN",
+   "pts": 14
+  }
+ ]
+}
