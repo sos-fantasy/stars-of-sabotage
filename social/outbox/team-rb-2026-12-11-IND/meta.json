@@ -1,0 +1,66 @@
+{
+ "id": "team-rb-2026-12-11-IND",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-11T22:00:39+00:00",
+ "rows": [
+  {
+   "name": "Jonathan Taylor",
+   "vals": [
+    19,
+    24,
+    23,
+    20,
+    15,
+    21,
+    18,
+    8,
+    13,
+    16,
+    11,
+    21
+   ],
+   "total": 209
+  },
+  {
+   "name": "Seth McGowan",
+   "vals": [
+    0,
+    2,
+    4,
+    6,
+    5,
+    4,
+    11,
+    5,
+    6,
+    12,
+    3,
+    0
+   ],
+   "total": 58
+  },
+  {
+   "name": "DJ Giddens",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    1,
+    1
+   ],
+   "total": 8
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "title": "Colts running back carries by week 2026, Jonathan Taylor 209 carries",
+ "description": "Jonathan Taylor leads the Colts running backs with 209 carries in 12 games. He had 21 carries in week 12, the team's last game. Colts running backs, rushing attempts by week, 2026 season. Colts depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=IND",
+ "alt_text": "Line chart of Colts running backs rushing attempts by week. Jonathan Taylor: 209 total, week 1 19, week 2 24, week 3 23, week 4 20, week 5 15, week 6 21, week 7 18, week 8 8, week 9 13, week 10 16, week 11 11, week 12 21; Seth McGowan: 58 total, week 1 0, week 2 2, week 3 4, week 4 6, week 5 5, week 6 4, week 7 11, week 8 5, week 9 6, week 10 12, week 11 3, week 12 0; DJ Giddens: 8 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 6, week 9 0, week 10 0, week 11 1, week 12 1."
+}
