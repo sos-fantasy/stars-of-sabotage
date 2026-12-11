@@ -1,0 +1,6 @@
+{
+ "title": "Chiefs tight end targets by week 2026, Travis Kelce 71 targets",
+ "description": "Travis Kelce leads the Chiefs tight ends with 71 targets in 12 games. He had 7 targets in week 13, the team's last game. Chiefs tight ends, targets by week, 2026 season. Bye: week 5. Chiefs depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=KC",
+ "alt_text": "Line chart of Chiefs tight ends targets by week. Travis Kelce: 71 total, week 1 5, week 2 11, week 3 2, week 4 4, week 6 5, week 7 8, week 8 7, week 9 6, week 10 2, week 11 7, week 12 7, week 13 7; Noah Gray: 31 total, week 1 1, week 2 1, week 3 3, week 4 3, week 6 3, week 7 3, week 8 2, week 9 1, week 10 3, week 11 5, week 12 3, week 13 3; Jake Briningstool: 7 total, week 1 1, week 2 0, week 3 1, week 4 0, week 6 0, week 7 0, week 8 1, week 9 2, week 10 2, week 11 0, week 12 0, week 13 0; John FitzPatrick: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0."
+}
