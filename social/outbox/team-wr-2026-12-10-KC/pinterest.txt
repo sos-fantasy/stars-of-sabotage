@@ -1,0 +1,6 @@
+{
+ "title": "Chiefs wide receiver targets by week 2026, Xavier Worthy 61 targets",
+ "description": "Xavier Worthy leads the Chiefs wide receivers with 61 targets in 12 games. Josh Downs had 10 targets in week 13, the team's last game. Chiefs wide receivers, targets by week, 2026 season. Bye: week 5. Chiefs depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=KC",
+ "alt_text": "Line chart of Chiefs wide receivers targets by week. Rashee Rice: 56 total, week 1 2, week 2 6, week 3 9, week 4 0, week 6 0, week 7 0, week 8 8, week 9 7, week 10 6, week 11 6, week 12 5, week 13 7; Xavier Worthy: 61 total, week 1 6, week 2 7, week 3 2, week 4 7, week 6 7, week 7 6, week 8 6, week 9 6, week 10 3, week 11 4, week 12 3, week 13 4; Josh Downs: 24 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 5, week 11 5, week 12 4, week 13 10; Cyrus Allen: 23 total, week 1 1, week 2 0, week 3 0, week 4 1, week 6 2, week 7 2, week 8 3, week 9 1, week 10 4, week 11 4, week 12 1, week 13 4."
+}
