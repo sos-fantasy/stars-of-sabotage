@@ -1,0 +1,6 @@
+{
+ "title": "Matt Gay, most missed extra points in an NFL game since 1999 (3, Buccaneers vs Falcons 2019)",
+ "description": "Matt Gay failed on 3 extra points against the Falcons in Week 12, 2019. It is the kick nobody watches, and he made the whole stadium watch. Gay finished 1 ahead of Joey Slye (2), the next best that week. The single game record for extra points missed or blocked stands at 3 missed extra points. The worst plays in NFL history since 1999, ranked by Sabotage fantasy football scoring, at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/super-stars.html",
+ "alt_text": "Stars of Sabotage Super Star card: Matt Gay, 3 missed extra points, single game record for extra points missed or blocked. Breakdown: 3 missed PATs (48 points)."
+}
