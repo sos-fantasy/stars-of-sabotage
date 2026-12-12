@@ -1,0 +1,6 @@
+{
+ "title": "Colts wide receiver targets by week 2026, Laquon Treadwell 36 targets",
+ "description": "Laquon Treadwell leads the Colts wide receivers with 36 targets in 12 games. He had 3 targets in week 12, the team's last game. Colts wide receivers, targets by week, 2026 season. Colts depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=IND",
+ "alt_text": "Line chart of Colts wide receivers targets by week. Laquon Treadwell: 36 total, week 1 1, week 2 3, week 3 1, week 4 6, week 5 8, week 6 5, week 7 2, week 8 2, week 9 1, week 10 3, week 11 1, week 12 3; Anthony Gould: 10 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 1, week 10 4, week 11 3, week 12 2; Deion Burks: 15 total, week 1 0, week 2 0, week 3 0, week 4 2, week 5 2, week 6 2, week 7 1, week 8 1, week 9 1, week 10 2, week 11 3, week 12 1; Ashton Dulin: 16 total, week 1 1, week 2 0, week 3 0, week 4 6, week 5 0, week 6 0, week 7 0, week 8 0, week 9 2, week 10 2, week 11 4, week 12 1."
+}
