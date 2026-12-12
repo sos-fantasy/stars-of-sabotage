@@ -1,0 +1,6 @@
+{
+ "title": "Colts tight end targets by week 2026, Tyler Warren 70 targets",
+ "description": "Tyler Warren leads the Colts tight ends with 70 targets in 12 games. He had 9 targets in week 12, the team's last game. Colts tight ends, targets by week, 2026 season. Colts depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=IND",
+ "alt_text": "Line chart of Colts tight ends targets by week. Tyler Warren: 70 total, week 1 5, week 2 7, week 3 10, week 4 5, week 5 9, week 6 0, week 7 0, week 8 10, week 9 7, week 10 3, week 11 5, week 12 9; Will Mallory: 9 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 6, week 7 3, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0; Drew Ogletree: 8 total, week 1 1, week 2 1, week 3 0, week 4 0, week 5 1, week 6 0, week 7 2, week 8 0, week 9 0, week 10 2, week 11 0, week 12 1; Mo Alie-Cox: 6 total, week 1 0, week 2 0, week 3 1, week 4 0, week 5 2, week 6 1, week 7 2, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0."
+}
