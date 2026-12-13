@@ -1,0 +1,6 @@
+{
+ "title": "Cowboys running back carries by week 2026, Javonte Williams 231 carries",
+ "description": "Javonte Williams leads the Cowboys running backs with 231 carries in 13 games. He had 14 carries in week 13, the team's last game. Cowboys running backs, rushing attempts by week, 2026 season. Cowboys depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=DAL",
+ "alt_text": "Line chart of Cowboys running backs rushing attempts by week. Javonte Williams: 231 total, week 1 12, week 2 12, week 3 19, week 4 19, week 5 12, week 6 11, week 7 25, week 8 24, week 9 20, week 10 16, week 11 18, week 12 29, week 13 14; Tyler Goodson: 40 total, week 1 0, week 2 0, week 3 6, week 4 3, week 5 0, week 6 2, week 7 10, week 8 7, week 9 12, week 10 0, week 11 0, week 12 0, week 13 0."
+}
