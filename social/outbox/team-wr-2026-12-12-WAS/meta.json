@@ -1,0 +1,84 @@
+{
+ "id": "team-wr-2026-12-12-WAS",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-13T00:00:43+00:00",
+ "rows": [
+  {
+   "name": "Stefon Diggs",
+   "vals": [
+    9,
+    6,
+    7,
+    9,
+    0,
+    7,
+    6,
+    5,
+    10,
+    6,
+    7,
+    5
+   ],
+   "total": 77
+  },
+  {
+   "name": "Antonio Williams",
+   "vals": [
+    4,
+    3,
+    4,
+    8,
+    3,
+    4,
+    7,
+    6,
+    2,
+    11,
+    4,
+    0
+   ],
+   "total": 56
+  },
+  {
+   "name": "Treylon Burks",
+   "vals": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    5,
+    0,
+    3,
+    3,
+    2,
+    3
+   ],
+   "total": 33
+  },
+  {
+   "name": "Terry McLaurin",
+   "vals": [
+    4,
+    9,
+    9,
+    0,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 27
+  }
+ ]
+}
