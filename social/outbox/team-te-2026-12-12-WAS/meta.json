@@ -1,0 +1,84 @@
+{
+ "id": "team-te-2026-12-12-WAS",
+ "type": "team",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-13T02:01:00+00:00",
+ "rows": [
+  {
+   "name": "Chig Okonkwo",
+   "vals": [
+    3,
+    0,
+    0,
+    4,
+    6,
+    7,
+    4,
+    7,
+    8,
+    5,
+    7,
+    6
+   ],
+   "total": 57
+  },
+  {
+   "name": "Ben Sinnott",
+   "vals": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    2
+   ],
+   "total": 8
+  },
+  {
+   "name": "John Bates",
+   "vals": [
+    3,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 6
+  },
+  {
+   "name": "Colson Yankoff",
+   "vals": [
+    0,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 5
+  }
+ ]
+}
