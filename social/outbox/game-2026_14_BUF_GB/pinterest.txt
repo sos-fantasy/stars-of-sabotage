@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Bills 40, Packers 37 (week 14)",
+ "description": "The Bills defense allowed 37 points and topped the list with 42. Top 7 saboteurs from Bills 40, Packers 37 (week 14). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Bills 40, Packers 37 (week 14), with Sabotage points: T-1. Bills defense BUF 42; T-1. Packers defense GB 42; 3. Josh Allen BUF 39; T-4. DJ Moore BUF 32; T-4. Tyler Bass BUF 32; 6. Trey Smack GB 28; 7. Josh Jacobs GB 25."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_14_BUF_GB",
+ "type": "game",
+ "season": 2026,
+ "week": 14,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-14T18:01:31+00:00",
+ "rows": [
+  {
+   "rank": "T-1",
+   "name": "Bills defense",
+   "team": "BUF",
+   "pts": 42
+  },
+  {
+   "rank": "T-1",
+   "name": "Packers defense",
+   "team": "GB",
+   "pts": 42
+  },
+  {
+   "rank": "3",
+   "name": "Josh Allen",
+   "team": "BUF",
+   "pts": 39
+  },
+  {
+   "rank": "T-4",
+   "name": "DJ Moore",
+   "team": "BUF",
+   "pts": 32
+  },
+  {
+   "rank": "T-4",
+   "name": "Tyler Bass",
+   "team": "BUF",
+   "pts": 32
+  },
+  {
+   "rank": "6",
+   "name": "Trey Smack",
+   "team": "GB",
+   "pts": 28
+  },
+  {
+   "rank": "7",
+   "name": "Josh Jacobs",
+   "team": "GB",
+   "pts": 25
+  }
+ ]
+}
