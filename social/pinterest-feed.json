@@ -1,14 +1,5 @@
 [
  {
-  "id": "wreckage-2026-11",
-  "title": "Top 7 fantasy football saboteurs from the 10 Sunday afternoon games of week 11",
-  "description": "Fernando Mendoza put up 98 Sabotage points on 19 incompletions, 1 interception (returned for a touchdown), 5 sacks and 4 carries. Top 7 saboteurs from the 10 Sunday afternoon games of week 11. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/?season=2026&from=11&to=11&card=wreckage-2026-11",
-  "image": "https://starsofsabotage.com/assets/social/auto/wreckage-2026-11.jpg",
-  "image_bytes": 212909,
-  "published": "2026-11-23T21:15:43+00:00"
- },
- {
   "id": "game-2026_11_MIN_SF",
   "title": "Top 7 fantasy football saboteurs from 49ers 35, Vikings 10 (week 11)",
   "description": "Kirk Cousins turned 1 interception (returned for a touchdown), 12 incompletions, 1 fumble, 1 sack and 1 carry into 68 Sabotage points. Top 7 saboteurs from 49ers 35, Vikings 10 (week 11). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-13-DAL.jpg",
   "image_bytes": 173017,
   "published": "2026-12-14T00:00:35+00:00"
+ },
+ {
+  "id": "team-te-2026-12-13-DAL",
+  "title": "Cowboys tight end targets by week 2026, Brevyn Spann-Ford 30 targets",
+  "description": "Brevyn Spann-Ford leads the Cowboys tight ends with 30 targets in 13 games. He had 3 targets in week 13, the team's last game. Cowboys tight ends, targets by week, 2026 season. Cowboys depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=DAL",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-13-DAL.jpg",
+  "image_bytes": 155563,
+  "published": "2026-12-14T02:00:41+00:00"
  }
 ]
