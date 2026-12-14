@@ -1,0 +1,6 @@
+{
+ "title": "Cowboys wide receiver targets by week 2026, CeeDee Lamb 152 targets",
+ "description": "CeeDee Lamb leads the Cowboys wide receivers with 152 targets in 13 games. He had 9 targets in week 13, the team's last game. Cowboys wide receivers, targets by week, 2026 season. Cowboys depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=DAL",
+ "alt_text": "Line chart of Cowboys wide receivers targets by week. CeeDee Lamb: 152 total, week 1 8, week 2 9, week 3 8, week 4 21, week 5 5, week 6 18, week 7 12, week 8 11, week 9 16, week 10 13, week 11 12, week 12 10, week 13 9; George Pickens: 104 total, week 1 6, week 2 8, week 3 11, week 4 3, week 5 13, week 6 11, week 7 6, week 8 4, week 9 0, week 10 18, week 11 10, week 12 9, week 13 5; Ryan Flournoy: 60 total, week 1 4, week 2 6, week 3 8, week 4 5, week 5 4, week 6 9, week 7 4, week 8 4, week 9 3, week 10 7, week 11 1, week 12 0, week 13 5; KaVontae Turpin: 14 total, week 1 1, week 2 0, week 3 2, week 4 0, week 5 4, week 6 0, week 7 0, week 8 0, week 9 0, week 10 3, week 11 1, week 12 3, week 13 0."
+}

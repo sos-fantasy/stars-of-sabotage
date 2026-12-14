@@ -1,14 +1,5 @@
 [
  {
-  "id": "game-2026_11_IND_HOU",
-  "title": "Top 7 fantasy football saboteurs from Texans 26, Colts 3 (week 11)",
-  "description": "Daniel Jones put up 51 Sabotage points on 15 incompletions, 1 interception, 2 sacks and 1 carry. Top 7 saboteurs from Texans 26, Colts 3 (week 11). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/?season=2026&from=11&to=11&card=game-2026_11_IND_HOU",
-  "image": "https://starsofsabotage.com/assets/social/auto/game-2026_11_IND_HOU.jpg",
-  "image_bytes": 184029,
-  "published": "2026-11-20T20:02:25+00:00"
- },
- {
   "id": "wreckage-2026-11",
   "title": "Top 7 fantasy football saboteurs from the 10 Sunday afternoon games of week 11",
   "description": "Fernando Mendoza put up 98 Sabotage points on 19 incompletions, 1 interception (returned for a touchdown), 5 sacks and 4 carries. Top 7 saboteurs from the 10 Sunday afternoon games of week 11. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-13-DAL.jpg",
   "image_bytes": 145760,
   "published": "2026-12-13T22:00:44+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-13-DAL",
+  "title": "Cowboys wide receiver targets by week 2026, CeeDee Lamb 152 targets",
+  "description": "CeeDee Lamb leads the Cowboys wide receivers with 152 targets in 13 games. He had 9 targets in week 13, the team's last game. Cowboys wide receivers, targets by week, 2026 season. Cowboys depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=DAL",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-13-DAL.jpg",
+  "image_bytes": 173017,
+  "published": "2026-12-14T00:00:35+00:00"
  }
 ]
