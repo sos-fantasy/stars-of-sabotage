@@ -40,6 +40,11 @@ SOCIAL = ROOT / "social"
 OUTBOX = SOCIAL / "outbox"
 POSTED = SOCIAL / "posted.json"
 PENDING = SOCIAL / "pending.json"
+# Cards that crashed while building (not CardError). A failed card is skipped by later scheduled
+# runs, so one broken card fails one run instead of every run for the 12-hour window (Dec 12-13,
+# 2026: 50 failed runs on team-rb-2026-12-12-WAS). A manual run with --card still tries it, and a
+# success there removes it from this log.
+FAILED = SOCIAL / "failed.json"
 AUTO = ROOT / "site" / "assets" / "social" / "auto"
 SITE = "https://starsofsabotage.com/assets/social/auto/"
 
@@ -53,7 +58,7 @@ def config() -> dict:
 
 
 def done_ids() -> set[str]:
-    ids = set(_json(POSTED, {}).keys())
+    ids = set(_json(POSTED, {}).keys()) | set(_json(FAILED, {}).keys())
     if OUTBOX.exists():
         ids |= {p.name for p in OUTBOX.iterdir() if p.is_dir()}
     return ids
@@ -87,7 +92,8 @@ def write_outbox(card: dict, mode: str) -> Path:
     mod = {"team": team_chart, "award": awards, "dream": dream, "leaders": leaders,
            "compare": compare, "superstar": superstar}.get(card["type"])
     html = mod.card_html if mod else card_html.top_card
-    trim = render_fit(lambda t: html(card, t), d / "card.jpg", height=getattr(mod, "HEIGHT", 1350))
+    trim = render_fit(lambda t: html(card, t), d / "card.jpg", height=getattr(mod, "HEIGHT", 1350),
+                      trims=getattr(mod, "TRIMS", (0, 1, 2)))
     caps = mod.captions(card) if mod else top7.captions(card)
     for platform, text in caps.items():
         (d / f"{platform}.txt").write_text(text + "\n", encoding="utf-8")
@@ -148,7 +154,7 @@ def cmd_build(a) -> int:
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 f.write(f"due={len(todo)}\n")
         return 0
-    failures, pending = 0, _json(PENDING, [])
+    failures, pending, failed = 0, _json(PENDING, []), _json(FAILED, {})
     for slot in todo:
         mode = cfg["mode"].get(slot["type"], "off")
         if mode == "off":
@@ -157,6 +163,7 @@ def cmd_build(a) -> int:
             card = build_card(slot, data, season)
             d = write_outbox(card, mode)
             print(f"built {card['id']} ({mode}) -> {d.relative_to(ROOT)}")
+            failed.pop(card["id"], None)
             if mode == "live":
                 AUTO.mkdir(parents=True, exist_ok=True)
                 shutil.copy(d / "card.jpg", AUTO / f"{card['id']}.jpg")
@@ -176,10 +183,14 @@ def cmd_build(a) -> int:
             # Not failures: data still arriving, or an award nobody earned this week (no card).
             if not any(s in str(e) for s in ("no final score", "not all final", "missing", "nobody qualified")):
                 failures += 1
-        except Exception:
+        except Exception as e:
             traceback.print_exc()
             failures += 1
+            failed[slot["id"]] = {"error": f"{type(e).__name__}: {e}",
+                                  "at": now.astimezone(timezone.utc).isoformat(timespec="seconds")}
+            print(f"FAILED {slot['id']}: logged to social/failed.json; scheduled runs skip it from now on")
     PENDING.write_text(json.dumps(pending, indent=1) + "\n") if pending else PENDING.unlink(missing_ok=True)
+    FAILED.write_text(json.dumps(failed, indent=1) + "\n") if failed else FAILED.unlink(missing_ok=True)
     return 1 if failures else 0
 
 

@@ -498,3 +498,106 @@ def test_pinterest_feed_only_evergreen_types():
 def yaml_cfg():
     import yaml
     return yaml.safe_load((Path(__file__).resolve().parents[1] / "social" / "config.yml").read_text())
+
+
+# Dec 14, 2026: team-rb-2026-12-12-WAS overflowed at every trim level and failed 50 runs in a row.
+# Commanders running back carries from depth.json, weeks 1-14 (bye week 7).
+WAS_WEEKS = [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14]
+WAS_RB = {
+    "jcm": ("Jacory Croskey-Merritt", [16, 12, 19, 9, 11, 0, 0, 0, 0, 13, 12, 14, 17]),
+    "ekeler": ("Austin Ekeler", [0, 0, 0, 4, 3, 1, 8, 8, 9, 7, 6, 2, 5]),
+    "white": ("Rachaad White", [7, 7, 8, 0, 7, 7, 11, 7, 11, 0, 4, 0, 5]),
+    "henry": ("Robert Henry Jr.", [0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]),
+    "mcnichols": ("Jeremy McNichols", [0, 0, 0, 0, 0, 5, 5, 0, 0, 0, 0, 0, 0]),
+}
+
+
+def _was_depth():
+    usage = {k: [[w, c, 0, 50, 0, True] for w, c in zip(WAS_WEEKS, vals)] for k, (_, vals) in WAS_RB.items()}
+    rb = [{"id": k, "name": name, "rank": i + 1} for i, (k, (name, _)) in enumerate(WAS_RB.items())]
+    return {"week": 15, "teams": {"WAS": {"games": WAS_WEEKS, "RB": rb, "usage": usage}}}
+
+
+def test_commanders_rb_card_numbers():
+    import team_chart as tc
+    from datetime import date
+    c = tc.build(_was_depth(), "WAS", "RB", date(2026, 12, 12), 2026)
+    # Totals: Croskey-Merritt 16+12+19+9+11+13+12+14+17 = 123; White 7+7+8+7+7+11+7+11+4+5 = 74;
+    # Ekeler 4+3+1+8+8+9+7+6+2+5 = 53; McNichols 5+5 = 10; Henry 2 (left off, 5th).
+    # Shown in depth chart order, not total order.
+    assert [(r["name"], r["total"]) for r in c["rows"]] == [
+        ("Jacory Croskey-Merritt", 123), ("Austin Ekeler", 53), ("Rachaad White", 74), ("Jeremy McNichols", 10)]
+    assert c["left"] == 1 and c["byes"] == [7]
+    jcm = c["rows"][0]  # last 3 = (12+14+17)/3 = 14.33 -> 14.3; last game 17
+    assert (jcm["last3"], jcm["last"]) == (14.3, 17)
+
+
+def test_team_chart_trim3_drops_only_the_legend():
+    import team_chart as tc
+    from datetime import date
+    c = tc.build(_was_depth(), "WAS", "RB", date(2026, 12, 12), 2026)
+    assert tc.TRIMS == (0, 1, 2, 3)
+    t2, t3 = tc.card_html(c, 2), tc.card_html(c, 3)
+    assert 'class="legend"' in t2 and 'class="legend"' not in t3
+    # The table still names every player with the color dot, so nothing is lost.
+    for r in c["rows"]:
+        assert r["name"] in t3.split("<table>")[1] and r["color"] in t3.split("<table>")[1]
+
+
+def test_commanders_rb_card_fits(tmp_path):
+    pytest.importorskip("playwright")
+    import team_chart as tc
+    from datetime import date
+    from render import render_fit
+    c = tc.build(_was_depth(), "WAS", "RB", date(2026, 12, 12), 2026)
+    try:
+        level = render_fit(lambda t: tc.card_html(c, t), tmp_path / "card.jpg", trims=tc.TRIMS)
+    except Exception as e:  # no Chromium on this machine (the scoring test step installs none)
+        if "Executable doesn't exist" in str(e):
+            pytest.skip("Chromium not installed")
+        raise
+    assert level == 3 and (tmp_path / "card.jpg").exists()
+
+
+def test_crashed_card_fails_once_then_is_skipped(tmp_path, monkeypatch):
+    import argparse
+    import importlib.util
+    # Loaded by path: pipeline/run.py is also named "run".
+    spec = importlib.util.spec_from_file_location(
+        "social_run", Path(__file__).resolve().parents[1] / "pipeline" / "social" / "run.py")
+    run = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(run)
+    social = tmp_path / "social"
+    social.mkdir()
+    for name, path in [("FAILED", "failed.json"), ("POSTED", "posted.json"), ("PENDING", "pending.json")]:
+        monkeypatch.setattr(run, name, social / path)
+    monkeypatch.setattr(run, "OUTBOX", social / "outbox")
+    monkeypatch.setattr(run, "ROOT", tmp_path)
+    (tmp_path / "meta.json").write_text('{"season": 2026}')
+    due = datetime(2026, 12, 12, 17, tzinfo=ET)
+    slot = {"id": "team-rb-2026-12-12-WAS", "type": "team", "due": due}
+    monkeypatch.setattr(run, "config", lambda: {"mode": {"team": "live"}})
+    monkeypatch.setattr(run.top7, "load", lambda d, s: {"games": []})
+    monkeypatch.setattr(run.schedule, "slots", lambda *a, **k: [slot])
+    monkeypatch.setattr(run, "team_charts", lambda cfg, depth: None)
+    calls = []
+
+    def broken(s, data, season):
+        calls.append(s["id"])
+        raise RuntimeError("card.jpg: card overflows at every trim level")
+    monkeypatch.setattr(run, "build_card", broken)
+    args = lambda now, card=None: argparse.Namespace(  # noqa: E731
+        data=str(tmp_path), season=None, now=now, card=card, plan=False)
+    # First run in the window: fails and logs the card.
+    assert run.cmd_build(args("2026-12-12T22:00:00+00:00")) == 1
+    log = run._json(run.FAILED, {})
+    assert log["team-rb-2026-12-12-WAS"]["error"].startswith("RuntimeError: card.jpg")
+    # Fifteen minutes later, still inside the 12-hour window: skipped, run passes.
+    assert run.cmd_build(args("2026-12-12T22:15:00+00:00")) == 0
+    assert calls == ["team-rb-2026-12-12-WAS"]
+    # A manual run by card ID still tries it, and a success clears the log.
+    monkeypatch.setattr(run, "build_card", lambda s, d, y: {"id": s["id"]})
+    monkeypatch.setattr(run, "write_outbox", lambda card, mode: social / "outbox" / card["id"])
+    monkeypatch.setattr(run, "config", lambda: {"mode": {"team": "dry-run"}})
+    assert run.cmd_build(args("2026-12-13T12:00:00+00:00", card="team-rb-2026-12-12-WAS")) == 0
+    assert not run.FAILED.exists()

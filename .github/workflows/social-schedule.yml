@@ -86,8 +86,10 @@ jobs:
             for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
           fi
 
+      # !cancelled(): cards that built fine still go out when another card in the same run failed
+      # (Dec 12-13, 2026: the WAS WR and TE cards waited 13 hours behind a broken RB card).
       - name: Host live images on the site
-        if: hashFiles('social/pending.json') != ''
+        if: "!cancelled() && hashFiles('social/pending.json') != ''"
         run: |
           mkdir -p live/assets/social/auto
           cp site/assets/social/auto/*.jpg live/assets/social/auto/
@@ -102,7 +104,7 @@ jobs:
           fi
 
       - name: Post live cards
-        if: hashFiles('social/pending.json') != ''
+        if: "!cancelled() && hashFiles('social/pending.json') != ''"
         run: |
           # Reload the posting log from GitHub right before posting, in case another run saved since.
           git pull -q --rebase origin main

@@ -31,6 +31,11 @@ KINDS = {  # pos: (hour ET, usage index, plural noun, singular noun, title words
 }
 COLORS = ["#3987e5", "#d95926", "#199e70", "#c98500"]  # site --s1..--s4, validated on #15140f
 SITE = "https://starsofsabotage.com"
+# Trim levels, tried in order until the card fits: 1 drops the "more players" note, 2 the mascot,
+# 3 the legend (the table repeats each player's color dot and name). Level 3 added Dec 14, 2026:
+# team-rb-2026-12-12-WAS ran 36 px over at level 2 (3-line "COMMANDERS RUNNING BACKS" headline
+# plus a 2-line legend) and failed every run for 12 hours.
+TRIMS = (0, 1, 2, 3)
 
 
 def rotation(team_codes) -> list[str]:
@@ -140,7 +145,7 @@ def card_html(card: dict, trim: int = 0) -> str:
     weeks = card["weeks"]
     sub = f"{card['season']} SEASON · WEEKS {weeks[0]} TO {weeks[-1]}" + (
         f" · BYE: WEEK {', '.join(map(str, card['byes']))}" if card["byes"] else "")
-    legend = "".join(f'<span><i style="background:{r["color"]}"></i>{escape(r["name"])}</span>' for r in card["rows"])
+    legend = "" if trim >= 3 else "".join(f'<span><i style="background:{r["color"]}"></i>{escape(r["name"])}</span>' for r in card["rows"])
     unit = card["plural"].upper()
     body = "".join(
         f'<tr><td><i style="background:{r["color"]}"></i>{escape(r["name"])}</td><td>{r["total"]}</td>'
@@ -175,7 +180,7 @@ td:not(:first-child){{font-family:Anton,Impact,sans-serif;font-size:32px}}
 </style></head><body><div class="card"><div class="bar0"></div>
 <div class="head"><div><div class="eb">DEPTH CHART USAGE</div><div class="sub">{sub_html(sub)}</div>
 <h1>{escape(card['nick'])} {escape(a)}<br><span>{escape(b)}</span></h1></div>{mascot}</div>
-<div class="legend">{legend}</div>
+{f'<div class="legend">{legend}</div>' if legend else ""}
 <div class="chart">{_chart_svg(card)}</div>
 <table><tr><th>PLAYER</th><th>SEASON</th><th>LAST 3 AVG</th><th>LAST GAME</th></tr>{body}</table>
 {note}<div class="grow"></div>
