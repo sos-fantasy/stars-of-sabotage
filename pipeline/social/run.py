@@ -25,6 +25,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alerts  # noqa: E402
 import card_html  # noqa: E402
 import post_times as schedule  # noqa: E402
 import awards  # noqa: E402
@@ -42,8 +43,9 @@ POSTED = SOCIAL / "posted.json"
 PENDING = SOCIAL / "pending.json"
 # Cards that crashed while building (not CardError). A failed card is skipped by later scheduled
 # runs, so one broken card fails one run instead of every run for the 12-hour window (Dec 12-13,
-# 2026: 50 failed runs on team-rb-2026-12-12-WAS). A manual run with --card still tries it, and a
-# success there removes it from this log.
+# 2026: 50 failed runs on team-rb-2026-12-12-WAS). A manual run with --card or --retry-failed
+# tries it again, and a success removes it from this log. Each entry keeps its GitHub issue number
+# (alerts.py); --retry-failed skips cards whose issue the owner closed.
 FAILED = SOCIAL / "failed.json"
 AUTO = ROOT / "site" / "assets" / "social" / "auto"
 SITE = "https://starsofsabotage.com/assets/social/auto/"
@@ -145,7 +147,19 @@ def cmd_build(a) -> int:
                                leaders_on=cfg["mode"].get("leaders", "off") != "off",
                                compare_on=cfg["mode"].get("compare", "off") != "off",
                                superstar_on=cfg["mode"].get("superstar", "off") != "off")
-    todo = [s for s in all_slots if s["id"] == a.card] if a.card else schedule.due(all_slots, now, done_ids())
+    failed = _json(FAILED, {})
+    if a.card:
+        todo = [s for s in all_slots if s["id"] == a.card]
+        if not todo:  # a typo used to build nothing and pass quietly
+            print(f"::error title=No card named {a.card}::Check the card ID. Failed cards are listed in "
+                  f"social/failed.json, or tick Retry failed cards instead.")
+            return 1
+    elif a.retry_failed:
+        todo = [s for s in all_slots if s["id"] in failed and alerts.is_open(failed[s["id"]].get("issue"))]
+        if not todo:
+            print("::notice title=Nothing to retry::No failed cards with an open issue.")
+    else:
+        todo = schedule.due(all_slots, now, done_ids())
     todo = [t for t in todo if cfg["mode"].get(t["type"], "off") != "off"]
     print(f"{now.isoformat(timespec='minutes')}: {len(todo)} card(s) due: {', '.join(t['id'] for t in todo) or 'none'}")
     if a.plan:
@@ -154,7 +168,7 @@ def cmd_build(a) -> int:
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
                 f.write(f"due={len(todo)}\n")
         return 0
-    failures, pending, failed = 0, _json(PENDING, []), _json(FAILED, {})
+    failures, pending = 0, _json(PENDING, [])
     for slot in todo:
         mode = cfg["mode"].get(slot["type"], "off")
         if mode == "off":
@@ -163,7 +177,8 @@ def cmd_build(a) -> int:
             card = build_card(slot, data, season)
             d = write_outbox(card, mode)
             print(f"built {card['id']} ({mode}) -> {d.relative_to(ROOT)}")
-            failed.pop(card["id"], None)
+            if card["id"] in failed:
+                alerts.resolved(card["id"], failed.pop(card["id"]).get("issue"))
             if mode == "live":
                 AUTO.mkdir(parents=True, exist_ok=True)
                 shutil.copy(d / "card.jpg", AUTO / f"{card['id']}.jpg")
@@ -186,8 +201,10 @@ def cmd_build(a) -> int:
         except Exception as e:
             traceback.print_exc()
             failures += 1
-            failed[slot["id"]] = {"error": f"{type(e).__name__}: {e}",
-                                  "at": now.astimezone(timezone.utc).isoformat(timespec="seconds")}
+            entry = {**failed.get(slot["id"], {}), "error": f"{type(e).__name__}: {e}",
+                     "at": now.astimezone(timezone.utc).isoformat(timespec="seconds")}
+            alerts.annotate(slot["id"], entry["error"])
+            failed[slot["id"]] = alerts.report(slot["id"], entry, slot.get("due"))
             print(f"FAILED {slot['id']}: logged to social/failed.json; scheduled runs skip it from now on")
     PENDING.write_text(json.dumps(pending, indent=1) + "\n") if pending else PENDING.unlink(missing_ok=True)
     FAILED.write_text(json.dumps(failed, indent=1) + "\n") if failed else FAILED.unlink(missing_ok=True)
@@ -277,6 +294,8 @@ def main(argv=None) -> int:
     b.add_argument("--season", type=int)
     b.add_argument("--now")
     b.add_argument("--card")
+    b.add_argument("--retry-failed", action="store_true",
+                   help="build every card in social/failed.json whose issue is still open")
     b.add_argument("--plan", action="store_true", help="only report what is due; build nothing")
     p = sub.add_parser("publish")
     p.add_argument("--wait", type=int, default=1200, help="seconds to wait for the image to go live")

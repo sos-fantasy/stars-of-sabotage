@@ -559,14 +559,19 @@ def test_commanders_rb_card_fits(tmp_path):
     assert level == 3 and (tmp_path / "card.jpg").exists()
 
 
-def test_crashed_card_fails_once_then_is_skipped(tmp_path, monkeypatch):
-    import argparse
+def _social_run():
     import importlib.util
     # Loaded by path: pipeline/run.py is also named "run".
     spec = importlib.util.spec_from_file_location(
         "social_run", Path(__file__).resolve().parents[1] / "pipeline" / "social" / "run.py")
     run = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(run)
+    return run
+
+
+def test_crashed_card_fails_once_then_is_skipped(tmp_path, monkeypatch):
+    import argparse
+    run = _social_run()
     social = tmp_path / "social"
     social.mkdir()
     for name, path in [("FAILED", "failed.json"), ("POSTED", "posted.json"), ("PENDING", "pending.json")]:
@@ -587,7 +592,7 @@ def test_crashed_card_fails_once_then_is_skipped(tmp_path, monkeypatch):
         raise RuntimeError("card.jpg: card overflows at every trim level")
     monkeypatch.setattr(run, "build_card", broken)
     args = lambda now, card=None: argparse.Namespace(  # noqa: E731
-        data=str(tmp_path), season=None, now=now, card=card, plan=False)
+        data=str(tmp_path), season=None, now=now, card=card, plan=False, retry_failed=False)
     # First run in the window: fails and logs the card.
     assert run.cmd_build(args("2026-12-12T22:00:00+00:00")) == 1
     log = run._json(run.FAILED, {})
@@ -601,3 +606,88 @@ def test_crashed_card_fails_once_then_is_skipped(tmp_path, monkeypatch):
     monkeypatch.setattr(run, "config", lambda: {"mode": {"team": "dry-run"}})
     assert run.cmd_build(args("2026-12-13T12:00:00+00:00", card="team-rb-2026-12-12-WAS")) == 0
     assert not run.FAILED.exists()
+
+
+def _fake_build(tmp_path, monkeypatch, slots, failed=None):
+    """social/run.py with its files in tmp_path, the given slots, and no real data or rendering."""
+    import json as _j
+    run = _social_run()
+    social = tmp_path / "social"
+    social.mkdir(exist_ok=True)
+    for name, path in [("FAILED", "failed.json"), ("POSTED", "posted.json"), ("PENDING", "pending.json")]:
+        monkeypatch.setattr(run, name, social / path)
+    monkeypatch.setattr(run, "OUTBOX", social / "outbox")
+    monkeypatch.setattr(run, "ROOT", tmp_path)
+    if failed:
+        (social / "failed.json").write_text(_j.dumps(failed))
+    (tmp_path / "meta.json").write_text('{"season": 2026}')
+    monkeypatch.setattr(run, "config", lambda: {"mode": {"team": "dry-run"}})
+    monkeypatch.setattr(run.top7, "load", lambda d, s: {"games": []})
+    monkeypatch.setattr(run.schedule, "slots", lambda *a, **k: slots)
+    monkeypatch.setattr(run, "team_charts", lambda cfg, depth: None)
+    built = []
+    monkeypatch.setattr(run, "build_card", lambda s, d, y: built.append(s["id"]) or {"id": s["id"]})
+    monkeypatch.setattr(run, "write_outbox", lambda card, mode: social / "outbox" / card["id"])
+    return run, built
+
+
+def _ns(tmp_path, **kw):
+    import argparse
+    base = dict(data=str(tmp_path), season=None, now="2026-12-14T20:00:00+00:00", card=None, plan=False,
+                retry_failed=False)
+    return argparse.Namespace(**{**base, **kw})
+
+
+def test_unknown_card_id_fails_loudly(tmp_path, monkeypatch, capsys):
+    slot = {"id": "team-rb-2026-12-12-WAS", "type": "team", "due": datetime(2026, 12, 12, 17, tzinfo=ET)}
+    run, built = _fake_build(tmp_path, monkeypatch, [slot])
+    # One letter off ("WSH" for "WAS"): used to build nothing and pass.
+    assert run.cmd_build(_ns(tmp_path, card="team-rb-2026-12-12-WSH")) == 1
+    assert built == [] and "::error title=No card named team-rb-2026-12-12-WSH" in capsys.readouterr().out
+    assert run.cmd_build(_ns(tmp_path, plan=True, card="team-rb-2026-12-12-WSH")) == 1  # plan step too
+    assert run.cmd_build(_ns(tmp_path, card="team-rb-2026-12-12-WAS")) == 0 and built == ["team-rb-2026-12-12-WAS"]
+
+
+def test_retry_failed_skips_closed_issues_and_clears_built(tmp_path, monkeypatch):
+    due = datetime(2026, 12, 12, 17, tzinfo=ET)
+    slots = [{"id": f"team-{p}-2026-12-12-WAS", "type": "team", "due": due} for p in ("rb", "wr", "te")]
+    failed = {"team-rb-2026-12-12-WAS": {"error": "RuntimeError: x", "issue": 7},
+              "team-wr-2026-12-12-WAS": {"error": "RuntimeError: y", "issue": 8}}
+    run, built = _fake_build(tmp_path, monkeypatch, slots, failed)
+    closed = []
+    monkeypatch.setattr(run.alerts, "is_open", lambda n: n != 8)  # owner closed #8 to drop that card
+    monkeypatch.setattr(run.alerts, "resolved", lambda cid, n: closed.append((cid, n)))
+    # RB is retried (issue open), WR skipped (closed), TE never failed. Well past the 12-hour window.
+    assert run.cmd_build(_ns(tmp_path, retry_failed=True)) == 0
+    assert built == ["team-rb-2026-12-12-WAS"] and closed == [("team-rb-2026-12-12-WAS", 7)]
+    assert set(run._json(run.FAILED, {})) == {"team-wr-2026-12-12-WAS"}
+
+
+def test_failure_steps_text():
+    import alerts
+    due = datetime(2026, 12, 12, 17, tzinfo=ET)
+    assert alerts.when(due) == "Sat Dec 12, 5:00 PM ET"
+    assert alerts.when(datetime(2026, 12, 13, 9, tzinfo=ET)) == "Sun Dec 13, 9:00 AM ET"
+    body = alerts.steps("team-rb-2026-12-12-WAS", "RuntimeError: card.jpg: card overflows at every trim level",
+                        due, "https://github.com/sos-fantasy/stars-of-sabotage/actions/runs/1", "sos-fantasy")
+    assert body.startswith("@sos-fantasy the social card `team-rb-2026-12-12-WAS` crashed")
+    for must in ("Scheduled for: Sat Dec 12, 5:00 PM ET", "actions/runs/1", "actions/workflows/social-schedule.yml",
+                 "tick **Retry failed cards**", "Leave the branch on `main`", "## To drop it", "Close this issue"):
+        assert must in body, must
+    assert [ln[:2] for ln in body.splitlines() if ln[:1].isdigit()] == ["1.", "2.", "3.", "4."]
+    assert "\u2014" not in body
+
+
+def test_failure_alert_outside_actions(tmp_path, monkeypatch, capsys):
+    import alerts
+    for k in ("GH_TOKEN", "GITHUB_REPOSITORY"):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(tmp_path / "summary.md"))
+    monkeypatch.setattr(alerts.subprocess, "run", lambda *a, **k: pytest.fail("gh called outside Actions"))
+    alerts.annotate("team-rb-2026-12-12-WAS", "RuntimeError: 100% over\nline two")
+    out = capsys.readouterr().out
+    assert out.startswith("::error title=Card failed: team-rb-2026-12-12-WAS::RuntimeError: 100%25 over line two.")
+    entry = alerts.report("team-rb-2026-12-12-WAS", {"error": "RuntimeError: x"}, None)
+    assert "issue" not in entry
+    assert (tmp_path / "summary.md").read_text().startswith("## Card failed: `team-rb-2026-12-12-WAS`")
+    assert alerts.is_open(5) is True
