@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from the 12 Sunday afternoon games of week 14",
+ "description": "15 incompletions, 2 fumbles (1 lost), 2 interceptions, 2 sacks and 4 carries. That was Patrick Mahomes, and it was worth 88 points. Top 7 saboteurs from the 12 Sunday afternoon games of week 14. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from the 12 Sunday afternoon games of week 14, with Sabotage points: 1. Patrick Mahomes KC 88; 2. J.J. McCarthy NYG 75; 3. Matthew Stafford LA 69; 4. Kyle McCord MIA 68; 5. Fernando Mendoza LV 66; 6. Spencer Rattler NO 61; 7. Anthony Richardson IND 57."
+}

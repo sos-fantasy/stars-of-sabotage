@@ -1,0 +1,54 @@
+{
+ "id": "wreckage-2026-14",
+ "type": "wreckage",
+ "season": 2026,
+ "week": 14,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-14T14:00:45+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Patrick Mahomes",
+   "team": "KC",
+   "pts": 88
+  },
+  {
+   "rank": "2",
+   "name": "J.J. McCarthy",
+   "team": "NYG",
+   "pts": 75
+  },
+  {
+   "rank": "3",
+   "name": "Matthew Stafford",
+   "team": "LA",
+   "pts": 69
+  },
+  {
+   "rank": "4",
+   "name": "Kyle McCord",
+   "team": "MIA",
+   "pts": 68
+  },
+  {
+   "rank": "5",
+   "name": "Fernando Mendoza",
+   "team": "LV",
+   "pts": 66
+  },
+  {
+   "rank": "6",
+   "name": "Spencer Rattler",
+   "team": "NO",
+   "pts": 61
+  },
+  {
+   "rank": "7",
+   "name": "Anthony Richardson",
+   "team": "IND",
+   "pts": 57
+  }
+ ]
+}
