@@ -1,14 +1,5 @@
 [
  {
-  "id": "game-2026_11_MIN_SF",
-  "title": "Top 7 fantasy football saboteurs from 49ers 35, Vikings 10 (week 11)",
-  "description": "Kirk Cousins turned 1 interception (returned for a touchdown), 12 incompletions, 1 fumble, 1 sack and 1 carry into 68 Sabotage points. Top 7 saboteurs from 49ers 35, Vikings 10 (week 11). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/?season=2026&from=11&to=11&card=game-2026_11_MIN_SF",
-  "image": "https://starsofsabotage.com/assets/social/auto/game-2026_11_MIN_SF.jpg",
-  "image_bytes": 174098,
-  "published": "2026-11-23T21:15:43+00:00"
- },
- {
   "id": "game-2026_12_GB_LA",
   "title": "Top 7 fantasy football saboteurs from Rams 26, Packers 13 (week 12)",
   "description": "Jordan Love put up 50 Sabotage points on 12 incompletions, 2 interceptions, 1 sack and 1 carry. Top 7 saboteurs from Rams 26, Packers 13 (week 12). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-13-DAL.jpg",
   "image_bytes": 155563,
   "published": "2026-12-14T02:00:41+00:00"
+ },
+ {
+  "id": "team-rb-2026-12-14-MIA",
+  "title": "Dolphins running back carries by week 2026, Ollie Gordon II 161 carries",
+  "description": "Ollie Gordon II leads the Dolphins running backs with 161 carries in 13 games. Kaytron Allen had 15 carries in week 14, the team's last game. Dolphins running backs, rushing attempts by week, 2026 season. Bye: week 6. Dolphins depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=MIA",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-14-MIA.jpg",
+  "image_bytes": 176292,
+  "published": "2026-12-14T22:00:45+00:00"
  }
 ]

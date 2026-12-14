@@ -1,0 +1,6 @@
+{
+ "title": "Dolphins running back carries by week 2026, Ollie Gordon II 161 carries",
+ "description": "Ollie Gordon II leads the Dolphins running backs with 161 carries in 13 games. Kaytron Allen had 15 carries in week 14, the team's last game. Dolphins running backs, rushing attempts by week, 2026 season. Bye: week 6. Dolphins depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=MIA",
+ "alt_text": "Line chart of Dolphins running backs rushing attempts by week. Ollie Gordon II: 161 total, week 1 0, week 2 3, week 3 17, week 4 9, week 5 18, week 7 25, week 8 19, week 9 16, week 10 20, week 11 11, week 12 16, week 13 7, week 14 0; Jaylen Wright: 45 total, week 1 1, week 2 2, week 3 0, week 4 5, week 5 6, week 7 6, week 8 2, week 9 0, week 10 3, week 11 5, week 12 2, week 13 4, week 14 9; Kaytron Allen: 21 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 7 0, week 8 0, week 9 1, week 10 1, week 11 0, week 12 0, week 13 4, week 14 15; De'Von Achane: 34 total, week 1 11, week 2 20, week 3 3, week 4 0, week 5 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0."
+}
