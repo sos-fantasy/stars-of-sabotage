@@ -1,0 +1,6 @@
+{
+ "title": "Dolphins wide receiver targets by week 2026, Caleb Douglas 64 targets",
+ "description": "Caleb Douglas leads the Dolphins wide receivers with 64 targets in 13 games. Chris Bell had 8 targets in week 14, the team's last game. Dolphins wide receivers, targets by week, 2026 season. Bye: week 6. Dolphins depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=MIA",
+ "alt_text": "Line chart of Dolphins wide receivers targets by week. Caleb Douglas: 64 total, week 1 7, week 2 3, week 3 0, week 4 0, week 5 0, week 7 3, week 8 6, week 9 8, week 10 8, week 11 10, week 12 9, week 13 6, week 14 4; Chris Bell: 45 total, week 1 2, week 2 1, week 3 7, week 4 3, week 5 2, week 7 4, week 8 5, week 9 1, week 10 0, week 11 4, week 12 5, week 13 3, week 14 8; Kevin Coleman Jr.: 39 total, week 1 2, week 2 0, week 3 4, week 4 4, week 5 7, week 7 1, week 8 3, week 9 0, week 10 6, week 11 1, week 12 4, week 13 3, week 14 4; Malik Washington: 59 total, week 1 8, week 2 5, week 3 10, week 4 5, week 5 8, week 7 3, week 8 6, week 9 3, week 10 3, week 11 6, week 12 2, week 13 0, week 14 0."
+}
