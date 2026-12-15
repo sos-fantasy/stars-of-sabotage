@@ -1,0 +1,6 @@
+{
+ "title": "Patrick Mahomes, Saboteur of the Week for week 14 of 2026",
+ "description": "Somebody check the headset. Patrick Mahomes heard every call backwards. 15 incompletions, 2 sacks, 2 interceptions, 2 fumbles (1 lost), and 4 carries. 88 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=14&to=14",
+ "alt_text": "Stars of Sabotage Saboteur of the Week card for week 14: Patrick Mahomes, KC. Incompletions 15, 30 points; Interceptions 2, 20 points; Sacks taken 2, 10 points; Fumbles 2, 14 points; Fumble lost 1, 10 points; Carries 4, 4 points. Total 88 sabotage points."
+}
