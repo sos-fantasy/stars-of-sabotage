@@ -1,0 +1,6 @@
+{
+ "title": "Eagles running back carries by week 2026, Saquon Barkley 114 carries",
+ "description": "Saquon Barkley leads the Eagles running backs with 114 carries in 13 games. He had 10 carries in week 14, the team's last game. Eagles running backs, rushing attempts by week, 2026 season. Bye: week 10. Eagles depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=PHI",
+ "alt_text": "Line chart of Eagles running backs rushing attempts by week. Saquon Barkley: 114 total, week 1 15, week 2 4, week 3 15, week 4 2, week 5 0, week 6 0, week 7 7, week 8 13, week 9 13, week 11 17, week 12 5, week 13 13, week 14 10; Tank Bigsby: 30 total, week 1 1, week 2 13, week 3 0, week 4 14, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 11 0, week 12 0, week 13 0, week 14 2; Will Shipley: 40 total, week 1 2, week 2 7, week 3 0, week 4 6, week 5 5, week 6 0, week 7 0, week 8 0, week 9 0, week 11 4, week 12 10, week 13 6, week 14 0."
+}
