@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Jaguars 27, Steelers 9 (week 14)",
+ "description": "11 incompletions, 3 sacks, 1 interception, 1 fumble and 2 carries. That was Mason Rudolph, and it was worth 56 points. Top 7 saboteurs from Jaguars 27, Steelers 9 (week 14). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Jaguars 27, Steelers 9 (week 14), with Sabotage points: T-1. Mason Rudolph PIT 56; T-1. Trevor Lawrence JAX 56; 3. Steelers defense PIT 28; 4. Bhayshul Tuten JAX 20; 5. Jaylen Warren PIT 19; 6. Jakobi Meyers JAX 18; 7. Jaguars defense JAX 14."
+}
