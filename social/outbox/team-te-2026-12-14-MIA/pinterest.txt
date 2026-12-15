@@ -1,0 +1,6 @@
+{
+ "title": "Dolphins tight end targets by week 2026, Greg Dulcich 56 targets",
+ "description": "Greg Dulcich leads the Dolphins tight ends with 56 targets in 13 games. He had 5 targets in week 14, the team's last game. Dolphins tight ends, targets by week, 2026 season. Bye: week 6. Dolphins depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=MIA",
+ "alt_text": "Line chart of Dolphins tight ends targets by week. Greg Dulcich: 56 total, week 1 2, week 2 3, week 3 7, week 4 0, week 5 5, week 7 5, week 8 6, week 9 4, week 10 2, week 11 7, week 12 8, week 13 2, week 14 5; Will Kacmarek: 15 total, week 1 1, week 2 1, week 3 0, week 4 2, week 5 2, week 7 0, week 8 1, week 9 2, week 10 1, week 11 0, week 12 1, week 13 1, week 14 3; Justin Joly: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0; Seydou Traore: 1 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 7 1, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0."
+}
