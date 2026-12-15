@@ -1,0 +1,72 @@
+{
+ "id": "leaders-tue-2026-14",
+ "type": "leaders",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-15T17:00:47+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Justin Herbert",
+   "team": "LAC",
+   "pts": 741
+  },
+  {
+   "rank": "2",
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "pts": 712
+  },
+  {
+   "rank": "3",
+   "name": "Daniel Jones",
+   "team": "IND",
+   "pts": 698
+  },
+  {
+   "rank": "4",
+   "name": "Tyler Shough",
+   "team": "NO",
+   "pts": 693
+  },
+  {
+   "rank": "5",
+   "name": "Bo Nix",
+   "team": "DEN",
+   "pts": 668
+  },
+  {
+   "rank": "6",
+   "name": "Bryce Young",
+   "team": "CAR",
+   "pts": 660
+  },
+  {
+   "rank": "7",
+   "name": "Josh Allen",
+   "team": "BUF",
+   "pts": 659
+  },
+  {
+   "rank": "8",
+   "name": "Jordan Love",
+   "team": "GB",
+   "pts": 641
+  },
+  {
+   "rank": "9",
+   "name": "C.J. Stroud",
+   "team": "HOU",
+   "pts": 632
+  },
+  {
+   "rank": "10",
+   "name": "Trevor Lawrence",
+   "team": "JAX",
+   "pts": 622
+  }
+ ]
+}
