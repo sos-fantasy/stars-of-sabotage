@@ -1,0 +1,6 @@
+{
+ "title": "Eagles wide receiver targets by week 2026, DeVonta Smith 79 targets",
+ "description": "DeVonta Smith leads the Eagles wide receivers with 79 targets in 13 games. Makai Lemon had 5 targets in week 14, the team's last game. Eagles wide receivers, targets by week, 2026 season. Bye: week 10. Eagles depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=PHI",
+ "alt_text": "Line chart of Eagles wide receivers targets by week. DeVonta Smith: 79 total, week 1 6, week 2 13, week 3 8, week 4 0, week 5 0, week 6 14, week 7 0, week 8 0, week 9 0, week 11 12, week 12 14, week 13 8, week 14 4; Makai Lemon: 72 total, week 1 4, week 2 1, week 3 4, week 4 6, week 5 7, week 6 6, week 7 8, week 8 9, week 9 9, week 11 3, week 12 6, week 13 4, week 14 5; Darius Cooper: 47 total, week 1 0, week 2 3, week 3 0, week 4 7, week 5 3, week 6 2, week 7 3, week 8 6, week 9 8, week 11 5, week 12 2, week 13 5, week 14 3; Dontayvion Wicks: 32 total, week 1 4, week 2 6, week 3 5, week 4 5, week 5 8, week 6 4, week 7 0, week 8 0, week 9 0, week 11 0, week 12 0, week 13 0, week 14 0."
+}
