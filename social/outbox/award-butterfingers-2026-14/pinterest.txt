@@ -1,0 +1,6 @@
+{
+ "title": "Zay Flowers, Butterfingers Award for week 14 of 2026",
+ "description": "Zay Flowers played hot potato with the football. 2 fumbles, 1 lost, 24 points. 33 Sabotage points in all. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=14&to=14",
+ "alt_text": "Stars of Sabotage Butterfingers Award card for week 14: Zay Flowers, BAL. Fumbles 2, 14 points; Fumble lost 1, 10 points. Total 24 fumble points."
+}
