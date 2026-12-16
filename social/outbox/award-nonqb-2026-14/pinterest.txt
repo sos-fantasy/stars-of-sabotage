@@ -1,0 +1,6 @@
+{
+ "title": "Jonathan Taylor, Best Non-QB Saboteur for week 14 of 2026",
+ "description": "Jonathan Taylor collected touches the way some people collect parking tickets. 1 fumble, 31 carries, and 4 catches. 46 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=14&to=14",
+ "alt_text": "Stars of Sabotage Best Non-QB Saboteur card for week 14: Jonathan Taylor, IND. Fumble 1, 7 points; Carries 31, 31 points; Catches 4, 8 points. Total 46 sabotage points."
+}
