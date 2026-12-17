@@ -1,0 +1,6 @@
+{
+ "title": "Giants running back carries by week 2026, Cam Skattebo 154 carries",
+ "description": "Cam Skattebo leads the Giants running backs with 154 carries in 13 games. He had 11 carries in week 14, the team's last game. Giants running backs, rushing attempts by week, 2026 season. Bye: week 8. Giants depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NYG",
+ "alt_text": "Line chart of Giants running backs rushing attempts by week. Cam Skattebo: 154 total, week 1 18, week 2 12, week 3 20, week 4 18, week 5 13, week 6 0, week 7 17, week 9 0, week 10 18, week 11 14, week 12 13, week 13 0, week 14 11; Tyrone Tracy Jr.: 23 total, week 1 2, week 2 0, week 3 1, week 4 1, week 5 3, week 6 6, week 7 6, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 4; Devin Singletary: 61 total, week 1 6, week 2 3, week 3 0, week 4 0, week 5 0, week 6 4, week 7 5, week 9 21, week 10 1, week 11 1, week 12 8, week 13 8, week 14 4."
+}
