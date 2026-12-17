@@ -1,0 +1,6 @@
+{
+ "title": "Saints defense, Defense of the Week for week 14 of 2026",
+ "description": "The Saints defense gave the Panthers plenty of personal space. 52 points allowed, 42 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=14&to=14",
+ "alt_text": "Stars of Sabotage Defense of the Week card for week 14: Saints defense, NO. Points allowed 52, 42 points. Total 42 sabotage points."
+}

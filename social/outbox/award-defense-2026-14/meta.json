@@ -1,0 +1,18 @@
+{
+ "id": "award-defense-2026-14",
+ "type": "award",
+ "season": 2026,
+ "week": 14,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-17T18:01:34+00:00",
+ "rows": [
+  {
+   "stat": "Points allowed",
+   "n": 52,
+   "each": "35+",
+   "pts": 42
+  }
+ ]
+}
