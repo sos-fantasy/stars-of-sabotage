@@ -1,0 +1,6 @@
+{
+ "title": "Jake Moody, Kicker of the Week for week 14 of 2026",
+ "description": "The easy points are supposed to be easy. Jake Moody disagreed. Missed from 33, 1 extra point missed or blocked. 32 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=14&to=14",
+ "alt_text": "Stars of Sabotage Kicker of the Week card for week 14: Jake Moody, ATL. Missed field goal 1, 16 points; Missed extra point 1, 16 points. Total 32 kicking points."
+}
