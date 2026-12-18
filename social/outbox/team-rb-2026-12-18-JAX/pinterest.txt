@@ -1,0 +1,6 @@
+{
+ "title": "Jaguars running back carries by week 2026, Bhayshul Tuten 178 carries",
+ "description": "Bhayshul Tuten leads the Jaguars running backs with 178 carries in 13 games. He had 20 carries in week 14, the team's last game. Jaguars running backs, rushing attempts by week, 2026 season. Bye: week 7. Jaguars depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=JAX",
+ "alt_text": "Line chart of Jaguars running backs rushing attempts by week. Bhayshul Tuten: 178 total, week 1 15, week 2 13, week 3 15, week 4 17, week 5 22, week 6 12, week 8 16, week 9 12, week 10 26, week 11 10, week 12 0, week 13 0, week 14 20; J.K. Dobbins: 9 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 9; Ameer Abdullah: 43 total, week 1 4, week 2 3, week 3 3, week 4 0, week 5 0, week 6 0, week 8 6, week 9 7, week 10 0, week 11 0, week 12 8, week 13 12, week 14 0; Chris Rodriguez Jr.: 82 total, week 1 6, week 2 6, week 3 8, week 4 6, week 5 2, week 6 11, week 8 6, week 9 10, week 10 4, week 11 4, week 12 12, week 13 7, week 14 0."
+}
