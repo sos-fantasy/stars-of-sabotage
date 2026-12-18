@@ -1,0 +1,88 @@
+{
+ "id": "team-wr-2026-12-17-NYG",
+ "type": "team",
+ "season": 2026,
+ "week": 15,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-18T00:00:40+00:00",
+ "rows": [
+  {
+   "name": "Malik Nabers",
+   "vals": [
+    9,
+    4,
+    6,
+    7,
+    20,
+    15,
+    9,
+    8,
+    7,
+    12,
+    6,
+    6,
+    9
+   ],
+   "total": 118
+  },
+  {
+   "name": "Malachi Fields",
+   "vals": [
+    4,
+    6,
+    2,
+    3,
+    2,
+    8,
+    5,
+    5,
+    4,
+    5,
+    8,
+    7,
+    4
+   ],
+   "total": 63
+  },
+  {
+   "name": "Darnell Mooney",
+   "vals": [
+    2,
+    3,
+    3,
+    2,
+    7,
+    2,
+    3,
+    4,
+    5,
+    5,
+    1,
+    5,
+    1
+   ],
+   "total": 43
+  },
+  {
+   "name": "Xavier Gipson",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "total": 3
+  }
+ ]
+}

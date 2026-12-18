@@ -1,0 +1,6 @@
+{
+ "title": "Giants wide receiver targets by week 2026, Malik Nabers 118 targets",
+ "description": "Malik Nabers leads the Giants wide receivers with 118 targets in 13 games. He had 9 targets in week 14, the team's last game. Giants wide receivers, targets by week, 2026 season. Bye: week 8. Giants depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NYG",
+ "alt_text": "Line chart of Giants wide receivers targets by week. Malik Nabers: 118 total, week 1 9, week 2 4, week 3 6, week 4 7, week 5 20, week 6 15, week 7 9, week 9 8, week 10 7, week 11 12, week 12 6, week 13 6, week 14 9; Malachi Fields: 63 total, week 1 4, week 2 6, week 3 2, week 4 3, week 5 2, week 6 8, week 7 5, week 9 5, week 10 4, week 11 5, week 12 8, week 13 7, week 14 4; Darnell Mooney: 43 total, week 1 2, week 2 3, week 3 3, week 4 2, week 5 7, week 6 2, week 7 3, week 9 4, week 10 5, week 11 5, week 12 1, week 13 5, week 14 1; Xavier Gipson: 3 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 9 0, week 10 0, week 11 1, week 12 0, week 13 1, week 14 1."
+}

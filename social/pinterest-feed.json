@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-rb-2026-12-03-CIN",
-  "title": "Bengals running back carries by week 2026, Chase Brown 131 carries",
-  "description": "Chase Brown leads the Bengals running backs with 131 carries in 11 games. Samaje Perine had 14 carries in week 12, the team's last game. Bengals running backs, rushing attempts by week, 2026 season. Bye: week 6. Bengals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=CIN",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-03-CIN.jpg",
-  "image_bytes": 157655,
-  "published": "2026-12-03T22:00:40+00:00"
- },
- {
   "id": "team-wr-2026-12-03-CIN",
   "title": "Bengals wide receiver targets by week 2026, Ja'Marr Chase 101 targets",
   "description": "Ja'Marr Chase leads the Bengals wide receivers with 101 targets in 11 games. He had 5 targets in week 12, the team's last game. Bengals wide receivers, targets by week, 2026 season. Bye: week 6. Bengals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-17-NYG.jpg",
   "image_bytes": 165967,
   "published": "2026-12-17T22:00:52+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-17-NYG",
+  "title": "Giants wide receiver targets by week 2026, Malik Nabers 118 targets",
+  "description": "Malik Nabers leads the Giants wide receivers with 118 targets in 13 games. He had 9 targets in week 14, the team's last game. Giants wide receivers, targets by week, 2026 season. Bye: week 8. Giants depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=NYG",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-17-NYG.jpg",
+  "image_bytes": 171087,
+  "published": "2026-12-18T00:00:40+00:00"
  }
 ]
