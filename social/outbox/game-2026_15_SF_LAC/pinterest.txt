@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from 49ers 31, Chargers 21 (week 15)",
+ "description": "Brock Purdy put up 57 Sabotage points on 9 incompletions, 1 fumble (lost), 1 interception, 2 sacks and 2 carries. Top 7 saboteurs from 49ers 31, Chargers 21 (week 15). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from 49ers 31, Chargers 21 (week 15), with Sabotage points: 1. Brock Purdy SF 57; 2. Justin Herbert LAC 55; 3. Omarion Hampton LAC 37; 4. Chargers defense LAC 35; 5. Christian McCaffrey SF 29; 6. Eddy Pineiro SF 26; 7. Ladd McConkey LAC 23."
+}
