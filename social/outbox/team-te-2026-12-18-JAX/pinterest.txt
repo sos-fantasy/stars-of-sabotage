@@ -1,0 +1,6 @@
+{
+ "title": "Jaguars tight end targets by week 2026, Brenton Strange 49 targets",
+ "description": "Brenton Strange leads the Jaguars tight ends with 49 targets in 13 games. He had 1 target in week 14, the team's last game. Jaguars tight ends, targets by week, 2026 season. Bye: week 7. Jaguars depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=JAX",
+ "alt_text": "Line chart of Jaguars tight ends targets by week. Brenton Strange: 49 total, week 1 3, week 2 2, week 3 5, week 4 8, week 5 8, week 6 7, week 8 2, week 9 2, week 10 3, week 11 3, week 12 5, week 13 0, week 14 1; Nate Boerkircher: 19 total, week 1 1, week 2 0, week 3 1, week 4 2, week 5 2, week 6 2, week 8 1, week 9 3, week 10 2, week 11 0, week 12 1, week 13 3, week 14 1; Tanner Koziol: 7 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 8 1, week 9 2, week 10 1, week 11 0, week 12 0, week 13 3, week 14 0; Quintin Morris: 2 total, week 1 1, week 2 1, week 3 0, week 4 0, week 5 0, week 6 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0."
+}
