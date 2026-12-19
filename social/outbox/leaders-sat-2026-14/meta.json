@@ -1,0 +1,72 @@
+{
+ "id": "leaders-sat-2026-14",
+ "type": "leaders",
+ "season": 2026,
+ "week": 14,
+ "status": "final",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-19T18:01:16+00:00",
+ "rows": [
+  {
+   "rank": "T-1",
+   "name": "C.J. Stroud",
+   "team": "HOU",
+   "pts": 173
+  },
+  {
+   "rank": "T-1",
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "pts": 173
+  },
+  {
+   "rank": "3",
+   "name": "Bryce Young",
+   "team": "CAR",
+   "pts": 172
+  },
+  {
+   "rank": "4",
+   "name": "Jordan Love",
+   "team": "GB",
+   "pts": 170
+  },
+  {
+   "rank": "T-5",
+   "name": "Bo Nix",
+   "team": "DEN",
+   "pts": 164
+  },
+  {
+   "rank": "T-5",
+   "name": "Jacoby Brissett",
+   "team": "BAL",
+   "pts": 164
+  },
+  {
+   "rank": "7",
+   "name": "Dak Prescott",
+   "team": "DAL",
+   "pts": 161
+  },
+  {
+   "rank": "8",
+   "name": "Patrick Mahomes",
+   "team": "KC",
+   "pts": 154
+  },
+  {
+   "rank": "9",
+   "name": "Matthew Stafford",
+   "team": "LA",
+   "pts": 153
+  },
+  {
+   "rank": "10",
+   "name": "Tyler Shough",
+   "team": "NO",
+   "pts": 149
+  }
+ ]
+}
