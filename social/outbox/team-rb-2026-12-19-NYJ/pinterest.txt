@@ -1,0 +1,6 @@
+{
+ "title": "Jets running back carries by week 2026, Braelon Allen 173 carries",
+ "description": "Braelon Allen leads the Jets running backs with 173 carries in 13 games. He had 16 carries in week 14, the team's last game. Jets running backs, rushing attempts by week, 2026 season. Bye: week 13. Jets depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NYJ",
+ "alt_text": "Line chart of Jets running backs rushing attempts by week. Breece Hall: 119 total, week 1 22, week 2 16, week 3 13, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 15, week 10 11, week 11 20, week 12 11, week 14 11; Braelon Allen: 173 total, week 1 10, week 2 5, week 3 4, week 4 14, week 5 24, week 6 17, week 7 17, week 8 21, week 9 8, week 10 8, week 11 16, week 12 13, week 14 16; Isaiah Davis: 15 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 2, week 6 7, week 7 1, week 8 5, week 9 0, week 10 0, week 11 0, week 12 0, week 14 0; Kene Nwangwu: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 14 0."
+}
