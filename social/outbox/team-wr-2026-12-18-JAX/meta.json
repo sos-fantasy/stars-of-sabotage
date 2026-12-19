@@ -1,0 +1,88 @@
+{
+ "id": "team-wr-2026-12-18-JAX",
+ "type": "team",
+ "season": 2026,
+ "week": 15,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 2,
+ "built": "2026-12-19T00:00:42+00:00",
+ "rows": [
+  {
+   "name": "Parker Washington",
+   "vals": [
+    6,
+    12,
+    5,
+    3,
+    9,
+    11,
+    2,
+    7,
+    9,
+    17,
+    0,
+    0,
+    0
+   ],
+   "total": 81
+  },
+  {
+   "name": "Jakobi Meyers",
+   "vals": [
+    2,
+    1,
+    8,
+    4,
+    3,
+    10,
+    3,
+    6,
+    6,
+    10,
+    8,
+    15,
+    12
+   ],
+   "total": 88
+  },
+  {
+   "name": "Josh Cameron",
+   "vals": [
+    2,
+    0,
+    2,
+    2,
+    6,
+    0,
+    1,
+    1,
+    3,
+    7,
+    6,
+    6,
+    6
+   ],
+   "total": 42
+  },
+  {
+   "name": "Brian Thomas Jr.",
+   "vals": [
+    3,
+    8,
+    1,
+    2,
+    3,
+    2,
+    2,
+    0,
+    4,
+    3,
+    2,
+    3,
+    4
+   ],
+   "total": 37
+  }
+ ]
+}
