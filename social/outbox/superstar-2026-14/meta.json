@@ -1,0 +1,18 @@
+{
+ "id": "superstar-2026-14",
+ "type": "superstar",
+ "season": 2026,
+ "week": 14,
+ "status": "final",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-19T14:00:44+00:00",
+ "rows": [
+  {
+   "name": "Jason Myers",
+   "value": 7,
+   "stat": "n_pat_missed",
+   "scope": "season"
+  }
+ ]
+}
