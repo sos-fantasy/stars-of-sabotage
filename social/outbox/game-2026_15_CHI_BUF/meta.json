@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_15_CHI_BUF",
+ "type": "game",
+ "season": 2026,
+ "week": 15,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-20T15:00:43+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Josh Allen",
+   "team": "BUF",
+   "pts": 54
+  },
+  {
+   "rank": "2",
+   "name": "Caleb Williams",
+   "team": "CHI",
+   "pts": 52
+  },
+  {
+   "rank": "T-3",
+   "name": "Bears defense",
+   "team": "CHI",
+   "pts": 35
+  },
+  {
+   "rank": "T-3",
+   "name": "Bills defense",
+   "team": "BUF",
+   "pts": 35
+  },
+  {
+   "rank": "5",
+   "name": "James Cook",
+   "team": "BUF",
+   "pts": 20
+  },
+  {
+   "rank": "6",
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "pts": 17
+  },
+  {
+   "rank": "7",
+   "name": "Tyler Bass",
+   "team": "BUF",
+   "pts": 16
+  }
+ ]
+}

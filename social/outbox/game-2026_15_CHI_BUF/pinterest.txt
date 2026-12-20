@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Bills 34, Bears 28 (week 15)",
+ "description": "The Bills will want a word with Josh Allen about 11 incompletions, 3 sacks, 1 interception and 7 carries. Top 7 saboteurs from Bills 34, Bears 28 (week 15). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Bills 34, Bears 28 (week 15), with Sabotage points: 1. Josh Allen BUF 54; 2. Caleb Williams CHI 52; T-3. Bears defense CHI 35; T-3. Bills defense BUF 35; 5. James Cook BUF 20; 6. D'Andre Swift CHI 17; 7. Tyler Bass BUF 16."
+}
