@@ -119,7 +119,7 @@ jobs:
         run: |
           # Reload the posting log from GitHub right before posting, in case another run saved since.
           git pull -q --rebase origin main
-          python pipeline/social/run.py publish
+          python -u pipeline/social/run.py publish
 
       - name: Save the posting log
         if: always() && hashFiles('social/posted.json') != ''

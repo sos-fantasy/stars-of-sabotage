@@ -691,3 +691,32 @@ def test_failure_alert_outside_actions(tmp_path, monkeypatch, capsys):
     assert "issue" not in entry
     assert (tmp_path / "summary.md").read_text().startswith("## Card failed: `team-rb-2026-12-12-WAS`")
     assert alerts.is_open(5) is True
+
+
+def test_publish_wait_is_one_budget_for_the_whole_run(tmp_path, monkeypatch):
+    # Dec 20, 2026: two cards each waited the full 20 minutes for Hostinger and the job hit its
+    # 40-minute limit. With one shared budget, a 600 s wait and 30 s rounds the run checks the
+    # first card at t = 0, 30, ..., 570 (20 checks) and gives up at 600 s; the second card gets
+    # no further wait, so the run ends after 600 s instead of 1200 s.
+    import importlib.util, json as _j, types
+    spec = importlib.util.spec_from_file_location(
+        "social_run3", Path(__file__).resolve().parents[1] / "pipeline" / "social" / "run.py")
+    run = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(run)
+    pending, posted = tmp_path / "pending.json", tmp_path / "posted.json"
+    pending.write_text('["a-1", "b-2"]')
+    monkeypatch.setattr(run, "PENDING", pending)
+    monkeypatch.setattr(run, "POSTED", posted)
+    monkeypatch.setattr(run, "config", lambda: {"platforms": ["instagram", "facebook"]})
+    clock = {"t": 0.0}
+    monkeypatch.setattr(run.time, "time", lambda: clock["t"])
+    monkeypatch.setattr(run.time, "sleep", lambda s: clock.__setitem__("t", clock["t"] + s))
+    checks = []
+    monkeypatch.setattr(run, "_live", lambda url: checks.append(url) or False)
+    def boom(*a):
+        pytest.fail("posted without a live image")
+    monkeypatch.setitem(sys.modules, "meta", types.SimpleNamespace(publish_instagram=boom, publish_facebook=boom))
+    assert run.cmd_publish(types.SimpleNamespace(wait=600)) == 0
+    assert clock["t"] == 600
+    assert len(checks) == 20 and all(u.endswith("a-1.jpg") for u in checks)
+    assert _j.loads(pending.read_text()) == ["a-1", "b-2"]  # both stay queued for the next run

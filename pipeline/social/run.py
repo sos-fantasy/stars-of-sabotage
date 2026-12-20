@@ -242,6 +242,10 @@ def cmd_publish(a) -> int:
 
     pending, posted, cfg = _json(PENDING, []), _json(POSTED, {}), config()
     failures = 0
+    # One wait budget for the whole run, not one per card. Dec 20, 2026: Hostinger took over 20
+    # minutes to serve two new images; waiting 20 minutes per card ran into the job's 40-minute
+    # limit, the run was cancelled, and both cards posted 42 minutes late on the next run.
+    deadline = time.time() + a.wait
     for cid in list(pending):
         if all(pl in posted.get(cid, {}) for pl in cfg["platforms"]):
             print(f"{cid}: already posted on every platform; dropping from pending")
@@ -250,13 +254,13 @@ def cmd_publish(a) -> int:
         url = SITE + f"{cid}.jpg"
         # Instagram fetches the image itself, so wait for two good reads in a row (one check per
         # round). A single re-check right after one success failed on Nov 16 while the cache warmed.
-        deadline, good = time.time() + a.wait, 0
+        good = 0
         while good < 2 and time.time() < deadline:
             good = good + 1 if _live(url) else 0
             if good < 2:
                 time.sleep(30)
         if good < 2:
-            print(f"{cid}: image not live yet at {url}; will retry next run")
+            print(f"{cid}: image not live yet at {url}; will retry next run", flush=True)
             continue
         rec = posted.setdefault(cid, {})
         for platform in cfg["platforms"]:
