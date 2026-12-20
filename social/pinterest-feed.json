@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-rb-2026-12-05-DEN",
-  "title": "Broncos running back carries by week 2026, Jonah Coleman 86 carries",
-  "description": "Jonah Coleman leads the Broncos running backs with 86 carries in 11 games. He had 15 carries in week 12, the team's last game. Broncos running backs, rushing attempts by week, 2026 season. Bye: week 10. Broncos depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=DEN",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-05-DEN.jpg",
-  "image_bytes": 152747,
-  "published": "2026-12-05T22:00:43+00:00"
- },
- {
   "id": "team-wr-2026-12-05-DEN",
   "title": "Broncos wide receiver targets by week 2026, Jaylen Waddle 66 targets",
   "description": "Jaylen Waddle leads the Broncos wide receivers with 66 targets in 11 games. He had 8 targets in week 12, the team's last game. Broncos wide receivers, targets by week, 2026 season. Bye: week 10. Broncos depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-19-NYJ.jpg",
   "image_bytes": 166977,
   "published": "2026-12-19T22:00:35+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-19-NYJ",
+  "title": "Jets wide receiver targets by week 2026, Garrett Wilson 95 targets",
+  "description": "Garrett Wilson leads the Jets wide receivers with 95 targets in 13 games. He had 8 targets in week 14, the team's last game. Jets wide receivers, targets by week, 2026 season. Bye: week 13. Jets depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=NYJ",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-19-NYJ.jpg",
+  "image_bytes": 183685,
+  "published": "2026-12-20T00:01:00+00:00"
  }
 ]

@@ -1,0 +1,6 @@
+{
+ "title": "Jets wide receiver targets by week 2026, Garrett Wilson 95 targets",
+ "description": "Garrett Wilson leads the Jets wide receivers with 95 targets in 13 games. He had 8 targets in week 14, the team's last game. Jets wide receivers, targets by week, 2026 season. Bye: week 13. Jets depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NYJ",
+ "alt_text": "Line chart of Jets wide receivers targets by week. Garrett Wilson: 95 total, week 1 7, week 2 7, week 3 13, week 4 4, week 5 11, week 6 6, week 7 3, week 8 12, week 9 0, week 10 14, week 11 5, week 12 5, week 14 8; Adonai Mitchell: 55 total, week 1 3, week 2 12, week 3 0, week 4 0, week 5 0, week 6 0, week 7 3, week 8 9, week 9 7, week 10 8, week 11 3, week 12 4, week 14 6; Omar Cooper Jr.: 29 total, week 1 1, week 2 0, week 3 0, week 4 0, week 5 0, week 6 7, week 7 5, week 8 0, week 9 11, week 10 0, week 11 0, week 12 0, week 14 5; Isaiah Williams: 24 total, week 1 1, week 2 6, week 3 2, week 4 3, week 5 2, week 6 0, week 7 0, week 8 1, week 9 0, week 10 7, week 11 0, week 12 2, week 14 0."
+}
