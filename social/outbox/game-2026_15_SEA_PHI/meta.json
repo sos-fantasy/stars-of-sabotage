@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_15_SEA_PHI",
+ "type": "game",
+ "season": 2026,
+ "week": 15,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-20T14:01:05+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Joe Milton III",
+   "team": "PHI",
+   "pts": 39
+  },
+  {
+   "rank": "2",
+   "name": "Eagles defense",
+   "team": "PHI",
+   "pts": 28
+  },
+  {
+   "rank": "3",
+   "name": "Tanner McKee",
+   "team": "PHI",
+   "pts": 27
+  },
+  {
+   "rank": "4",
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "pts": 25
+  },
+  {
+   "rank": "5",
+   "name": "Emanuel Wilson",
+   "team": "SEA",
+   "pts": 22
+  },
+  {
+   "rank": "6",
+   "name": "Seahawks defense",
+   "team": "SEA",
+   "pts": 21
+  },
+  {
+   "rank": "7",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
+   "pts": 17
+  }
+ ]
+}

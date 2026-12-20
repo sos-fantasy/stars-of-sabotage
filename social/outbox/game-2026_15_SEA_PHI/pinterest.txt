@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Seahawks 25, Eagles 17 (week 15)",
+ "description": "4 sacks, 8 incompletions and 3 carries. That was Joe Milton III, and it was worth 39 points. Top 7 saboteurs from Seahawks 25, Eagles 17 (week 15). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Seahawks 25, Eagles 17 (week 15), with Sabotage points: 1. Joe Milton III PHI 39; 2. Eagles defense PHI 28; 3. Tanner McKee PHI 27; 4. Sam Darnold SEA 25; 5. Emanuel Wilson SEA 22; 6. Seahawks defense SEA 21; 7. Zach Charbonnet SEA 17."
+}
