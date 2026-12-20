@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-wr-2026-12-05-DEN",
-  "title": "Broncos wide receiver targets by week 2026, Jaylen Waddle 66 targets",
-  "description": "Jaylen Waddle leads the Broncos wide receivers with 66 targets in 11 games. He had 8 targets in week 12, the team's last game. Broncos wide receivers, targets by week, 2026 season. Bye: week 10. Broncos depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=DEN",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-05-DEN.jpg",
-  "image_bytes": 172396,
-  "published": "2026-12-06T00:00:41+00:00"
- },
- {
   "id": "team-te-2026-12-05-DEN",
   "title": "Broncos tight end targets by week 2026, Evan Engram 40 targets",
   "description": "Evan Engram leads the Broncos tight ends with 40 targets in 11 games. He had 2 targets in week 12, the team's last game. Broncos tight ends, targets by week, 2026 season. Bye: week 10. Broncos depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-19-NYJ.jpg",
   "image_bytes": 183685,
   "published": "2026-12-20T00:01:00+00:00"
+ },
+ {
+  "id": "team-te-2026-12-19-NYJ",
+  "title": "Jets tight end targets by week 2026, Kenyon Sadiq 40 targets",
+  "description": "Kenyon Sadiq leads the Jets tight ends with 40 targets in 13 games. Mason Taylor had 5 targets in week 14, the team's last game. Jets tight ends, targets by week, 2026 season. Bye: week 13. Jets depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=NYJ",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-19-NYJ.jpg",
+  "image_bytes": 157271,
+  "published": "2026-12-20T02:00:49+00:00"
  }
 ]
