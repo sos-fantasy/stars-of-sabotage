@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_15_DET_MIN",
+ "type": "game",
+ "season": 2026,
+ "week": 15,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-21T18:00:41+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "pts": 95
+  },
+  {
+   "rank": "2",
+   "name": "Jahmyr Gibbs",
+   "team": "DET",
+   "pts": 32
+  },
+  {
+   "rank": "T-3",
+   "name": "Lions defense",
+   "team": "DET",
+   "pts": 28
+  },
+  {
+   "rank": "T-3",
+   "name": "Vikings defense",
+   "team": "MIN",
+   "pts": 28
+  },
+  {
+   "rank": "5",
+   "name": "Jared Goff",
+   "team": "DET",
+   "pts": 20
+  },
+  {
+   "rank": "T-6",
+   "name": "Aaron Jones",
+   "team": "MIN",
+   "pts": 16
+  },
+  {
+   "rank": "T-6",
+   "name": "Justin Jefferson",
+   "team": "MIN",
+   "pts": 16
+  }
+ ]
+}

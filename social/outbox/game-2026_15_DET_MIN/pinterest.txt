@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Lions 27, Vikings 24 (week 15)",
+ "description": "The Vikings will want a word with Kirk Cousins about 2 interceptions (1 a pick six), 7 sacks, 9 incompletions and 1 carry. Top 7 saboteurs from Lions 27, Vikings 24 (week 15). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Lions 27, Vikings 24 (week 15), with Sabotage points: 1. Kirk Cousins MIN 95; 2. Jahmyr Gibbs DET 32; T-3. Lions defense DET 28; T-3. Vikings defense MIN 28; 5. Jared Goff DET 20; T-6. Aaron Jones MIN 16; T-6. Justin Jefferson MIN 16."
+}
