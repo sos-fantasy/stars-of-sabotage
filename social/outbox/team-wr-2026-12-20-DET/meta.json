@@ -1,0 +1,88 @@
+{
+ "id": "team-wr-2026-12-20-DET",
+ "type": "team",
+ "season": 2026,
+ "week": 15,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-21T00:00:43+00:00",
+ "rows": [
+  {
+   "name": "Amon-Ra St. Brown",
+   "vals": [
+    14,
+    13,
+    8,
+    11,
+    11,
+    11,
+    8,
+    10,
+    5,
+    6,
+    10,
+    9,
+    13
+   ],
+   "total": 129
+  },
+  {
+   "name": "Jameson Williams",
+   "vals": [
+    9,
+    4,
+    4,
+    8,
+    4,
+    9,
+    6,
+    2,
+    7,
+    4,
+    9,
+    2,
+    10
+   ],
+   "total": 78
+  },
+  {
+   "name": "Isaac TeSlaa",
+   "vals": [
+    1,
+    5,
+    3,
+    8,
+    2,
+    2,
+    0,
+    2,
+    5,
+    3,
+    1,
+    1,
+    1
+   ],
+   "total": 34
+  },
+  {
+   "name": "Tay Martin",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "total": 2
+  }
+ ]
+}
