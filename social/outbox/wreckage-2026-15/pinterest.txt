@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from the 11 Sunday afternoon games of week 15",
+ "description": "Baker Mayfield put up 90 Sabotage points on 17 incompletions, 2 interceptions, 1 fumble (lost), 3 sacks and 4 carries. Top 7 saboteurs from the 11 Sunday afternoon games of week 15. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from the 11 Sunday afternoon games of week 15, with Sabotage points: 1. Baker Mayfield TB 90; 2. C.J. Stroud HOU 86; 3. Shedeur Sanders CLE 82; T-4. Dak Prescott DAL 66; T-4. Geno Smith NYJ 66; 6. Jacoby Brissett BAL 65; 7. Spencer Rattler NO 58."
+}
