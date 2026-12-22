@@ -1,0 +1,6 @@
+{
+ "title": "Packers wide receiver targets by week 2026, Matthew Golden 126 targets",
+ "description": "Matthew Golden leads the Packers wide receivers with 126 targets in 14 games. Christian Watson had 11 targets in week 15, the team's last game. Packers wide receivers, targets by week, 2026 season. Bye: week 11. Packers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=GB",
+ "alt_text": "Line chart of Packers wide receivers targets by week. Christian Watson: 112 total, week 1 8, week 2 11, week 3 10, week 4 3, week 5 8, week 6 8, week 7 8, week 8 10, week 9 8, week 10 5, week 12 4, week 13 7, week 14 11, week 15 11; Matthew Golden: 126 total, week 1 12, week 2 6, week 3 12, week 4 7, week 5 7, week 6 13, week 7 12, week 8 13, week 9 10, week 10 9, week 12 5, week 13 9, week 14 6, week 15 5; Savion Williams: 30 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 4, week 7 3, week 8 2, week 9 4, week 10 2, week 12 3, week 13 1, week 14 5, week 15 6; Bo Melton: 17 total, week 1 1, week 2 1, week 3 1, week 4 1, week 5 4, week 6 0, week 7 2, week 8 0, week 9 0, week 10 0, week 12 3, week 13 3, week 14 0, week 15 1."
+}
