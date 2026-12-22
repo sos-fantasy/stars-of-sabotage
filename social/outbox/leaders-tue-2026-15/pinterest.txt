@@ -1,0 +1,6 @@
+{
+ "title": "Sabotage fantasy rankings, running backs 2026, Jahmyr Gibbs and Jonathan Taylor lead through week 15",
+ "description": "Top 10 RB saboteurs through week 15 of the 2026 season. Jahmyr Gibbs leads Jonathan Taylor by 15. Jahmyr Gibbs (DET) 436, Jonathan Taylor (IND) 421, Bijan Robinson (ATL) 401, James Cook (BUF) 378, Bucky Irving (TB) 370. Fantasy football where the worst plays score, every NFL player ranked at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=1&to=15",
+ "alt_text": "Stars of Sabotage leaderboard, top 10 RB saboteurs, weeks 1 to 15 of 2026: 1. Jahmyr Gibbs DET 436; 2. Jonathan Taylor IND 421; 3. Bijan Robinson ATL 401; 4. James Cook BUF 378; 5. Bucky Irving TB 370; 6. Chuba Hubbard CAR 369; 7. Tony Pollard TEN 340; 8. Javonte Williams DAL 339; T-9. Christian McCaffrey SF 327; T-9. Derrick Henry BAL 327."
+}

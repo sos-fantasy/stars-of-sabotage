@@ -1,0 +1,72 @@
+{
+ "id": "leaders-tue-2026-15",
+ "type": "leaders",
+ "season": 2026,
+ "week": 15,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 1,
+ "built": "2026-12-22T17:01:26+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Jahmyr Gibbs",
+   "team": "DET",
+   "pts": 436
+  },
+  {
+   "rank": "2",
+   "name": "Jonathan Taylor",
+   "team": "IND",
+   "pts": 421
+  },
+  {
+   "rank": "3",
+   "name": "Bijan Robinson",
+   "team": "ATL",
+   "pts": 401
+  },
+  {
+   "rank": "4",
+   "name": "James Cook",
+   "team": "BUF",
+   "pts": 378
+  },
+  {
+   "rank": "5",
+   "name": "Bucky Irving",
+   "team": "TB",
+   "pts": 370
+  },
+  {
+   "rank": "6",
+   "name": "Chuba Hubbard",
+   "team": "CAR",
+   "pts": 369
+  },
+  {
+   "rank": "7",
+   "name": "Tony Pollard",
+   "team": "TEN",
+   "pts": 340
+  },
+  {
+   "rank": "8",
+   "name": "Javonte Williams",
+   "team": "DAL",
+   "pts": 339
+  },
+  {
+   "rank": "T-9",
+   "name": "Christian McCaffrey",
+   "team": "SF",
+   "pts": 327
+  },
+  {
+   "rank": "T-9",
+   "name": "Derrick Henry",
+   "team": "BAL",
+   "pts": 327
+  }
+ ]
+}
