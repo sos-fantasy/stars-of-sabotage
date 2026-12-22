@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Patriots 23, Chiefs 20 (week 15)",
+ "description": "The Patriots will want a word with Tommy DeVito about 13 incompletions, 4 sacks, 1 fumble (lost) and 2 carries. Top 7 saboteurs from Patriots 23, Chiefs 20 (week 15). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Patriots 23, Chiefs 20 (week 15), with Sabotage points: 1. Tommy DeVito NE 65; 2. Patrick Mahomes KC 41; 3. Rhamondre Stevenson NE 31; 4. Chiefs defense KC 28; 5. Kenneth Walker III KC 27; 6. Patriots defense NE 21; 7. Justin Tucker KC 12."
+}
