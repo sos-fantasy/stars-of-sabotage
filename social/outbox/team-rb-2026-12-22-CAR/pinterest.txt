@@ -1,0 +1,6 @@
+{
+ "title": "Panthers running back carries by week 2026, Chuba Hubbard 274 carries",
+ "description": "Chuba Hubbard leads the Panthers running backs with 274 carries in 14 games. He had 19 carries in week 15, the team's last game. Panthers running backs, rushing attempts by week, 2026 season. Bye: week 5. Panthers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CAR",
+ "alt_text": "Line chart of Panthers running backs rushing attempts by week. Chuba Hubbard: 274 total, week 1 10, week 2 12, week 3 19, week 4 20, week 6 28, week 7 7, week 8 22, week 9 16, week 10 27, week 11 27, week 12 25, week 13 11, week 14 31, week 15 19; Jonathon Brooks: 29 total, week 1 4, week 2 5, week 3 0, week 4 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 2, week 14 8, week 15 10; Trevor Etienne: 22 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 1, week 7 6, week 8 1, week 9 2, week 10 3, week 11 6, week 12 2, week 13 0, week 14 0, week 15 1; Anthony Tyus III: 3 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 0, week 7 3, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0, week 15 0."
+}
