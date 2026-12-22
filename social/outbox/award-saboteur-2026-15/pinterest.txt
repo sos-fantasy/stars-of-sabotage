@@ -1,0 +1,6 @@
+{
+ "title": "Kirk Cousins, Saboteur of the Week for week 15 of 2026",
+ "description": "Kirk Cousins gave a presentation on the art of going nowhere fast. 9 incompletions, 7 sacks, 2 interceptions (1 a pick six), and 1 carry. 95 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=15&to=15",
+ "alt_text": "Stars of Sabotage Saboteur of the Week card for week 15: Kirk Cousins, MIN. Incompletions 9, 18 points; Interceptions 2, 20 points; Pick six 1, 21 points; Sacks taken 7, 35 points; Carry 1, 1 points. Total 95 sabotage points."
+}
