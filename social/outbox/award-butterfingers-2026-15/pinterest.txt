@@ -1,0 +1,6 @@
+{
+ "title": "Geno Smith, Butterfingers Award for week 15 of 2026",
+ "description": "Geno Smith kept a loose grip on the ball and a tight grip on this award. 2 fumbles, 2 lost, 34 points. 66 Sabotage points in all. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=15&to=15",
+ "alt_text": "Stars of Sabotage Butterfingers Award card for week 15: Geno Smith, NYJ. Fumbles 2, 14 points; Fumbles lost 2, 20 points. Total 34 fumble points."
+}
