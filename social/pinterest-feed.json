@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-rb-2026-12-08-ARI",
-  "title": "Cardinals running back carries by week 2026, Tyler Allgeier 151 carries",
-  "description": "Tyler Allgeier leads the Cardinals running backs with 151 carries in 13 games. He had 29 carries in week 13, the team's last game. Cardinals running backs, rushing attempts by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=ARI",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-08-ARI.jpg",
-  "image_bytes": 172017,
-  "published": "2026-12-08T22:00:51+00:00"
- },
- {
   "id": "team-wr-2026-12-08-ARI",
   "title": "Cardinals wide receiver targets by week 2026, Michael Wilson 88 targets",
   "description": "Michael Wilson leads the Cardinals wide receivers with 88 targets in 13 games. Harrison Wallace III had 10 targets in week 13, the team's last game. Cardinals wide receivers, targets by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-22-CAR.jpg",
   "image_bytes": 162580,
   "published": "2026-12-22T22:00:44+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-22-CAR",
+  "title": "Panthers wide receiver targets by week 2026, Tetairoa McMillan 115 targets",
+  "description": "Tetairoa McMillan leads the Panthers wide receivers with 115 targets in 14 games. He had 6 targets in week 15, the team's last game. Panthers wide receivers, targets by week, 2026 season. Bye: week 5. Panthers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=CAR",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-22-CAR.jpg",
+  "image_bytes": 163682,
+  "published": "2026-12-23T00:00:43+00:00"
  }
 ]

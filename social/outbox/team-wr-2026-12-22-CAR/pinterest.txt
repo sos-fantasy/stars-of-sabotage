@@ -1,0 +1,6 @@
+{
+ "title": "Panthers wide receiver targets by week 2026, Tetairoa McMillan 115 targets",
+ "description": "Tetairoa McMillan leads the Panthers wide receivers with 115 targets in 14 games. He had 6 targets in week 15, the team's last game. Panthers wide receivers, targets by week, 2026 season. Bye: week 5. Panthers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CAR",
+ "alt_text": "Line chart of Panthers wide receivers targets by week. Tetairoa McMillan: 115 total, week 1 8, week 2 10, week 3 5, week 4 16, week 6 9, week 7 6, week 8 11, week 9 6, week 10 7, week 11 9, week 12 6, week 13 10, week 14 6, week 15 6; Jalen Coker: 85 total, week 1 9, week 2 9, week 3 4, week 4 0, week 6 13, week 7 4, week 8 5, week 9 5, week 10 4, week 11 7, week 12 7, week 13 5, week 14 9, week 15 4; John Metchie III: 33 total, week 1 0, week 2 0, week 3 5, week 4 5, week 6 3, week 7 4, week 8 3, week 9 2, week 10 1, week 11 3, week 12 1, week 13 2, week 14 0, week 15 4; Brycen Tremayne: 16 total, week 1 0, week 2 0, week 3 6, week 4 3, week 6 0, week 7 1, week 8 1, week 9 1, week 10 0, week 11 1, week 12 0, week 13 1, week 14 1, week 15 1."
+}
