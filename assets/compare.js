@@ -1,4 +1,4 @@
-import { $, esc, toObjs, dataVersion, getJSON, NICK, initSearch } from "./common.js?v=dd86e435db";
+import { $, esc, toObjs, dataVersion, getJSON, NICK, initSearch } from "./common.js?v=cf4ba57446";
 import { STAT, BY_POS, GROUPS, fmt, sum, niceMax, wireTips, statPoints, lineChart } from "./stats.js?v=b43e399a02";
 import { loadMeta, fillFooter } from "./foot.js?v=949d944f7b";
 import { loadInjuries, loadDepth, injuries, injTag, slotOf } from "./avail.js?v=2b6f548bac";

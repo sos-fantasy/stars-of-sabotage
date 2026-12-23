@@ -10,4 +10,33 @@
   <FilesMatch "\.(js|css|woff2|png|webp|jpg|ico)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
+  <FilesMatch "\.(md|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # The same address can answer in HTML or Markdown, so caches must keep them apart.
+  <FilesMatch "\.(html|md)$">
+    Header merge Vary Accept
+  </FilesMatch>
+  <FilesMatch "^index\.(html|md)$">
+    Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header add Link "</sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+  </FilesMatch>
+</IfModule>
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddCharset UTF-8 .md .txt
+</IfModule>
+# A client that asks for text/markdown gets the Markdown copy of a page. Addresses with
+# a query string (a chosen season or player) stay HTML, since the copy covers one view.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{QUERY_STRING} ^$
+  RewriteCond %{DOCUMENT_ROOT}/index.md -f
+  RewriteRule ^$ index.md [L]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{QUERY_STRING} ^$
+  RewriteCond %{DOCUMENT_ROOT}/$1.md -f
+  RewriteRule ^([a-z-]+)\.html$ $1.md [L]
 </IfModule>

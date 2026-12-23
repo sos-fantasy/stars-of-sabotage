@@ -1,4 +1,4 @@
-import { $, esc, NICK } from "./common.js?v=dd86e435db";
+import { $, esc, NICK } from "./common.js?v=cf4ba57446";
 import { loadMeta, fillFooter } from "./foot.js?v=949d944f7b";
 import { loadInjuries, loadDepth, injTag, slotOf } from "./avail.js?v=2b6f548bac";
 

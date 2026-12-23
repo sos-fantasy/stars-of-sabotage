@@ -35,7 +35,7 @@ function tokens(name) {
 }
 
 let INDEX = null;
-async function loadIndex() {
+export async function loadIndex() {
   if (INDEX) return INDEX;
   const raw = await getJSON(`data/search.json?v=${dataVersion()}`);
   const players = toObjs(raw).map((p) => ({ ...p, kind: "player", toks: tokens(p.name) }));

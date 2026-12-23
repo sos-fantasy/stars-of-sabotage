@@ -1,0 +1,36 @@
+# Stars of Sabotage
+
+> Free, ad-free stats site that ranks NFL players and team defenses by Sabotage points, a fantasy football scoring system where bad plays score. Covers every regular season from 1999 to now.
+
+Bad plays add points, so a high total usually means a rough day. Points come from incompletions, sacks taken, fumbles, interceptions, pick sixes, missed kicks and points allowed, plus carries and catches. A week's scores are provisional until 10 AM Eastern on the Thursday after its last game, when NFL stat corrections are in.
+
+Scores are computed by Stars of Sabotage from nflverse data (CC BY 4.0) and are not official NFL statistics. Contact: starsofsabotage@gmail.com
+
+## Pages
+
+- [Leaderboard](https://starsofsabotage.com/index.md): NFL players and defenses ranked by Sabotage points: incompletions, sacks, turnovers, missed kicks and points allowed, by week or season since 1999.
+- [Compare](https://starsofsabotage.com/compare.html): Put up to four NFL players side by side in Sabotage points, for one season or whole careers.
+- [Defenses](https://starsofsabotage.com/defenses.md): Every NFL team defense ranked by Sabotage points from points allowed, by season and week.
+- [Video](https://starsofsabotage.com/video.md): The worst NFL plays of each week on video, with the players who scored the most Sabotage points.
+- [Matchups](https://starsofsabotage.com/matchups.md): This week's projected Sabotage points for NFL starters and defenses, with a likely range, weather, and last week's projections checked against results.
+- [Depth Charts](https://starsofsabotage.com/depth.md): NFL starters at quarterback, running back, receiver, tight end and kicker for all 32 teams, with injury designations.
+- [Super Stars](https://starsofsabotage.com/super-stars.md): The worst single game and single season since 1999 for every stat Sabotage scores.
+- [Scoring](https://starsofsabotage.com/method.md): The full Sabotage scoring table, how each stat is counted, where the data comes from, and how projections work.
+- [Projection review](https://starsofsabotage.com/improvements.html): The five biggest projection misses each week, what drove them, and what gets tested next.
+
+## Data files
+
+JSON, free to read. Files with `cols` and `rows` list the column names once, then one array per row.
+
+- [Season index](https://starsofsabotage.com/data/seasons.json): every season on file, with its latest week and status
+- [Player scores by week](https://starsofsabotage.com/data/scores-2026.json): event counts and points per player per week; change the year for any season from 1999
+- [Defense scores by week](https://starsofsabotage.com/data/defense-2026.json): points allowed and Sabotage points per team per week
+- [Player season totals](https://starsofsabotage.com/data/player-seasons.json): one row per player per season
+- [Player index](https://starsofsabotage.com/data/search.json): names, positions and ids; a player's page is `https://starsofsabotage.com/player.html?id=ID` and his data is `https://starsofsabotage.com/data/players/ID.json`
+- [Projections](https://starsofsabotage.com/data/projections.json): projected points and likely range for the coming week
+
+## Optional
+
+- [About](https://starsofsabotage.com/about.md): What Stars of Sabotage is, who runs it, and where its numbers come from.
+- [Contact](https://starsofsabotage.com/contact.md): How to reach Stars of Sabotage by email or social media.
+- [Privacy policy](https://starsofsabotage.com/privacy.md): What starsofsabotage.com collects, how its social accounts post, and how to ask questions.

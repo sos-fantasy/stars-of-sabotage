@@ -1,4 +1,4 @@
-import { $, esc, toObjs, dataVersion, getJSON, NICK } from "./common.js?v=dd86e435db";
+import { $, esc, toObjs, dataVersion, getJSON, NICK } from "./common.js?v=cf4ba57446";
 import { loadMeta, fillFooter } from "./foot.js?v=949d944f7b";
 
 // Weekly worst-plays videos. The page shows a thumbnail first and only loads YouTube's

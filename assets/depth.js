@@ -1,4 +1,4 @@
-import { $, esc, NICK, CITY } from "./common.js?v=dd86e435db";
+import { $, esc, NICK, CITY } from "./common.js?v=cf4ba57446";
 import { loadMeta, fillFooter, fmtET } from "./foot.js?v=949d944f7b";
 import { lineChart, wireTips, fmt } from "./stats.js?v=b43e399a02";
 import { loadInjuries, loadDepth, tagHTML, isOut } from "./avail.js?v=2b6f548bac";
