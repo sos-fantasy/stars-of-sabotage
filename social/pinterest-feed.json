@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-wr-2026-12-08-ARI",
-  "title": "Cardinals wide receiver targets by week 2026, Michael Wilson 88 targets",
-  "description": "Michael Wilson leads the Cardinals wide receivers with 88 targets in 13 games. Harrison Wallace III had 10 targets in week 13, the team's last game. Cardinals wide receivers, targets by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=ARI",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-08-ARI.jpg",
-  "image_bytes": 152590,
-  "published": "2026-12-09T00:01:05+00:00"
- },
- {
   "id": "team-te-2026-12-08-ARI",
   "title": "Cardinals tight end targets by week 2026, Trey McBride 126 targets",
   "description": "Trey McBride leads the Cardinals tight ends with 126 targets in 13 games. He had 4 targets in week 13, the team's last game. Cardinals tight ends, targets by week, 2026 season. Cardinals depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-22-CAR.jpg",
   "image_bytes": 163682,
   "published": "2026-12-23T00:00:43+00:00"
+ },
+ {
+  "id": "team-te-2026-12-22-CAR",
+  "title": "Panthers tight end targets by week 2026, Tommy Tremble 57 targets",
+  "description": "Tommy Tremble leads the Panthers tight ends with 57 targets in 14 games. He had 7 targets in week 15, the team's last game. Panthers tight ends, targets by week, 2026 season. Bye: week 5. Panthers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=CAR",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-22-CAR.jpg",
+  "image_bytes": 168058,
+  "published": "2026-12-23T02:00:42+00:00"
  }
 ]

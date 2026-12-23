@@ -1,0 +1,6 @@
+{
+ "title": "Panthers tight end targets by week 2026, Tommy Tremble 57 targets",
+ "description": "Tommy Tremble leads the Panthers tight ends with 57 targets in 14 games. He had 7 targets in week 15, the team's last game. Panthers tight ends, targets by week, 2026 season. Bye: week 5. Panthers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=CAR",
+ "alt_text": "Line chart of Panthers tight ends targets by week. Tommy Tremble: 57 total, week 1 5, week 2 2, week 3 4, week 4 4, week 6 4, week 7 2, week 8 3, week 9 6, week 10 5, week 11 1, week 12 2, week 13 5, week 14 7, week 15 7; Darren Waller: 48 total, week 1 2, week 2 3, week 3 8, week 4 6, week 6 2, week 7 2, week 8 2, week 9 10, week 10 4, week 11 3, week 12 3, week 13 3, week 14 0, week 15 0; Mitchell Evans: 30 total, week 1 2, week 2 1, week 3 3, week 4 1, week 6 1, week 7 2, week 8 2, week 9 2, week 10 1, week 11 5, week 12 4, week 13 2, week 14 1, week 15 3; Ja'Tavion Sanders: 1 total, week 1 0, week 2 0, week 3 0, week 4 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 1, week 15 0."
+}
