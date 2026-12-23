@@ -630,3 +630,16 @@ Fix (commit e14aadb, owner chose option 3):
 Verified: push run 42681731055 succeeded on November 9 with no Node 20 warning.
 
 Not covered: a long outage during a due slot still skips the scoring build, since scores need fresh nflverse data. The site keeps serving the last good files and GitHub emails the failure.
+
+## 38. Search engine and AI agent files (December 23, 2026)
+
+Reason: Hostinger's AI visibility checker scored the site 38 of 100. Code: `pipeline/agents.py`, called at the end of `site_build.build`, rebuilt every run. Tests: `tests/test_agents.py`.
+
+- `robots.txt` (allows everything, `Content-Signal: search=yes, ai-input=yes`, sitemap address), `sitemap.xml` (12 pages; player pages are not listed), `llms.txt`.
+- `ai-train` is left unstated until the owner decides. Per contentsignals.org, leaving it out neither grants nor restricts.
+- Every page has its own description, a canonical address and JSON-LD (Organization, WebSite, WebPage, plus Dataset on home and BreadcrumbList elsewhere). `player.js` sets the canonical for each player.
+- Markdown copies: home, defenses, matchups, depth and video come from the data files; method, Super Stars, about, contact and privacy are converted from their HTML with `markdownify`. `.htaccess` serves them when a request accepts `text/markdown` and has no query string. A copy that fails to build is skipped and logged; the score update still publishes.
+- `.htaccess` sends Link headers on the home page for llms.txt, the Markdown copy and the sitemap.
+- New pages: `about.html` and `contact.html`, linked in the footer with the email address.
+- WebMCP (`site/assets/webmcp.js`): five read-only tools (search_players, get_leaderboard, get_player, get_projections, get_scoring_rules). Uses `document.modelContext`, the current Chrome name, and falls back to `navigator.modelContext`.
+- Not done: MCP Server Card. It has to point at a running MCP server, and the site has none.

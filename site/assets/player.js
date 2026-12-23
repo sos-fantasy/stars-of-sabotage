@@ -19,6 +19,11 @@ async function init() {
   seasons = toObjs(P.seasons);
   weeks = toObjs(P.weeks);
   document.title = `${P.name} | Stars of Sabotage`;
+  // One address per player for search engines, whatever season is picked.
+  const canon = document.createElement("link");
+  canon.rel = "canonical";
+  canon.href = `https://starsofsabotage.com/player.html?id=${encodeURIComponent(id)}`;
+  document.head.append(canon);
   const sel = $("#p-season");
   sel.innerHTML = [...seasons].reverse().map((s) => `<option value="${s.season}">${s.season}</option>`).join("") +
     (seasons.length > 1 ? `<option value="career">Career</option>` : "");

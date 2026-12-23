@@ -10,6 +10,7 @@ import shutil
 from html import escape
 from pathlib import Path
 
+import agents
 from score import load_config
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,27 +44,31 @@ BIG_SEARCH = """<section class="bigsearch" data-search role="search" aria-label=
 </section>"""
 
 
-def layout(title: str, body: str, *, page: str, noindex: bool, scripts: str = "", dv: str = "") -> str:
+def layout(title: str, body: str, *, page: str, noindex: bool, scripts: str = "", dv: str = "",
+           file: str = "", meta: dict | None = None) -> str:
     robots = '<meta name="robots" content="noindex">\n' if noindex else ""
     nav = "".join(
         f'<a href="{href}"{" aria-current=\"page\"" if key == page else ""}>{label}</a>'
         for key, href, label in NAV
     )
     search = "" if page == "board" else HEAD_SEARCH   # the home page has the big search instead
-    scripts = '<script type="module" src="assets/common.js"></script>\n' + scripts
+    scripts = ('<script type="module" src="assets/common.js"></script>\n'
+               '<script type="module" src="assets/webmcp.js"></script>\n' + scripts)
+    desc = escape(agents.PAGES[file][1] if file in agents.PAGES else DESCRIPTION)
+    head = agents.head_tags(file, title, meta)
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {robots}<title>{escape(title)}</title>
-<meta name="description" content="{escape(DESCRIPTION)}">
+<meta name="description" content="{desc}">
 <meta name="theme-color" content="#15140f">
 <meta name="p:domain_verify" content="a34207844a252040ade648a9d1ae5886"/>
 <meta property="og:title" content="{escape(title)}">
-<meta property="og:description" content="{escape(DESCRIPTION)}">
-<meta property="og:image" content="assets/og-image.jpg">
-<link rel="icon" href="favicon.ico" sizes="any">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{agents.BASE}assets/og-image.jpg">
+{head}<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -88,7 +93,7 @@ def layout(title: str, body: str, *, page: str, noindex: bool, scripts: str = ""
   <p id="foot-status" class="foot-status"></p>
   <p>Data: <a href="https://github.com/nflverse/nflverse-data">nflverse</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Scores are computed by Stars of Sabotage and are not official.</p>
   <p>Not affiliated with or endorsed by the NFL, any NFL team, Yahoo, ESPN, CBS Sports, or Sleeper.</p>
-  <p><a href="privacy.html">Privacy policy</a></p>
+  <p><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy policy</a> · <a href="mailto:{agents.EMAIL}">{agents.EMAIL}</a></p>
 </footer>
 {scripts}
 </body>
@@ -618,6 +623,33 @@ PRIVACY_BODY = """
 </article>
 """
 
+ABOUT_BODY = """
+<article class="prose">
+<p class="eyebrow">About the site</p>
+<h1>About Stars of <span class="hl">Sabotage</span></h1>
+<p class="lede">Stars of Sabotage ranks NFL players and team defenses by the plays that hurt their own team. Incompletions, sacks, fumbles, interceptions, missed kicks and points allowed all score. The most points wins.</p>
+
+<h2>What you can do here</h2>
+<p>The <a href="./">leaderboard</a> covers every regular season since 1999, by week or by year. You can <a href="compare.html">compare up to four players</a>, check <a href="matchups.html">this week's projections</a>, see <a href="depth.html">who is starting and who is hurt</a>, or read up on the <a href="super-stars.html">worst games and seasons on record</a>. The <a href="method.html">scoring page</a> lists every rule, so you can set up the same league yourself.</p>
+
+<h2>Where the numbers come from</h2>
+<p>Game statistics come from <a href="https://github.com/nflverse/nflverse-data">nflverse</a>. We compute the Sabotage points ourselves. They are not official NFL statistics.</p>
+
+<h2>Who runs it</h2>
+<p>Stars of Sabotage is run by Sudden Works LLC. The site is free and carries no ads. To report a wrong number or ask a question, use the <a href="contact.html">contact page</a>.</p>
+</article>
+"""
+
+CONTACT_BODY = """
+<article class="prose">
+<p class="eyebrow">Get in touch</p>
+<h1>Contact <span class="hl">us</span></h1>
+<p class="lede">Email <a href="mailto:starsofsabotage@gmail.com">starsofsabotage@gmail.com</a>.</p>
+<p>If a number looks wrong, include the player, the season and the week. Scores stay provisional until 10 AM Eastern on the Thursday after a week's last game, because the NFL issues stat corrections through Wednesday.</p>
+<p>We are also on <a href="https://www.instagram.com/starsofsabotage/">Instagram</a>, <a href="https://www.facebook.com/starsofsabotage">Facebook</a>, <a href="https://x.com/starsofsabotage">X</a> and <a href="https://www.pinterest.com/starsofsabotage/">Pinterest</a>.</p>
+</article>
+"""
+
 CALLBACK_BODY = """
 <article class="prose">
 <p class="eyebrow">Pinterest connection</p>
@@ -655,6 +687,35 @@ HTACCESS = """# Written by pipeline/site_build.py
   <FilesMatch "\\.(js|css|woff2|png|webp|jpg|ico)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
+  <FilesMatch "\\.(md|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # The same address can answer in HTML or Markdown, so caches must keep them apart.
+  <FilesMatch "\\.(html|md)$">
+    Header merge Vary Accept
+  </FilesMatch>
+  <FilesMatch "^index\\.(html|md)$">
+    Header add Link "</llms.txt>; rel=\\"describedby\\"; type=\\"text/plain\\""
+    Header add Link "</index.md>; rel=\\"alternate\\"; type=\\"text/markdown\\""
+    Header add Link "</sitemap.xml>; rel=\\"sitemap\\"; type=\\"application/xml\\""
+  </FilesMatch>
+</IfModule>
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddCharset UTF-8 .md .txt
+</IfModule>
+# A client that asks for text/markdown gets the Markdown copy of a page. Addresses with
+# a query string (a chosen season or player) stay HTML, since the copy covers one view.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{QUERY_STRING} ^$
+  RewriteCond %{DOCUMENT_ROOT}/index.md -f
+  RewriteRule ^$ index.md [L]
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{QUERY_STRING} ^$
+  RewriteCond %{DOCUMENT_ROOT}/$1.md -f
+  RewriteRule ^([a-z-]+)\\.html$ $1.md [L]
 </IfModule>
 """
 
@@ -682,7 +743,7 @@ def build(out: Path, noindex: bool = True, records: dict | None = None, boot: di
     a = out / "assets"
     v = {"css": _hash(a / "styles.css")}
     # In dependency order: each module's imports are already hashed when it is rewritten.
-    for mod in ("foot", "common", "stats", "avail", "app", "player", "defenses", "compare", "videos", "matchups",
+    for mod in ("foot", "common", "webmcp", "stats", "avail", "app", "player", "defenses", "compare", "videos", "matchups",
                 "improvements", "depth"):
         src = (a / f"{mod}.js").read_text()
         for dep in [d for d in v if d != "css"]:
@@ -692,7 +753,7 @@ def build(out: Path, noindex: bool = True, records: dict | None = None, boot: di
 
     def tag(html: str) -> str:
         html = html.replace('href="assets/styles.css"', f'href="assets/styles.css?v={v["css"]}"')
-        for mod in ("foot", "common", "app", "player", "defenses", "compare", "videos", "matchups", "improvements", "depth"):
+        for mod in ("foot", "common", "webmcp", "app", "player", "defenses", "compare", "videos", "matchups", "improvements", "depth"):
             html = html.replace(f'src="assets/{mod}.js"', f'src="assets/{mod}.js?v={v[mod]}"')
         return html
     import json
@@ -703,12 +764,12 @@ def build(out: Path, noindex: bool = True, records: dict | None = None, boot: di
             boot = {"meta": json.loads(mp.read_text()), "seasons": json.loads(sp.read_text())}
     dv = (boot or {}).get("meta", {}).get("data_hash", "")
     pre, boot_tag = _boot_tags(boot)
-    page = lambda title, body, key, script: tag(layout(
-        title, body, page=key, noindex=noindex, dv=dv,
+    page = lambda title, body, key, script, file="": tag(layout(
+        title, body, page=key, noindex=noindex, dv=dv, file=file, meta=(boot or {}).get("meta"),
         scripts=f'<script type="module" src="assets/{script}.js"></script>' if script else ""))
 
     home = page("Stars of Sabotage | Sabotage fantasy football leaderboard",
-                BOARD_BODY.replace("{version}", version).replace("__BIG_SEARCH__", BIG_SEARCH), "board", "app")
+                BOARD_BODY.replace("{version}", version).replace("__BIG_SEARCH__", BIG_SEARCH), "board", "app", "index.html")
     home = home.replace("</script>\n<script type=\"module\" src=\"assets/app.js", "</script>\n" + boot_tag
                         + "<script type=\"module\" src=\"assets/app.js", 1)
     home = home.replace('<link rel="stylesheet"', pre + f'<link rel="modulepreload" href="assets/foot.js?v={v["foot"]}">\n'
@@ -718,20 +779,23 @@ def build(out: Path, noindex: bool = True, records: dict | None = None, boot: di
         rp = out / "data" / "records.json"
         records = json.loads(rp.read_text()) if rp.exists() else None
     if records:
-        (out / "super-stars.html").write_text(page("Super Stars | Stars of Sabotage", supers_body(records), "supers", "foot"))
-    (out / "method.html").write_text(page("How Sabotage scoring works | Stars of Sabotage", method_body(), "method", "foot"))
-    (out / "player.html").write_text(page("Player | Stars of Sabotage", PLAYER_BODY, "player", "player"))
-    (out / "defenses.html").write_text(page("Defenses | Stars of Sabotage", DEFENSES_BODY, "defenses", "defenses"))
-    (out / "compare.html").write_text(page("Compare players | Stars of Sabotage", COMPARE_BODY, "compare", "compare"))
-    (out / "matchups.html").write_text(page("Matchups and projections | Stars of Sabotage", MATCHUPS_BODY, "matchups", "matchups"))
-    (out / "improvements.html").write_text(page("Projection review | Stars of Sabotage", IMPROVE_BODY, "matchups", "improvements"))
-    (out / "depth.html").write_text(page("Depth charts | Stars of Sabotage", DEPTH_BODY, "depth", "depth"))
-    (out / "video.html").write_text(page("Reel Good Sabotage | Stars of Sabotage", VIDEO_BODY, "video", "videos"))
-    (out / "privacy.html").write_text(page("Privacy policy | Stars of Sabotage", PRIVACY_BODY, "privacy", "foot"))
+        (out / "super-stars.html").write_text(page("Super Stars | Stars of Sabotage", supers_body(records), "supers", "foot", "super-stars.html"))
+    (out / "method.html").write_text(page("How Sabotage scoring works | Stars of Sabotage", method_body(), "method", "foot", "method.html"))
+    (out / "player.html").write_text(page("Player | Stars of Sabotage", PLAYER_BODY, "player", "player", "player.html"))
+    (out / "defenses.html").write_text(page("Defenses | Stars of Sabotage", DEFENSES_BODY, "defenses", "defenses", "defenses.html"))
+    (out / "compare.html").write_text(page("Compare players | Stars of Sabotage", COMPARE_BODY, "compare", "compare", "compare.html"))
+    (out / "matchups.html").write_text(page("Matchups and projections | Stars of Sabotage", MATCHUPS_BODY, "matchups", "matchups", "matchups.html"))
+    (out / "improvements.html").write_text(page("Projection review | Stars of Sabotage", IMPROVE_BODY, "matchups", "improvements", "improvements.html"))
+    (out / "depth.html").write_text(page("Depth charts | Stars of Sabotage", DEPTH_BODY, "depth", "depth", "depth.html"))
+    (out / "video.html").write_text(page("Reel Good Sabotage | Stars of Sabotage", VIDEO_BODY, "video", "videos", "video.html"))
+    (out / "privacy.html").write_text(page("Privacy policy | Stars of Sabotage", PRIVACY_BODY, "privacy", "foot", "privacy.html"))
+    (out / "about.html").write_text(page("About | Stars of Sabotage", ABOUT_BODY, "about", "foot", "about.html"))
+    (out / "contact.html").write_text(page("Contact | Stars of Sabotage", CONTACT_BODY, "contact", "foot", "contact.html"))
     cb = page("Pinterest connection | Stars of Sabotage", CALLBACK_BODY, "callback", "")
     if 'name="robots"' not in cb:
         cb = cb.replace("<title>", '<meta name="robots" content="noindex">\n<title>', 1)
     (out / "pinterest-callback.html").write_text(cb)
+    agents.write(out, (boot or {}).get("meta"))
 
 
 if __name__ == "__main__":
