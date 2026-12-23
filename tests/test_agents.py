@@ -39,7 +39,7 @@ def site(tmp_path_factory):
 
 def test_robots_and_sitemap(site):
     robots = (site / "robots.txt").read_text()
-    assert "Content-Signal: search=yes, ai-input=yes\n" in robots
+    assert "Content-Signal: search=yes, ai-input=yes, ai-train=yes\n" in robots
     assert "Sitemap: https://starsofsabotage.com/sitemap.xml" in robots and "Disallow" not in robots
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [e.text for e in ET.parse(site / "sitemap.xml").getroot().findall("s:url/s:loc", ns)]

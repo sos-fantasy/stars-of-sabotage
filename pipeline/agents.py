@@ -118,8 +118,9 @@ def robots() -> str:
 # Content-Signal vocabulary: https://contentsignals.org
 #   search    show pages in search results
 #   ai-input  use pages to answer a question
+#   ai-train  train or fine-tune AI models
 User-agent: *
-Content-Signal: search=yes, ai-input=yes
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: {BASE}sitemap.xml
