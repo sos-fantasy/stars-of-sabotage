@@ -1,0 +1,92 @@
+{
+ "id": "team-rb-2026-12-23-NE",
+ "type": "team",
+ "season": 2026,
+ "week": 16,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 2,
+ "built": "2026-12-23T22:00:46+00:00",
+ "rows": [
+  {
+   "name": "Rhamondre Stevenson",
+   "vals": [
+    18,
+    6,
+    7,
+    13,
+    13,
+    14,
+    6,
+    19,
+    6,
+    6,
+    18,
+    17,
+    13,
+    23
+   ],
+   "total": 179
+  },
+  {
+   "name": "Corey Kiner",
+   "vals": [
+    6,
+    2,
+    6,
+    0,
+    6,
+    11,
+    4,
+    7,
+    8,
+    10,
+    7,
+    6,
+    5,
+    5
+   ],
+   "total": 83
+  },
+  {
+   "name": "Lan Larison",
+   "vals": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1
+   ],
+   "total": 9
+  },
+  {
+   "name": "TreVeyon Henderson",
+   "vals": [
+    0,
+    16,
+    8,
+    14,
+    4,
+    7,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "total": 52
+  }
+ ]
+}
