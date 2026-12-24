@@ -1,0 +1,6 @@
+{
+ "title": "Raiders running back carries by week 2026, Ashton Jeanty 179 carries",
+ "description": "Ashton Jeanty leads the Raiders running backs with 179 carries in 14 games. He had 14 carries in week 15, the team's last game. Raiders running backs, rushing attempts by week, 2026 season. Bye: week 13. Raiders depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LV",
+ "alt_text": "Line chart of Raiders running backs rushing attempts by week. Ashton Jeanty: 179 total, week 1 23, week 2 21, week 3 19, week 4 15, week 5 10, week 6 10, week 7 8, week 8 2, week 9 6, week 10 9, week 11 11, week 12 15, week 14 16, week 15 14; Mike Washington Jr.: 117 total, week 1 7, week 2 3, week 3 5, week 4 9, week 5 1, week 6 9, week 7 6, week 8 25, week 9 6, week 10 8, week 11 9, week 12 9, week 14 8, week 15 12; Dylan Laube: 6 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 4, week 6 1, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 14 1, week 15 0."
+}
