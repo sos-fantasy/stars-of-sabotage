@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-wr-2026-12-09-LAC",
-  "title": "Chargers wide receiver targets by week 2026, Tre' Harris 53 targets",
-  "description": "Tre' Harris leads the Chargers wide receivers with 53 targets in 12 games. Ladd McConkey had 9 targets in week 13, the team's last game. Chargers wide receivers, targets by week, 2026 season. Bye: week 7. Chargers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=LAC",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-09-LAC.jpg",
-  "image_bytes": 172940,
-  "published": "2026-12-10T00:00:49+00:00"
- },
- {
   "id": "team-te-2026-12-09-LAC",
   "title": "Chargers tight end targets by week 2026, Oronde Gadsden 32 targets",
   "description": "Oronde Gadsden leads the Chargers tight ends with 32 targets in 12 games. David Njoku had 5 targets in week 13, the team's last game. Chargers tight ends, targets by week, 2026 season. Bye: week 7. Chargers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-23-NE.jpg",
   "image_bytes": 180953,
   "published": "2026-12-24T00:00:49+00:00"
+ },
+ {
+  "id": "team-te-2026-12-23-NE",
+  "title": "Patriots tight end targets by week 2026, Hunter Henry 59 targets",
+  "description": "Hunter Henry leads the Patriots tight ends with 59 targets in 14 games. Eli Raridon had 7 targets in week 15, the team's last game. Patriots tight ends, targets by week, 2026 season. Bye: week 11. Patriots depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=NE",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-23-NE.jpg",
+  "image_bytes": 143392,
+  "published": "2026-12-24T02:00:46+00:00"
  }
 ]
