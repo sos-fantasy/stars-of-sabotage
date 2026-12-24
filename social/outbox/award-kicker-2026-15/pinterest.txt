@@ -1,0 +1,6 @@
+{
+ "title": "Charlie Smyth, Kicker of the Week for week 15 of 2026",
+ "description": "Charlie Smyth brought a strong leg and no sense of direction. Missed from 38 and 51. 28 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=15&to=15",
+ "alt_text": "Stars of Sabotage Kicker of the Week card for week 15: Charlie Smyth, NO. Missed field goals 2, 28 points. Total 28 kicking points."
+}
