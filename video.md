@@ -2,6 +2,7 @@
 
 The worst NFL plays of each week on video. Videos are hosted on YouTube and made by their channels, not by Stars of Sabotage.
 
+- 2026 week 15: [NFL WORST Plays of Week 15](https://www.youtube.com/watch?v=qiHFSPv-CoI)
 - 2026 week 14: [NFL WORST Plays of Week 14](https://www.youtube.com/watch?v=KOuG_OctMn8)
 - 2026 week 13: [NFL WORST Plays of Week 13](https://www.youtube.com/watch?v=4a-JLkTguUQ)
 - 2026 week 12: [NFL WORST Plays of Week 12!](https://www.youtube.com/watch?v=gguz6f6O6O8)
