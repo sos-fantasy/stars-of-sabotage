@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Texans 17, Eagles 13 (week 16)",
+ "description": "Tanner McKee led the wreckage with 12 incompletions, 3 sacks and 1 carry. Top 7 saboteurs from Texans 17, Eagles 13 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Texans 17, Eagles 13 (week 16), with Sabotage points: 1. Tanner McKee PHI 40; 2. C.J. Stroud HOU 29; 3. Ka'imi Fairbairn HOU 24; T-4. Eagles defense PHI 21; T-4. Woody Marks HOU 21; 6. AJ Dillon PHI 18; 7. Britain Covey PHI 17."
+}
