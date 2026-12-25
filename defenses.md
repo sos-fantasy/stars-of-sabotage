@@ -2,7 +2,7 @@
 
 Every NFL team defense ranked by Sabotage points from points allowed, by season and week.
 
-2026 season, through week 15 (provisional). Data last changed 2026-12-22. Points allowed follow Yahoo's rule, so they can be lower than the final score.
+2026 season, through week 15 (final). Data last changed 2026-12-25. Points allowed follow Yahoo's rule, so they can be lower than the final score.
 
 | Rank | Team | Games | Points allowed | Sabotage points | Per game |
 | ---: | --- | ---: | ---: | ---: | --- |

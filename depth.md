@@ -1,6 +1,6 @@
 # Depth Charts
 
-Starters for week 16 of 2026, with injury status in parentheses. Generated 2026-12-24.
+Starters for week 16 of 2026, with injury status in parentheses. Generated 2026-12-25.
 
 | Team | QB | RB | WR | TE | K |
 | --- | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Starters for week 16 of 2026, with injury status in parentheses. Generated 2026-
 | PIT | Will Howard | Jaylen Warren; Rico Dowdle | DK Metcalf; Germie Bernard; Michael Pittman Jr. (Did not practice, Not injury related - resting player) | Pat Freiermuth (Did not practice, Knee); Darnell Washington (Did not practice, Not injury related - resting player) | Chris Boswell (Limited practice, Back) |
 | SEA | Sam Darnold | Zach Charbonnet (Did not practice, Concussion); Emanuel Wilson | Jaxon Smith-Njigba; Rashid Shaheed; Cooper Kupp | AJ Barner; Eric Saubert | Jason Myers |
 | SF | Brock Purdy | Christian McCaffrey (Did not practice, Not injury related - resting player); Kaelon Black | Mike Evans (Did not practice, Achilles); Deebo Samuel (Did not practice, Shoulder); Keenan Allen (Did not practice, Not injury related - resting player) | George Kittle; Luke Farrell | Eddy Pineiro |
-| TB | Baker Mayfield | Bucky Irving (Out, Ankle, Not injury related - personal matter, week 15); Sean Tucker | Emeka Egbuka; Ted Hurst III; Jalen McMillan | Cade Otton; Payne Durham | Chase McLaughlin |
+| TB | Baker Mayfield | Bucky Irving (Did not practice, Ankle, Not injury related - personal matter); Sean Tucker | Emeka Egbuka; Ted Hurst III; Jalen McMillan | Cade Otton; Payne Durham | Chase McLaughlin |
 | TEN | Cam Ward | Tony Pollard; Nicholas Singleton | Carnell Tate (Did not practice, Ankle); Elic Ayomanor; Xavier Restrepo | Gunnar Helm; Daniel Bellinger | Joey Slye |
 | WAS | Jayden Daniels | Jacory Croskey-Merritt; Austin Ekeler | Stefon Diggs (Limited practice, Knee, Foot); Antonio Williams (Limited practice, Knee); Treylon Burks (Did not practice, Quadricep) | Chig Okonkwo; Ben Sinnott | Riley Patterson |
 
