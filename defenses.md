@@ -2,19 +2,19 @@
 
 Every NFL team defense ranked by Sabotage points from points allowed, by season and week.
 
-2026 season, through week 15 (final). Data last changed 2026-12-25. Points allowed follow Yahoo's rule, so they can be lower than the final score.
+2026 season, through week 16 (in progress). Data last changed 2026-12-25. Points allowed follow Yahoo's rule, so they can be lower than the final score.
 
 | Rank | Team | Games | Points allowed | Sabotage points | Per game |
 | ---: | --- | ---: | ---: | ---: | --- |
 | 1 | DAL | 14 | 417 | 469 | 33.5 |
 | 2 | ARI | 14 | 411 | 462 | 33.0 |
 | 3 | LV | 14 | 400 | 441 | 31.5 |
-| 4 | MIA | 14 | 365 | 420 | 30.0 |
-| 5 | TEN | 14 | 390 | 420 | 30.0 |
-| 6 | LAC | 14 | 368 | 413 | 29.5 |
-| 7 | BAL | 14 | 354 | 406 | 29.0 |
-| 8 | NO | 14 | 379 | 406 | 29.0 |
-| 9 | PHI | 14 | 366 | 406 | 29.0 |
+| 4 | PHI | 15 | 383 | 427 | 28.5 |
+| 5 | MIA | 14 | 365 | 420 | 30.0 |
+| 6 | TEN | 14 | 390 | 420 | 30.0 |
+| 7 | LAC | 14 | 368 | 413 | 29.5 |
+| 8 | BAL | 14 | 354 | 406 | 29.0 |
+| 9 | NO | 14 | 379 | 406 | 29.0 |
 | 10 | ATL | 14 | 336 | 399 | 28.5 |
 | 11 | CAR | 14 | 364 | 399 | 28.5 |
 | 12 | NYJ | 14 | 328 | 385 | 27.5 |
@@ -25,11 +25,11 @@ Every NFL team defense ranked by Sabotage points from points allowed, by season 
 | 17 | BUF | 14 | 309 | 364 | 26.0 |
 | 18 | GB | 14 | 314 | 364 | 26.0 |
 | 19 | CIN | 14 | 310 | 357 | 25.5 |
-| 20 | TB | 14 | 309 | 357 | 25.5 |
-| 21 | CHI | 14 | 296 | 350 | 25.0 |
-| 22 | DEN | 14 | 287 | 350 | 25.0 |
-| 23 | NE | 14 | 306 | 350 | 25.0 |
-| 24 | HOU | 14 | 296 | 343 | 24.5 |
+| 20 | HOU | 15 | 309 | 357 | 23.8 |
+| 21 | TB | 14 | 309 | 357 | 25.5 |
+| 22 | CHI | 14 | 296 | 350 | 25.0 |
+| 23 | DEN | 14 | 287 | 350 | 25.0 |
+| 24 | NE | 14 | 306 | 350 | 25.0 |
 | 25 | SF | 14 | 273 | 336 | 24.0 |
 | 26 | CLE | 14 | 280 | 329 | 23.5 |
 | 27 | LA | 14 | 261 | 301 | 21.5 |

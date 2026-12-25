@@ -2,7 +2,7 @@
 
 Free, ad-free stats site that ranks NFL players and team defenses by Sabotage points, a fantasy football scoring system where bad plays score. Covers every regular season from 1999 to now.
 
-2026 season, through week 15 (final). Data last changed 2026-12-25. Top 10 at each position by total Sabotage points.
+2026 season, through week 16 (in progress). Data last changed 2026-12-25. Top 10 at each position by total Sabotage points.
 
 ## Quarterbacks
 
@@ -10,7 +10,7 @@ Free, ad-free stats site that ranks NFL players and team defenses by Sabotage po
 | ---: | --- | --- | ---: | ---: | --- |
 | 1 | [Kirk Cousins](https://starsofsabotage.com/player.html?id=00-0029604) | MIN | 15 | 807 | 53.8 |
 | 2 | [Justin Herbert](https://starsofsabotage.com/player.html?id=00-0036355) | LAC | 13 | 796 | 61.2 |
-| 3 | [C.J. Stroud](https://starsofsabotage.com/player.html?id=00-0039163) | HOU | 14 | 718 | 51.3 |
+| 3 | [C.J. Stroud](https://starsofsabotage.com/player.html?id=00-0039163) | HOU | 15 | 747 | 49.8 |
 | 4 | [Bo Nix](https://starsofsabotage.com/player.html?id=00-0039732) | DEN | 14 | 716 | 51.1 |
 | 5 | [Josh Allen](https://starsofsabotage.com/player.html?id=00-0034857) | BUF | 14 | 713 | 50.9 |
 | 6 | [Daniel Jones](https://starsofsabotage.com/player.html?id=00-0035710) | IND | 11 | 698 | 63.5 |
@@ -86,12 +86,12 @@ Free, ad-free stats site that ranks NFL players and team defenses by Sabotage po
 | 1 | DAL | 14 | 417 | 469 | 33.5 |
 | 2 | ARI | 14 | 411 | 462 | 33.0 |
 | 3 | LV | 14 | 400 | 441 | 31.5 |
-| 4 | MIA | 14 | 365 | 420 | 30.0 |
-| 5 | TEN | 14 | 390 | 420 | 30.0 |
-| 6 | LAC | 14 | 368 | 413 | 29.5 |
-| 7 | BAL | 14 | 354 | 406 | 29.0 |
-| 8 | NO | 14 | 379 | 406 | 29.0 |
-| 9 | PHI | 14 | 366 | 406 | 29.0 |
+| 4 | PHI | 15 | 383 | 427 | 28.5 |
+| 5 | MIA | 14 | 365 | 420 | 30.0 |
+| 6 | TEN | 14 | 390 | 420 | 30.0 |
+| 7 | LAC | 14 | 368 | 413 | 29.5 |
+| 8 | BAL | 14 | 354 | 406 | 29.0 |
+| 9 | NO | 14 | 379 | 406 | 29.0 |
 | 10 | ATL | 14 | 336 | 399 | 28.5 |
 
 ---

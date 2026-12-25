@@ -23,11 +23,11 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | --- | --- | --- | --- | --- |
 | Jahmyr Gibbs | DET | NYG | 31.1 | 15 to 37 |
 | Tony Pollard | TEN | LV | 30.8 | 15 to 37 |
-| Bucky Irving | TB | ATL | 28.6 | 15 to 37 |
+| Bucky Irving | TB | ATL | 28.5 | 15 to 37 |
 | Chuba Hubbard | CAR | PIT | 27.9 | 15 to 37 |
 | Jonathan Taylor | IND | CIN | 27.7 | 15 to 37 |
-| Bijan Robinson | ATL | TB | 26.2 | 15 to 37 |
-| Kenneth Walker III | KC | SF | 26.2 | 15 to 37 |
+| Bijan Robinson | ATL | TB | 26.1 | 15 to 37 |
+| Kenneth Walker III | KC | SF | 26.1 | 15 to 37 |
 | Rhamondre Stevenson | NE | NYJ | 24.4 | 15 to 37 |
 | Javonte Williams | DAL | JAX | 24.1 | 15 to 37 |
 | Christian McCaffrey | SF | KC | 23.7 | 15 to 37 |
@@ -38,27 +38,27 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | --- | --- | --- | --- | --- |
 | Justin Jefferson | MIN | WAS | 15.0 | 5 to 22 |
 | Ja'Marr Chase | CIN | IND | 14.3 | 5 to 22 |
-| CeeDee Lamb | DAL | JAX | 12.6 | 5 to 22 |
+| CeeDee Lamb | DAL | JAX | 12.7 | 5 to 22 |
 | Amon-Ra St. Brown | DET | NYG | 11.9 | 5 to 22 |
 | Malik Nabers | NYG | DET | 11.4 | 5 to 22 |
-| Zay Flowers | BAL | CLE | 11.3 | 5 to 22 |
+| Zay Flowers | BAL | CLE | 11.4 | 5 to 22 |
 | Jaxon Smith-Njigba | SEA | LA | 11.0 | 5 to 22 |
 | Chris Olave | NO | ARI | 10.6 | 4 to 18 |
-| George Pickens | DAL | JAX | 10.5 | 4 to 18 |
-| Khalil Shakir | BUF | DEN | 10.5 | 4 to 18 |
+| George Pickens | DAL | JAX | 10.6 | 4 to 18 |
+| Tetairoa McMillan | CAR | PIT | 10.3 | 4 to 18 |
 
 ## Tight ends
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| Trey McBride | ARI | NO | 11.8 | 4 to 19 |
-| Harold Fannin Jr. | CLE | BAL | 10.8 | 4 to 19 |
-| Tyler Warren | IND | CIN | 10.3 | 4 to 19 |
-| Travis Kelce | KC | SF | 9.8 | 4 to 19 |
+| Trey McBride | ARI | NO | 11.9 | 4 to 19 |
+| Harold Fannin Jr. | CLE | BAL | 10.9 | 4 to 19 |
+| Tyler Warren | IND | CIN | 10.4 | 4 to 19 |
+| Travis Kelce | KC | SF | 9.9 | 4 to 19 |
 | Brock Bowers | LV | TEN | 9.7 | 4 to 19 |
 | Isaiah Likely | NYG | DET | 9.5 | 4 to 19 |
 | T.J. Hockenson | MIN | WAS | 9.5 | 4 to 19 |
-| Cade Otton | TB | ATL | 8.5 | 2 to 14 |
+| Cade Otton | TB | ATL | 8.6 | 2 to 14 |
 | George Kittle | SF | KC | 8.4 | 2 to 14 |
 | Sam LaPorta | DET | NYG | 8.3 | 2 to 14 |
 
@@ -86,7 +86,7 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | NYG | DET | 31.5 | 21 to 42 |
 | DEN | BUF | 31.0 | 21 to 42 |
 | TEN | LV | 30.6 | 21 to 42 |
-| GB | CHI | 29.2 | 21 to 42 |
+| GB | CHI | 29.0 | 21 to 42 |
 | JAX | DAL | 29.0 | 21 to 42 |
 | ARI | NO | 28.9 | 21 to 42 |
 | KC | SF | 28.8 | 21 to 42 |
