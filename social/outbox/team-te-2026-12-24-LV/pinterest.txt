@@ -1,0 +1,6 @@
+{
+ "title": "Raiders tight end targets by week 2026, Brock Bowers 88 targets",
+ "description": "Brock Bowers leads the Raiders tight ends with 88 targets in 14 games. He had 10 targets in week 15, the team's last game. Raiders tight ends, targets by week, 2026 season. Bye: week 13. Raiders depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LV",
+ "alt_text": "Line chart of Raiders tight ends targets by week. Brock Bowers: 88 total, week 1 0, week 2 0, week 3 13, week 4 11, week 5 10, week 6 9, week 7 8, week 8 10, week 9 8, week 10 2, week 11 0, week 12 0, week 14 7, week 15 10; Michael Mayer: 69 total, week 1 7, week 2 4, week 3 3, week 4 10, week 5 1, week 6 9, week 7 3, week 8 6, week 9 3, week 10 3, week 11 4, week 12 5, week 14 6, week 15 5; Ian Thomas: 10 total, week 1 0, week 2 1, week 3 0, week 4 2, week 5 1, week 6 0, week 7 1, week 8 0, week 9 0, week 10 1, week 11 1, week 12 0, week 14 3, week 15 0; Carter Runyon: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 14 0, week 15 0."
+}

@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-wr-2026-12-10-KC",
-  "title": "Chiefs wide receiver targets by week 2026, Xavier Worthy 61 targets",
-  "description": "Xavier Worthy leads the Chiefs wide receivers with 61 targets in 12 games. Josh Downs had 10 targets in week 13, the team's last game. Chiefs wide receivers, targets by week, 2026 season. Bye: week 5. Chiefs depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=KC",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-10-KC.jpg",
-  "image_bytes": 167945,
-  "published": "2026-12-11T00:00:41+00:00"
- },
- {
   "id": "team-te-2026-12-10-KC",
   "title": "Chiefs tight end targets by week 2026, Travis Kelce 71 targets",
   "description": "Travis Kelce leads the Chiefs tight ends with 71 targets in 12 games. He had 7 targets in week 13, the team's last game. Chiefs tight ends, targets by week, 2026 season. Bye: week 5. Chiefs depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-24-LV.jpg",
   "image_bytes": 167507,
   "published": "2026-12-25T00:00:41+00:00"
+ },
+ {
+  "id": "team-te-2026-12-24-LV",
+  "title": "Raiders tight end targets by week 2026, Brock Bowers 88 targets",
+  "description": "Brock Bowers leads the Raiders tight ends with 88 targets in 14 games. He had 10 targets in week 15, the team's last game. Raiders tight ends, targets by week, 2026 season. Bye: week 13. Raiders depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=LV",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-24-LV.jpg",
+  "image_bytes": 159890,
+  "published": "2026-12-25T02:00:44+00:00"
  }
 ]
