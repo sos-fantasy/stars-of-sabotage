@@ -1,0 +1,6 @@
+{
+ "title": "Rams running back carries by week 2026, Blake Corum 192 carries",
+ "description": "Blake Corum leads the Rams running backs with 192 carries in 14 games. He had 27 carries in week 15, the team's last game. Rams running backs, rushing attempts by week, 2026 season. Bye: week 11. Rams depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LA",
+ "alt_text": "Line chart of Rams running backs rushing attempts by week. Blake Corum: 192 total, week 1 10, week 2 12, week 3 6, week 4 5, week 5 5, week 6 9, week 7 17, week 8 11, week 9 11, week 10 17, week 12 32, week 13 19, week 14 11, week 15 27; Kyren Williams: 167 total, week 1 11, week 2 12, week 3 15, week 4 16, week 5 16, week 6 10, week 7 16, week 8 16, week 9 15, week 10 12, week 12 12, week 13 4, week 14 6, week 15 6; Ronnie Rivers: 20 total, week 1 5, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 15, week 12 0, week 13 0, week 14 0, week 15 0; Dean Connors: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0, week 13 0, week 14 0, week 15 0."
+}
