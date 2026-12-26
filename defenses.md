@@ -2,7 +2,7 @@
 
 Every NFL team defense ranked by Sabotage points from points allowed, by season and week.
 
-2026 season, through week 16 (in progress). Data last changed 2026-12-25. Points allowed follow Yahoo's rule, so they can be lower than the final score.
+2026 season, through week 16 (in progress). Data last changed 2026-12-26. Points allowed follow Yahoo's rule, so they can be lower than the final score.
 
 | Rank | Team | Games | Points allowed | Sabotage points | Per game |
 | ---: | --- | ---: | ---: | ---: | --- |
@@ -17,27 +17,27 @@ Every NFL team defense ranked by Sabotage points from points allowed, by season 
 | 9 | NO | 14 | 379 | 406 | 29.0 |
 | 10 | ATL | 14 | 336 | 399 | 28.5 |
 | 11 | CAR | 14 | 364 | 399 | 28.5 |
-| 12 | NYJ | 14 | 328 | 385 | 27.5 |
-| 13 | DET | 14 | 317 | 378 | 27.0 |
-| 14 | NYG | 14 | 328 | 378 | 27.0 |
-| 15 | WAS | 14 | 328 | 378 | 27.0 |
-| 16 | IND | 14 | 337 | 371 | 26.5 |
-| 17 | BUF | 14 | 309 | 364 | 26.0 |
-| 18 | GB | 14 | 314 | 364 | 26.0 |
-| 19 | CIN | 14 | 310 | 357 | 25.5 |
-| 20 | HOU | 15 | 309 | 357 | 23.8 |
-| 21 | TB | 14 | 309 | 357 | 25.5 |
-| 22 | CHI | 14 | 296 | 350 | 25.0 |
-| 23 | DEN | 14 | 287 | 350 | 25.0 |
+| 12 | GB | 15 | 335 | 392 | 26.1 |
+| 13 | BUF | 15 | 329 | 385 | 25.7 |
+| 14 | NYJ | 14 | 328 | 385 | 27.5 |
+| 15 | DEN | 15 | 311 | 378 | 25.2 |
+| 16 | DET | 14 | 317 | 378 | 27.0 |
+| 17 | NYG | 14 | 328 | 378 | 27.0 |
+| 18 | WAS | 14 | 328 | 378 | 27.0 |
+| 19 | CHI | 15 | 315 | 371 | 24.7 |
+| 20 | IND | 14 | 337 | 371 | 26.5 |
+| 21 | CIN | 14 | 310 | 357 | 25.5 |
+| 22 | HOU | 15 | 309 | 357 | 23.8 |
+| 23 | TB | 14 | 309 | 357 | 25.5 |
 | 24 | NE | 14 | 306 | 350 | 25.0 |
 | 25 | SF | 14 | 273 | 336 | 24.0 |
 | 26 | CLE | 14 | 280 | 329 | 23.5 |
-| 27 | LA | 14 | 261 | 301 | 21.5 |
+| 27 | LA | 15 | 281 | 322 | 21.5 |
 | 28 | PIT | 14 | 248 | 287 | 20.5 |
 | 29 | JAX | 14 | 233 | 280 | 20.0 |
 | 30 | KC | 14 | 233 | 280 | 20.0 |
 | 31 | MIN | 14 | 210 | 280 | 20.0 |
-| 32 | SEA | 14 | 220 | 266 | 19.0 |
+| 32 | SEA | 15 | 233 | 280 | 18.7 |
 
 ---
 

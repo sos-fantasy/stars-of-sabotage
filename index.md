@@ -2,7 +2,7 @@
 
 Free, ad-free stats site that ranks NFL players and team defenses by Sabotage points, a fantasy football scoring system where bad plays score. Covers every regular season from 1999 to now.
 
-2026 season, through week 16 (in progress). Data last changed 2026-12-25. Top 10 at each position by total Sabotage points.
+2026 season, through week 16 (in progress). Data last changed 2026-12-26. Top 10 at each position by total Sabotage points.
 
 ## Quarterbacks
 
