@@ -1,0 +1,6 @@
+{
+ "title": "Broncos defense, most points allowed by a defense in an NFL game (70, Broncos vs Dolphins 2023)",
+ "description": "The Broncos defense gave up 70 points to the Dolphins in Week 3, 2023. Tackling was optional that day, and nobody opted in. The next-worst defense that week allowed 41. The single game record for points allowed (defense) stands at 70 points. The worst plays in NFL history since 1999, ranked by Sabotage fantasy football scoring, at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/super-stars.html",
+ "alt_text": "Stars of Sabotage Super Star card: Broncos defense, 70 points, single game record for points allowed (defense)."
+}

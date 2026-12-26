@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Bears 21, Packers 19 (week 16)",
+ "description": "The Packers will want a word with Jordan Love about 16 incompletions, 2 interceptions, 2 sacks and 1 carry. Top 7 saboteurs from Bears 21, Packers 19 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Bears 21, Packers 19 (week 16), with Sabotage points: 1. Jordan Love GB 63; 2. Caleb Williams CHI 59; 3. Packers defense GB 28; 4. D'Andre Swift CHI 23; 5. Bears defense CHI 21; 6. Josh Jacobs GB 20; 7. Kyle Monangai CHI 17."
+}
