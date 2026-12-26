@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Seahawks 20, Rams 13 (week 16)",
+ "description": "17 incompletions, 2 interceptions and 1 carry. That was Matthew Stafford, and it was worth 55 points. Top 7 saboteurs from Seahawks 20, Rams 13 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Seahawks 20, Rams 13 (week 16), with Sabotage points: 1. Matthew Stafford LA 55; 2. Emanuel Wilson SEA 28; 3. Rams defense LA 21; T-4. Blake Corum LA 19; T-4. Jaxon Smith-Njigba SEA 19; 6. Kyren Williams LA 16; 7. Sam Darnold SEA 15."
+}
