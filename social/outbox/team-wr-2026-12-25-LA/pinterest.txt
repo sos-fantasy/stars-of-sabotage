@@ -1,0 +1,6 @@
+{
+ "title": "Rams wide receiver targets by week 2026, Puka Nacua 93 targets",
+ "description": "Puka Nacua leads the Rams wide receivers with 93 targets in 14 games. Konata Mumpfield had 6 targets in week 15, the team's last game. Rams wide receivers, targets by week, 2026 season. Bye: week 11. Rams depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LA",
+ "alt_text": "Line chart of Rams wide receivers targets by week. Konata Mumpfield: 49 total, week 1 1, week 2 2, week 3 8, week 4 3, week 5 0, week 6 3, week 7 2, week 8 2, week 9 2, week 10 4, week 12 5, week 13 4, week 14 7, week 15 6; Tutu Atwell: 22 total, week 1 0, week 2 2, week 3 0, week 4 1, week 5 1, week 6 0, week 7 0, week 8 4, week 9 5, week 10 2, week 12 0, week 13 1, week 14 5, week 15 1; Davante Adams: 49 total, week 1 6, week 2 10, week 3 13, week 4 9, week 5 7, week 6 4, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0, week 13 0, week 14 0, week 15 0; Puka Nacua: 93 total, week 1 9, week 2 0, week 3 0, week 4 12, week 5 24, week 6 7, week 7 10, week 8 12, week 9 19, week 10 0, week 12 0, week 13 0, week 14 0, week 15 0."
+}

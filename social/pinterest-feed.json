@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-rb-2026-12-11-IND",
-  "title": "Colts running back carries by week 2026, Jonathan Taylor 209 carries",
-  "description": "Jonathan Taylor leads the Colts running backs with 209 carries in 12 games. He had 21 carries in week 12, the team's last game. Colts running backs, rushing attempts by week, 2026 season. Colts depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=IND",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-11-IND.jpg",
-  "image_bytes": 155143,
-  "published": "2026-12-11T22:00:39+00:00"
- },
- {
   "id": "team-wr-2026-12-11-IND",
   "title": "Colts wide receiver targets by week 2026, Laquon Treadwell 36 targets",
   "description": "Laquon Treadwell leads the Colts wide receivers with 36 targets in 12 games. He had 3 targets in week 12, the team's last game. Colts wide receivers, targets by week, 2026 season. Colts depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-25-LA.jpg",
   "image_bytes": 163735,
   "published": "2026-12-25T22:00:40+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-25-LA",
+  "title": "Rams wide receiver targets by week 2026, Puka Nacua 93 targets",
+  "description": "Puka Nacua leads the Rams wide receivers with 93 targets in 14 games. Konata Mumpfield had 6 targets in week 15, the team's last game. Rams wide receivers, targets by week, 2026 season. Bye: week 11. Rams depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=LA",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-25-LA.jpg",
+  "image_bytes": 170324,
+  "published": "2026-12-26T00:00:42+00:00"
  }
 ]
