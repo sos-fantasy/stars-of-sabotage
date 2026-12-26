@@ -1,0 +1,6 @@
+{
+ "title": "Rams tight end targets by week 2026, Tyler Higbee 59 targets",
+ "description": "Tyler Higbee leads the Rams tight ends with 59 targets in 14 games. Colby Parkinson had 10 targets in week 15, the team's last game. Rams tight ends, targets by week, 2026 season. Bye: week 11. Rams depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=LA",
+ "alt_text": "Line chart of Rams tight ends targets by week. Colby Parkinson: 47 total, week 1 2, week 2 2, week 3 1, week 4 0, week 5 2, week 6 6, week 7 6, week 8 0, week 9 4, week 10 2, week 12 2, week 13 4, week 14 6, week 15 10; Tyler Higbee: 59 total, week 1 2, week 2 0, week 3 11, week 4 6, week 5 6, week 6 4, week 7 3, week 8 2, week 9 5, week 10 4, week 12 3, week 13 3, week 14 9, week 15 1; Davis Allen: 19 total, week 1 1, week 2 1, week 3 3, week 4 2, week 5 2, week 6 0, week 7 5, week 8 2, week 9 0, week 10 1, week 12 2, week 13 0, week 14 0, week 15 0; Terrance Ferguson: 12 total, week 1 1, week 2 9, week 3 2, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0, week 13 0, week 14 0, week 15 0."
+}
