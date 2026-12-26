@@ -1,0 +1,6 @@
+{
+ "title": "Ravens running back carries by week 2026, Derrick Henry 243 carries",
+ "description": "Derrick Henry leads the Ravens running backs with 243 carries in 14 games. He had 10 carries in week 15, the team's last game. Ravens running backs, rushing attempts by week, 2026 season. Bye: week 13. Ravens depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=BAL",
+ "alt_text": "Line chart of Ravens running backs rushing attempts by week. Derrick Henry: 243 total, week 1 24, week 2 16, week 3 26, week 4 23, week 5 24, week 6 17, week 7 17, week 8 11, week 9 17, week 10 10, week 11 13, week 12 20, week 14 15, week 15 10; Justice Hill: 61 total, week 1 6, week 2 2, week 3 5, week 4 1, week 5 4, week 6 0, week 7 3, week 8 3, week 9 9, week 10 3, week 11 6, week 12 8, week 14 4, week 15 7; Rasheen Ali: 6 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 4, week 8 2, week 9 0, week 10 0, week 11 0, week 12 0, week 14 0, week 15 0."
+}
