@@ -12,7 +12,7 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | Tommy DeVito | NE | NYJ | 54.0 | 25 to 84 |
 | J.J. McCarthy | NYG | DET | 52.9 | 25 to 84 |
 | Patrick Mahomes | KC | SF | 52.7 | 25 to 84 |
-| Shedeur Sanders | CLE | BAL | 52.1 | 25 to 84 |
+| Shedeur Sanders | CLE | BAL | 52.2 | 25 to 84 |
 | Baker Mayfield | TB | ATL | 51.6 | 26 to 84 |
 | Jacoby Brissett | BAL | CLE | 51.3 | 26 to 84 |
 | Cam Ward | TEN | LV | 49.7 | 24 to 80 |
@@ -24,7 +24,7 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | Jahmyr Gibbs | DET | NYG | 31.1 | 15 to 37 |
 | Tony Pollard | TEN | LV | 30.8 | 15 to 37 |
 | Chuba Hubbard | CAR | PIT | 27.9 | 15 to 37 |
-| Jonathan Taylor | IND | CIN | 27.7 | 15 to 37 |
+| Jonathan Taylor | IND | CIN | 27.8 | 15 to 37 |
 | Kenneth Walker III | KC | SF | 26.2 | 15 to 37 |
 | Rhamondre Stevenson | NE | NYJ | 24.4 | 15 to 37 |
 | Javonte Williams | DAL | JAX | 24.0 | 15 to 37 |
@@ -37,7 +37,7 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
 | Justin Jefferson | MIN | WAS | 15.0 | 5 to 22 |
-| Ja'Marr Chase | CIN | IND | 14.4 | 5 to 22 |
+| Ja'Marr Chase | CIN | IND | 14.3 | 5 to 22 |
 | CeeDee Lamb | DAL | JAX | 12.8 | 5 to 22 |
 | Amon-Ra St. Brown | DET | NYG | 11.9 | 5 to 22 |
 | Zay Flowers | BAL | CLE | 11.5 | 5 to 22 |
@@ -86,7 +86,7 @@ Projected Sabotage points for week 16 of 2026, if the player plays. The likely r
 | NYG | DET | 31.5 | 21 to 42 |
 | TEN | LV | 30.6 | 21 to 42 |
 | JAX | DAL | 29.6 | 21 to 42 |
-| ARI | NO | 28.9 | 21 to 42 |
+| ARI | NO | 29.4 | 21 to 42 |
 | WAS | MIN | 28.2 | 14 to 42 |
 | KC | SF | 28.1 | 14 to 42 |
 | LV | TEN | 27.7 | 14 to 42 |
