@@ -1,0 +1,6 @@
+{
+ "title": "Most sacks taken in the NFL 2026, Justin Herbert and Deshaun Watson lead through week 15",
+ "description": "Top 8 in sacks taken through week 15 of the 2026 season. Justin Herbert leads Deshaun Watson by 8. Every one of the top 8 is a quarterback. Justin Herbert (LAC) 48, Deshaun Watson (CLE) 40, Bryce Young (CAR) 39, Baker Mayfield (TB) 37, Geno Smith (NYJ) 35. Fantasy football where the worst plays score, every NFL player ranked at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=1&to=15",
+ "alt_text": "Stars of Sabotage leaderboard, top 8 in sacks taken, weeks 1 to 15 of 2026: 1. Justin Herbert LAC 48; 2. Deshaun Watson CLE 40; 3. Bryce Young CAR 39; 4. Baker Mayfield TB 37; 5. Geno Smith NYJ 35; T-6. Aaron Rodgers PIT 31; T-6. Sam Darnold SEA 31; T-6. Tyler Shough NO 31."
+}
