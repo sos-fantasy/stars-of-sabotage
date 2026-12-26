@@ -1,0 +1,6 @@
+{
+ "title": "Top 6 fantasy football saboteurs from Bills 24, Broncos 20 (week 16)",
+ "description": "Nobody broke more things than Josh Allen: 13 incompletions, 4 sacks and 4 carries, worth 50 points. Top 6 saboteurs from Bills 24, Broncos 20 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 6 saboteurs from Bills 24, Broncos 20 (week 16), with Sabotage points: 1. Josh Allen BUF 50; T-2. Bo Nix DEN 37; T-2. Pat Bryant DEN 37; 4. Broncos defense DEN 28; 5. James Cook BUF 24; 6. DJ Moore BUF 23."
+}
