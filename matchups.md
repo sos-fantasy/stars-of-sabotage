@@ -1,96 +1,81 @@
 # Matchups
 
-Projected Sabotage points for week 16 of 2026, if the player plays. The likely range is the 10th to 90th percentile. Generated 2026-12-27.
+Projected Sabotage points for week 17 of 2026, if the player plays. The likely range is the 10th to 90th percentile. Generated 2026-12-27.
 
 ## Quarterbacks
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| Daniel Jones | ATL | TB | 57.1 | 24 to 90 |
-| Malik Willis | MIA | LAC | 56.0 | 24 to 90 |
-| Tommy DeVito | NE | NYJ | 54.0 | 25 to 84 |
-| Patrick Mahomes | KC | SF | 53.2 | 25 to 84 |
-| J.J. McCarthy | NYG | DET | 52.9 | 25 to 84 |
-| Shedeur Sanders | CLE | BAL | 52.1 | 25 to 84 |
-| Baker Mayfield | TB | ATL | 51.5 | 26 to 84 |
-| Jacoby Brissett | BAL | CLE | 51.3 | 26 to 84 |
-| Dak Prescott | DAL | JAX | 50.0 | 26 to 84 |
-| Cam Ward | TEN | LV | 49.7 | 24 to 80 |
+| Caleb Williams | CHI | DET | 54.5 | 24 to 91 |
+| Baker Mayfield | TB | LA | 53.9 | 25 to 84 |
+| Tyler Shough | NO | ATL | 53.7 | 25 to 84 |
+| Justin Herbert | LAC | KC | 53.4 | 25 to 84 |
+| Daniel Jones | ATL | NO | 53.1 | 25 to 84 |
+| Anthony Richardson Sr. | IND | CLE | 52.6 | 25 to 84 |
+| Cam Ward | TEN | PIT | 52.3 | 25 to 84 |
+| Jacoby Brissett | BAL | CIN | 52.2 | 25 to 84 |
+| Trevor Lawrence | JAX | WAS | 52.2 | 25 to 84 |
+| C.J. Stroud | HOU | GB | 52.0 | 25 to 84 |
 
 ## Running backs
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| Jahmyr Gibbs | DET | NYG | 31.1 | 15 to 37 |
-| Tony Pollard | TEN | LV | 30.8 | 15 to 37 |
-| Chuba Hubbard | CAR | PIT | 27.9 | 15 to 37 |
-| Kenneth Walker III | KC | SF | 26.2 | 15 to 37 |
-| Rhamondre Stevenson | NE | NYJ | 24.4 | 15 to 37 |
-| Javonte Williams | DAL | JAX | 24.0 | 15 to 37 |
-| Christian McCaffrey | SF | KC | 23.7 | 15 to 37 |
-| Ashton Jeanty | LV | TEN | 21.9 | 11 to 32 |
-| Omarion Hampton | LAC | MIA | 21.5 | 11 to 32 |
-| Jaylen Warren | PIT | CAR | 21.3 | 11 to 32 |
+| Tony Pollard | TEN | PIT | 30.4 | 15 to 37 |
+| Jahmyr Gibbs | DET | CHI | 29.6 | 15 to 37 |
+| Chuba Hubbard | CAR | SEA | 28.4 | 15 to 37 |
+| Bijan Robinson | ATL | NO | 28.0 | 15 to 37 |
+| Kenneth Walker III | KC | LAC | 27.6 | 15 to 37 |
+| Javonte Williams | DAL | NYG | 25.9 | 15 to 37 |
+| Christian McCaffrey | SF | PHI | 25.6 | 15 to 37 |
+| James Cook III | BUF | MIA | 25.4 | 15 to 37 |
+| Jonathan Taylor | IND | CLE | 24.6 | 15 to 37 |
+| Rhamondre Stevenson | NE | DEN | 24.0 | 15 to 37 |
 
 ## Wide receivers
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| CeeDee Lamb | DAL | JAX | 12.8 | 5 to 22 |
-| Amon-Ra St. Brown | DET | NYG | 11.9 | 5 to 22 |
-| Zay Flowers | BAL | CLE | 11.6 | 5 to 22 |
-| Malik Nabers | NYG | DET | 11.4 | 5 to 22 |
-| Chris Olave | NO | ARI | 10.6 | 4 to 18 |
-| George Pickens | DAL | JAX | 10.6 | 4 to 18 |
-| Tetairoa McMillan | CAR | PIT | 10.3 | 4 to 18 |
-| Jakobi Meyers | JAX | DAL | 10.1 | 4 to 18 |
-| Parker Washington | JAX | DAL | 10.1 | 4 to 18 |
-| Jameson Williams | DET | NYG | 9.8 | 4 to 18 |
+| Justin Jefferson | MIN | NYJ | 13.6 | 5 to 22 |
+| Ja'Marr Chase | CIN | BAL | 13.5 | 5 to 22 |
+| Jaxon Smith-Njigba | SEA | CAR | 12.4 | 5 to 22 |
+| CeeDee Lamb | DAL | NYG | 11.7 | 5 to 22 |
+| Zay Flowers | BAL | CIN | 11.6 | 5 to 22 |
+| Amon-Ra St. Brown | DET | CHI | 11.1 | 5 to 22 |
+| Pat Bryant | DEN | NE | 10.9 | 5 to 22 |
+| Malik Nabers | NYG | DAL | 10.5 | 4 to 18 |
+| Khalil Shakir | BUF | MIA | 10.2 | 4 to 18 |
+| Tetairoa McMillan | CAR | SEA | 10.2 | 4 to 18 |
 
 ## Tight ends
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| Trey McBride | ARI | NO | 11.8 | 4 to 19 |
-| Harold Fannin Jr. | CLE | BAL | 11.1 | 4 to 19 |
-| Travis Kelce | KC | SF | 9.9 | 4 to 19 |
-| Brock Bowers | LV | TEN | 9.7 | 4 to 19 |
-| Isaiah Likely | NYG | DET | 9.5 | 4 to 19 |
-| Cade Otton | TB | ATL | 8.6 | 2 to 14 |
-| George Kittle | SF | KC | 8.4 | 2 to 14 |
-| Sam LaPorta | DET | NYG | 8.3 | 2 to 14 |
-| Kyle Pitts Sr. | ATL | TB | 7.9 | 2 to 14 |
-| Tommy Tremble | CAR | PIT | 7.9 | 2 to 14 |
+| Trey McBride | ARI | LV | 12.7 | 4 to 20 |
+| Harold Fannin Jr. | CLE | IND | 10.9 | 4 to 20 |
+| Tyler Warren | IND | CLE | 10.6 | 4 to 20 |
+| T.J. Hockenson | MIN | NYJ | 9.8 | 4 to 20 |
+| Brock Bowers | LV | ARI | 9.4 | 4 to 20 |
+| Travis Kelce | KC | LAC | 9.3 | 4 to 20 |
+| Isaiah Likely | NYG | DAL | 9.0 | 4 to 20 |
+| Cade Otton | TB | LA | 8.6 | 2 to 14 |
+| George Kittle | SF | PHI | 8.3 | 2 to 14 |
+| Colby Parkinson | LA | TB | 8.1 | 2 to 14 |
 
 ## Kickers
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| Ben Sauls | NYG | DET | 14.0 | 0 to 16 |
-| Eddy Pineiro | SF | KC | 12.0 | 0 to 16 |
-| Brandon Aubrey | DAL | JAX | 8.7 | 0 to 16 |
-| Justin Tucker | KC | SF | 8.7 | 0 to 16 |
-| Charlie Smyth | NO | ARI | 7.7 | 0 to 16 |
-| Ryan Fitzgerald | CAR | PIT | 7.7 | 0 to 16 |
-| Daniel Carlson | MIA | LAC | 6.7 | 0 to 16 |
-| Tyler Loop | BAL | CLE | 6.4 | 0 to 16 |
-| Jason Sanders | NYJ | NE | 5.7 | 0 to 16 |
-| Jake Moody | ATL | TB | 5.3 | 0 to 16 |
-
-## Defenses
-
-| Team | Opponent | Projected | Likely range |
-| --- | --- | --- | --- |
-| DAL | JAX | 32.0 | 21 to 42 |
-| NYG | DET | 31.5 | 21 to 42 |
-| TEN | LV | 30.6 | 21 to 42 |
-| ARI | NO | 29.1 | 21 to 42 |
-| JAX | DAL | 29.0 | 21 to 42 |
-| KC | SF | 28.3 | 21 to 42 |
-| LV | TEN | 27.7 | 14 to 42 |
-| MIA | LAC | 27.0 | 14 to 42 |
-| PIT | CAR | 26.1 | 14 to 35 |
-| DET | NYG | 25.9 | 14 to 35 |
+| Ben Sauls | NYG | DAL | 14.0 | 0 to 16 |
+| Eddy Pineiro | SF | PHI | 12.0 | 0 to 16 |
+| Trey Smack | GB | HOU | 10.9 | 0 to 16 |
+| Brandon Aubrey | DAL | NYG | 8.7 | 0 to 16 |
+| Justin Tucker | KC | LAC | 8.7 | 0 to 16 |
+| Riley Patterson | WAS | JAX | 8.6 | 0 to 16 |
+| Charlie Smyth | NO | ATL | 7.7 | 0 to 16 |
+| Ryan Fitzgerald | CAR | SEA | 7.7 | 0 to 16 |
+| Cairo Santos | CHI | DET | 7.6 | 0 to 16 |
+| Tyler Bass | BUF | MIA | 7.2 | 0 to 16 |
 
 ---
 
