@@ -1,0 +1,6 @@
+{
+ "title": "Ravens tight end targets by week 2026, Mark Andrews 63 targets",
+ "description": "Mark Andrews leads the Ravens tight ends with 63 targets in 14 games. He had 4 targets in week 15, the team's last game. Ravens tight ends, targets by week, 2026 season. Bye: week 13. Ravens depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=BAL",
+ "alt_text": "Line chart of Ravens tight ends targets by week. Mark Andrews: 63 total, week 1 6, week 2 7, week 3 5, week 4 6, week 5 6, week 6 3, week 7 4, week 8 4, week 9 2, week 10 8, week 11 3, week 12 3, week 14 2, week 15 4; Matthew Hibner: 18 total, week 1 1, week 2 0, week 3 2, week 4 2, week 5 0, week 6 0, week 7 0, week 8 1, week 9 2, week 10 0, week 11 2, week 12 3, week 14 3, week 15 2; Josh Cuevas: 23 total, week 1 0, week 2 0, week 3 1, week 4 0, week 5 2, week 6 5, week 7 3, week 8 2, week 9 0, week 10 3, week 11 3, week 12 0, week 14 4, week 15 0; Durham Smythe: 2 total, week 1 1, week 2 1, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 14 0, week 15 0."
+}
