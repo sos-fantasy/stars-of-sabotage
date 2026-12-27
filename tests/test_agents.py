@@ -77,6 +77,19 @@ def test_head_tags(site):
     assert 'rel="canonical"' not in (site / "player.html").read_text()
 
 
+def test_www_redirects_to_the_canonical_host(site):
+    """Search Console, December 2026: www answered with a second copy of every page."""
+    ht = (site / ".htaccess").read_text()
+    rule = f"RewriteRule ^ {agents.BASE.rstrip('/')}%{{REQUEST_URI}} [R=301,L]"
+    assert ht.count(rule) == 1
+    host = re.compile(re.search(r"RewriteCond %\{HTTP_HOST\} (\S+) \[NC\]", ht).group(1), re.I)
+    assert host.search("www.starsofsabotage.com") and host.search("WWW.StarsOfSabotage.com:443")
+    for other in ("starsofsabotage.com", "localhost", "www.example.com", "wwwxstarsofsabotage.com"):
+        assert not host.search(other), other   # the bare domain must never match, or it would loop
+    # The redirect runs before the Markdown rules, so www never answers with a copy.
+    assert ht.index(rule) < ht.index("text/markdown [NC]")
+
+
 def test_board_markdown_hand_computed(site):
     t = (site / "index.md").read_text()
     # 1,185 / 2 games = 592.5; 101 / 2 = 50.5
