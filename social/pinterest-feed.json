@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-wr-2026-12-12-WAS",
-  "title": "Commanders wide receiver targets by week 2026, Stefon Diggs 77 targets",
-  "description": "Stefon Diggs leads the Commanders wide receivers with 77 targets in 12 games. He had 5 targets in week 13, the team's last game. Commanders wide receivers, targets by week, 2026 season. Bye: week 7. Commanders depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=WAS",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-12-WAS.jpg",
-  "image_bytes": 174850,
-  "published": "2026-12-13T00:00:43+00:00"
- },
- {
   "id": "team-te-2026-12-12-WAS",
   "title": "Commanders tight end targets by week 2026, Chig Okonkwo 57 targets",
   "description": "Chig Okonkwo leads the Commanders tight ends with 57 targets in 12 games. He had 6 targets in week 13, the team's last game. Commanders tight ends, targets by week, 2026 season. Bye: week 7. Commanders depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-26-BAL.jpg",
   "image_bytes": 156155,
   "published": "2026-12-26T22:00:48+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-26-BAL",
+  "title": "Ravens wide receiver targets by week 2026, Zay Flowers 108 targets",
+  "description": "Zay Flowers leads the Ravens wide receivers with 108 targets in 14 games. He had 10 targets in week 15, the team's last game. Ravens wide receivers, targets by week, 2026 season. Bye: week 13. Ravens depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=BAL",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-26-BAL.jpg",
+  "image_bytes": 177062,
+  "published": "2026-12-27T00:00:53+00:00"
  }
 ]

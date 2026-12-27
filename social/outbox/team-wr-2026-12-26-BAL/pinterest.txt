@@ -1,0 +1,6 @@
+{
+ "title": "Ravens wide receiver targets by week 2026, Zay Flowers 108 targets",
+ "description": "Zay Flowers leads the Ravens wide receivers with 108 targets in 14 games. He had 10 targets in week 15, the team's last game. Ravens wide receivers, targets by week, 2026 season. Bye: week 13. Ravens depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=BAL",
+ "alt_text": "Line chart of Ravens wide receivers targets by week. Zay Flowers: 108 total, week 1 6, week 2 0, week 3 6, week 4 10, week 5 9, week 6 11, week 7 11, week 8 5, week 9 6, week 10 7, week 11 11, week 12 7, week 14 9, week 15 10; Ja'Kobi Lane: 36 total, week 1 3, week 2 0, week 3 0, week 4 0, week 5 0, week 6 5, week 7 5, week 8 1, week 9 0, week 10 11, week 11 0, week 12 0, week 14 4, week 15 7; Rashod Bateman: 45 total, week 1 1, week 2 9, week 3 3, week 4 2, week 5 6, week 6 1, week 7 4, week 8 3, week 9 2, week 10 5, week 11 6, week 12 1, week 14 0, week 15 2; Devontez Walker: 14 total, week 1 0, week 2 2, week 3 1, week 4 2, week 5 2, week 6 2, week 7 0, week 8 0, week 9 0, week 10 0, week 11 1, week 12 1, week 14 3, week 15 0."
+}
