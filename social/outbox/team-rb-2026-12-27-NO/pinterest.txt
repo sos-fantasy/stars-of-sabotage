@@ -1,0 +1,6 @@
+{
+ "title": "Saints running back carries by week 2026, Travis Etienne Jr. 107 carries",
+ "description": "Travis Etienne Jr. leads the Saints running backs with 107 carries in 14 games. He had 13 carries in week 15, the team's last game. Saints running backs, rushing attempts by week, 2026 season. Bye: week 8. Saints depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NO",
+ "alt_text": "Line chart of Saints running backs rushing attempts by week. Travis Etienne Jr.: 107 total, week 1 9, week 2 8, week 3 13, week 4 0, week 5 0, week 6 0, week 7 0, week 9 0, week 10 8, week 11 14, week 12 15, week 13 17, week 14 10, week 15 13; Audric Estime: 56 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 9 15, week 10 7, week 11 0, week 12 6, week 13 19, week 14 4, week 15 5; Alvin Kamara: 55 total, week 1 0, week 2 9, week 3 9, week 4 7, week 5 3, week 6 7, week 7 6, week 9 6, week 10 2, week 11 1, week 12 0, week 13 1, week 14 0, week 15 4; CJ Donaldson: 18 total, week 1 2, week 2 1, week 3 1, week 4 3, week 5 4, week 6 6, week 7 0, week 9 0, week 10 0, week 11 1, week 12 0, week 13 0, week 14 0, week 15 0."
+}
