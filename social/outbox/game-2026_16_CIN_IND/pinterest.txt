@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Bengals 41, Colts 23 (week 16)",
+ "description": "4 interceptions, 15 incompletions, 1 fumble (lost), 10 carries and 1 sack. That was Anthony Richardson, and it was worth 102 points. Top 7 saboteurs from Bengals 41, Colts 23 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Bengals 41, Colts 23 (week 16), with Sabotage points: 1. Anthony Richardson IND 102; 2. Colts defense IND 42; 3. Bengals defense CIN 28; 4. Samaje Perine CIN 26; 5. Jonathan Taylor IND 22; 6. Joe Burrow CIN 18; 7. Spencer Shrader IND 16."
+}

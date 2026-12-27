@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_16_CIN_IND",
+ "type": "game",
+ "season": 2026,
+ "week": 16,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-27T14:01:04+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Anthony Richardson",
+   "team": "IND",
+   "pts": 102
+  },
+  {
+   "rank": "2",
+   "name": "Colts defense",
+   "team": "IND",
+   "pts": 42
+  },
+  {
+   "rank": "3",
+   "name": "Bengals defense",
+   "team": "CIN",
+   "pts": 28
+  },
+  {
+   "rank": "4",
+   "name": "Samaje Perine",
+   "team": "CIN",
+   "pts": 26
+  },
+  {
+   "rank": "5",
+   "name": "Jonathan Taylor",
+   "team": "IND",
+   "pts": 22
+  },
+  {
+   "rank": "6",
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "pts": 18
+  },
+  {
+   "rank": "7",
+   "name": "Spencer Shrader",
+   "team": "IND",
+   "pts": 16
+  }
+ ]
+}
