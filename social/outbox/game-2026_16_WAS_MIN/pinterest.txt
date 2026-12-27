@@ -1,0 +1,6 @@
+{
+ "title": "Top 6 fantasy football saboteurs from Commanders 17, Vikings 10 (week 16)",
+ "description": "Kirk Cousins led the wreckage with 9 incompletions, 1 interception, 2 sacks and 1 carry. Top 6 saboteurs from Commanders 17, Vikings 10 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 6 saboteurs from Commanders 17, Vikings 10 (week 16), with Sabotage points: 1. Kirk Cousins MIN 39; 2. Jayden Daniels WAS 36; 3. T.J. Hockenson MIN 29; 4. Jacory Croskey-Merritt WAS 25; 5. Vikings defense MIN 21; 6. Aaron Jones MIN 19."
+}
