@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Jaguars 30, Cowboys 24 (week 16)",
+ "description": "Dak Prescott turned 15 incompletions, 2 interceptions, 2 sacks and 1 carry into 61 Sabotage points. Top 7 saboteurs from Jaguars 30, Cowboys 24 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Jaguars 30, Cowboys 24 (week 16), with Sabotage points: 1. Dak Prescott DAL 61; 2. Trevor Lawrence JAX 48; 3. Cowboys defense DAL 35; 4. Jaguars defense JAX 28; 5. George Pickens DAL 20; T-6. Bhayshul Tuten JAX 15; T-6. J.K. Dobbins JAX 15."
+}
