@@ -1,0 +1,6 @@
+{
+ "title": "Seahawks running back carries by week 2026, Emanuel Wilson 168 carries",
+ "description": "Emanuel Wilson leads the Seahawks running backs with 168 carries in 15 games. He had 24 carries in week 16, the team's last game. Seahawks running backs, rushing attempts by week, 2026 season. Bye: week 11. Seahawks depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=SEA",
+ "alt_text": "Line chart of Seahawks running backs rushing attempts by week. Zach Charbonnet: 113 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 6, week 9 16, week 10 20, week 12 15, week 13 23, week 14 18, week 15 15, week 16 0; Emanuel Wilson: 168 total, week 1 2, week 2 21, week 3 9, week 4 21, week 5 20, week 6 14, week 7 24, week 8 0, week 9 0, week 10 0, week 12 0, week 13 14, week 14 10, week 15 9, week 16 24; George Holani: 37 total, week 1 8, week 2 4, week 3 3, week 4 7, week 5 4, week 6 5, week 7 5, week 8 1, week 9 0, week 10 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0; Jadarian Price: 64 total, week 1 10, week 2 13, week 3 5, week 4 0, week 5 0, week 6 0, week 7 0, week 8 10, week 9 9, week 10 9, week 12 8, week 13 0, week 14 0, week 15 0, week 16 0."
+}
