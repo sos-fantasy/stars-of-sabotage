@@ -1,0 +1,6 @@
+{
+ "title": "Saints tight end targets by week 2026, Juwan Johnson 63 targets",
+ "description": "Juwan Johnson leads the Saints tight ends with 63 targets in 14 games. He had 10 targets in week 15, the team's last game. Saints tight ends, targets by week, 2026 season. Bye: week 8. Saints depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NO",
+ "alt_text": "Line chart of Saints tight ends targets by week. Juwan Johnson: 63 total, week 1 7, week 2 4, week 3 8, week 4 8, week 5 5, week 6 2, week 7 3, week 9 2, week 10 3, week 11 1, week 12 0, week 13 2, week 14 8, week 15 10; Noah Fant: 34 total, week 1 8, week 2 0, week 3 4, week 4 0, week 5 1, week 6 1, week 7 2, week 9 2, week 10 1, week 11 5, week 12 4, week 13 4, week 14 0, week 15 2; Oscar Delp: 8 total, week 1 0, week 2 1, week 3 0, week 4 0, week 5 0, week 6 2, week 7 1, week 9 0, week 10 0, week 11 1, week 12 1, week 13 0, week 14 1, week 15 1."
+}
