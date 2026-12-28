@@ -219,7 +219,9 @@ def _live(url: str) -> bool:
         return False
 
 
-FETCH_ERRORS = ("2207052", "2069019")
+# 2207052 and 2069019: Instagram / Facebook could not fetch the image. 2207003: Instagram timed out
+# fetching it (Dec 28, 2026; the next run 15 minutes later posted it fine).
+FETCH_ERRORS = ("2207052", "2069019", "2207003")
 
 
 def _retry_fetch(post, label: str, tries: int = 3, pause: int = 60):

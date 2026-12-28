@@ -720,3 +720,22 @@ def test_publish_wait_is_one_budget_for_the_whole_run(tmp_path, monkeypatch):
     assert clock["t"] == 600
     assert len(checks) == 20 and all(u.endswith("a-1.jpg") for u in checks)
     assert _j.loads(pending.read_text()) == ["a-1", "b-2"]  # both stay queued for the next run
+
+
+def test_instagram_media_timeout_is_retried(monkeypatch):
+    # Dec 28, 2026: Instagram answered {"code": -2, "error_subcode": 2207003, "message": "Timeout"}
+    # while fetching a just-hosted image. One failure, then success: 2 calls, one 60 s pause.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "social_run4", Path(__file__).resolve().parents[1] / "pipeline" / "social" / "run.py")
+    run = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(run)
+    pauses, calls = [], []
+    monkeypatch.setattr(run.time, "sleep", pauses.append)
+    def slow():
+        calls.append(1)
+        if len(calls) == 1:
+            raise SystemExit('HTTP 400 {"error": {"message": "Timeout", "code": -2, "error_subcode": 2207003}}')
+        return {"id": "3"}
+    assert run._retry_fetch(slow, "t") == {"id": "3"}
+    assert len(calls) == 2 and pauses == [60]
