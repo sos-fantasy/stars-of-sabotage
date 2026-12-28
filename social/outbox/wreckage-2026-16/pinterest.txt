@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from the 8 Sunday afternoon games of week 16",
+ "description": "Carson Beck led the wreckage with 17 incompletions, 3 interceptions, 1 fumble (lost), 2 sacks and 4 carries. Top 7 saboteurs from the 8 Sunday afternoon games of week 16. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from the 8 Sunday afternoon games of week 16, with Sabotage points: 1. Carson Beck ARI 95; 2. Brock Purdy SF 87; 3. Jacoby Brissett BAL 85; 4. Shedeur Sanders CLE 81; 5. Will Howard PIT 79; 6. Cam Ward TEN 77; 7. Malik Willis MIA 66."
+}
