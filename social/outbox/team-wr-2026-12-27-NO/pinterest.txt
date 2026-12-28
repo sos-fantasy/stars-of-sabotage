@@ -1,0 +1,6 @@
+{
+ "title": "Saints wide receiver targets by week 2026, Chris Olave 137 targets",
+ "description": "Chris Olave leads the Saints wide receivers with 137 targets in 14 games. He had 6 targets in week 15, the team's last game. Saints wide receivers, targets by week, 2026 season. Bye: week 8. Saints depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=NO",
+ "alt_text": "Line chart of Saints wide receivers targets by week. Chris Olave: 137 total, week 1 13, week 2 10, week 3 13, week 4 12, week 5 6, week 6 7, week 7 10, week 9 12, week 10 4, week 11 15, week 12 11, week 13 7, week 14 11, week 15 6; Jordyn Tyson: 39 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 9 5, week 10 13, week 11 2, week 12 7, week 13 2, week 14 5, week 15 5; Devaughn Vele: 78 total, week 1 9, week 2 7, week 3 6, week 4 9, week 5 6, week 6 6, week 7 5, week 9 4, week 10 2, week 11 7, week 12 8, week 13 5, week 14 4, week 15 0; Bryce Lance: 24 total, week 1 4, week 2 1, week 3 3, week 4 5, week 5 3, week 6 4, week 7 2, week 9 1, week 10 0, week 11 1, week 12 0, week 13 0, week 14 0, week 15 0."
+}
