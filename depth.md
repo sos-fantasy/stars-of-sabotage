@@ -23,17 +23,17 @@ Starters for week 17 of 2026, with injury status in parentheses. Generated 2026-
 | LA | Matthew Stafford | Blake Corum; Kyren Williams | Konata Mumpfield; Tutu Atwell; CJ Daniels | Colby Parkinson; Tyler Higbee | Brandon McManus |
 | LAC | Justin Herbert | Omarion Hampton; Keaton Mitchell | Ladd McConkey; Quentin Johnston; Tre' Harris (Out, Back, week 16) | David Njoku (Questionable, Foot, week 16); Charlie Kolar | Cameron Dicker |
 | LV | Fernando Mendoza | Ashton Jeanty; Mike Washington Jr. | Tre Tucker; Jalen Nailor; Jack Bech | Brock Bowers; Michael Mayer (Out, Knee, week 16) | Matt Gay |
-| MIA | Malik Willis | Ollie Gordon II; Jaylen Wright | Caleb Douglas; Chris Bell; Kevin Coleman Jr. | Greg Dulcich; Will Kacmarek | Daniel Carlson |
+| MIA | Malik Willis | Ollie Gordon II; Kaytron Allen | Caleb Douglas; Chris Bell; Kevin Coleman Jr. | Greg Dulcich; Will Kacmarek | Daniel Carlson |
 | MIN | Kirk Cousins | Aaron Jones Sr.; Jordan Mason | Justin Jefferson; Jordan Addison; Myles Price | T.J. Hockenson; Ben Yurosek | Will Reichard |
-| NE | Tommy DeVito (Questionable, Chest, week 16) | Rhamondre Stevenson (Questionable, Knee, week 16); Corey Kiner | Romeo Doubs; Mack Hollins; DeMario Douglas | Hunter Henry; Eli Raridon | Andy Borregales |
+| NE | Drake Maye (Out, Fibula, week 16) | Rhamondre Stevenson (Questionable, Knee, week 16); Corey Kiner | Romeo Doubs; Mack Hollins; DeMario Douglas | Hunter Henry; Eli Raridon | Andy Borregales |
 | NO | Tyler Shough (Out, Shoulder, week 16) | Travis Etienne Jr.; Audric Estime | Chris Olave; Jordyn Tyson; Devaughn Vele | Juwan Johnson; Noah Fant | Charlie Smyth |
 | NYG | J.J. McCarthy | Cam Skattebo; Tyrone Tracy Jr. | Malik Nabers; Malachi Fields; Darnell Mooney (Out, Knee, week 16) | Isaiah Likely; Chris Manhertz | Ben Sauls |
 | NYJ | Geno Smith | Breece Hall; Braelon Allen | Garrett Wilson; Adonai Mitchell; Omar Cooper Jr. | Mason Taylor; Kenyon Sadiq | Jason Sanders |
 | PHI | Tanner McKee | Tank Bigsby; Will Shipley (Out, Abdomen, week 16) | DeVonta Smith; Makai Lemon; Darius Cooper (Out, Knee, week 16) | Dallas Goedert; Eli Stowers | Jake Elliott |
-| PIT | Drew Allar | Jaylen Warren; Rico Dowdle | DK Metcalf; Germie Bernard; Michael Pittman Jr. | Pat Freiermuth (Out, Knee, Hamstring, week 16); Darnell Washington | Chris Boswell |
+| PIT | Drew Allar | Jaylen Warren; Rico Dowdle | DK Metcalf; Germie Bernard; Roman Wilson | Pat Freiermuth (Out, Knee, Hamstring, week 16); Darnell Washington | Chris Boswell |
 | SEA | Sam Darnold | Zach Charbonnet (Out, Concussion, week 16); Emanuel Wilson | Jaxon Smith-Njigba; Rashid Shaheed; Cooper Kupp | AJ Barner; Eric Saubert | Jason Myers |
 | SF | Brock Purdy | Christian McCaffrey; Kaelon Black | Mike Evans (Out, Achilles, week 16); Deebo Samuel (Out, Shoulder, week 16); Keenan Allen | George Kittle; Luke Farrell | Eddy Pineiro |
-| TB | Baker Mayfield | Sean Tucker; Josh Williams | Emeka Egbuka; Ted Hurst III; Jalen McMillan | Cade Otton; Payne Durham | Chase McLaughlin |
+| TB | Baker Mayfield | Sean Tucker; Josh Williams | Emeka Egbuka; Ted Hurst III; Chris Godwin Jr. | Cade Otton; Payne Durham | Chase McLaughlin |
 | TEN | Cam Ward | Tony Pollard; Nicholas Singleton | Carnell Tate (Out, Ankle, week 16); Elic Ayomanor; Xavier Restrepo | Gunnar Helm; Daniel Bellinger | Joey Slye |
 | WAS | Jayden Daniels | Jacory Croskey-Merritt; Austin Ekeler | Stefon Diggs; Antonio Williams; Treylon Burks (Out, Quadricep, week 16) | Chig Okonkwo; Ben Sinnott | Riley Patterson |
 
