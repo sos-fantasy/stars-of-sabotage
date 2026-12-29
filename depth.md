@@ -1,6 +1,6 @@
 # Depth Charts
 
-Starters for week 17 of 2026, with injury status in parentheses. Generated 2026-12-28.
+Starters for week 17 of 2026, with injury status in parentheses. Generated 2026-12-29.
 
 | Team | QB | RB | WR | TE | K |
 | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Starters for week 17 of 2026, with injury status in parentheses. Generated 2026-
 | CHI | Caleb Williams | D'Andre Swift; Kyle Monangai | Rome Odunze; Luther Burden III; Kalif Raymond | Colston Loveland; Sam Roush | Cairo Santos |
 | CIN | Joe Burrow | Chase Brown (Questionable, Ankle, week 16); Samaje Perine | Ja'Marr Chase; Tee Higgins; Andrei Iosivas | Mike Gesicki; Drew Sample | Evan McPherson |
 | CLE | Shedeur Sanders | Quinshon Judkins; Dylan Sampson | KC Concepcion; Denzel Boston; Jerry Jeudy | Harold Fannin Jr.; Blake Whiteheart | Andre Szmyt |
-| DAL | Dak Prescott | Javonte Williams; Tyler Goodson (Questionable, Knee, week 16) | CeeDee Lamb; George Pickens; Ryan Flournoy | Brevyn Spann-Ford; Luke Schoonmaker | Brandon Aubrey |
+| DAL | Dak Prescott | Javonte Williams; Tyler Goodson (Questionable, Knee, week 16) | CeeDee Lamb; George Pickens; Ryan Flournoy | Brevyn Spann-Ford; James Mitchell | Brandon Aubrey |
 | DEN | Bo Nix | Jonah Coleman; RJ Harvey | Pat Bryant; Jaylen Waddle; Courtland Sutton | Evan Engram; Adam Trautman | Wil Lutz |
 | DET | Jared Goff | Jahmyr Gibbs; Sione Vaki | Amon-Ra St. Brown (Questionable, Ribs, week 16); Jameson Williams; Isaac TeSlaa | Sam LaPorta; Brock Wright | Jake Bates |
 | GB | Jordan Love | Josh Jacobs; Chris Brooks | Christian Watson; Matthew Golden; Savion Williams | Jonnu Smith; Mark Redman | Trey Smack |
@@ -23,7 +23,7 @@ Starters for week 17 of 2026, with injury status in parentheses. Generated 2026-
 | LA | Matthew Stafford | Blake Corum; Kyren Williams | Konata Mumpfield; Tutu Atwell; CJ Daniels | Colby Parkinson; Tyler Higbee | Brandon McManus |
 | LAC | Justin Herbert | Omarion Hampton; Keaton Mitchell | Ladd McConkey; Quentin Johnston; Tre' Harris (Out, Back, week 16) | David Njoku (Questionable, Foot, week 16); Charlie Kolar | Cameron Dicker |
 | LV | Fernando Mendoza | Ashton Jeanty; Mike Washington Jr. | Tre Tucker; Jalen Nailor; Jack Bech | Brock Bowers; Michael Mayer (Out, Knee, week 16) | Matt Gay |
-| MIA | Malik Willis | Ollie Gordon II; Kaytron Allen | Caleb Douglas; Chris Bell; Kevin Coleman Jr. | Greg Dulcich; Will Kacmarek | Daniel Carlson |
+| MIA | Kyle McCord | Ollie Gordon II; Kaytron Allen | Caleb Douglas; Chris Bell; Kevin Coleman Jr. | Greg Dulcich; Will Kacmarek | Daniel Carlson |
 | MIN | Kirk Cousins | Aaron Jones Sr.; Jordan Mason | Justin Jefferson; Jordan Addison; Myles Price | T.J. Hockenson; Ben Yurosek | Will Reichard |
 | NE | Drake Maye (Out, Fibula, week 16) | Rhamondre Stevenson (Questionable, Knee, week 16); Corey Kiner | Romeo Doubs; Mack Hollins; DeMario Douglas | Hunter Henry; Eli Raridon | Andy Borregales |
 | NO | Tyler Shough (Out, Shoulder, week 16) | Travis Etienne Jr.; Audric Estime | Chris Olave; Jordyn Tyson; Devaughn Vele | Juwan Johnson; Noah Fant | Charlie Smyth |

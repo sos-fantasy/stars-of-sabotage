@@ -2,7 +2,7 @@
 
 Free, ad-free stats site that ranks NFL players and team defenses by Sabotage points, a fantasy football scoring system where bad plays score. Covers every regular season from 1999 to now.
 
-2026 season, through week 16 (in progress). Data last changed 2026-12-28. Top 10 at each position by total Sabotage points.
+2026 season, through week 16 (provisional). Data last changed 2026-12-29. Top 10 at each position by total Sabotage points.
 
 ## Quarterbacks
 
@@ -23,8 +23,8 @@ Free, ad-free stats site that ranks NFL players and team defenses by Sabotage po
 
 | Rank | Player | Team | Games | Sabotage points | Per game |
 | ---: | --- | --- | ---: | ---: | --- |
-| 1 | [Jonathan Taylor](https://starsofsabotage.com/player.html?id=00-0036223) | IND | 15 | 443 | 29.5 |
-| 2 | [Jahmyr Gibbs](https://starsofsabotage.com/player.html?id=00-0039139) | DET | 13 | 436 | 33.5 |
+| 1 | [Jahmyr Gibbs](https://starsofsabotage.com/player.html?id=00-0039139) | DET | 14 | 486 | 34.7 |
+| 2 | [Jonathan Taylor](https://starsofsabotage.com/player.html?id=00-0036223) | IND | 15 | 443 | 29.5 |
 | 3 | [Chuba Hubbard](https://starsofsabotage.com/player.html?id=00-0036555) | CAR | 15 | 434 | 28.9 |
 | 4 | [James Cook](https://starsofsabotage.com/player.html?id=00-0037248) | BUF | 15 | 402 | 26.8 |
 | 5 | [Bijan Robinson](https://starsofsabotage.com/player.html?id=00-0038542) | ATL | 14 | 401 | 28.6 |
@@ -40,12 +40,12 @@ Free, ad-free stats site that ranks NFL players and team defenses by Sabotage po
 | ---: | --- | --- | ---: | ---: | --- |
 | 1 | [CeeDee Lamb](https://starsofsabotage.com/player.html?id=00-0036358) | DAL | 15 | 231 | 15.4 |
 | 2 | [Jaxon Smith-Njigba](https://starsofsabotage.com/player.html?id=00-0038543) | SEA | 15 | 224 | 14.9 |
-| 3 | [Ja'Marr Chase](https://starsofsabotage.com/player.html?id=00-0036900) | CIN | 15 | 213 | 14.2 |
-| 4 | [Zay Flowers](https://starsofsabotage.com/player.html?id=00-0039064) | BAL | 14 | 210 | 15.0 |
-| 5 | [Amon-Ra St. Brown](https://starsofsabotage.com/player.html?id=00-0036963) | DET | 14 | 208 | 14.9 |
-| 6 | [Justin Jefferson](https://starsofsabotage.com/player.html?id=00-0036322) | MIN | 14 | 204 | 14.6 |
-| 7 | [Tetairoa McMillan](https://starsofsabotage.com/player.html?id=00-0040124) | CAR | 15 | 203 | 13.5 |
-| 8 | [Malik Nabers](https://starsofsabotage.com/player.html?id=00-0039337) | NYG | 14 | 199 | 14.2 |
+| 3 | [Amon-Ra St. Brown](https://starsofsabotage.com/player.html?id=00-0036963) | DET | 15 | 218 | 14.5 |
+| 4 | [Ja'Marr Chase](https://starsofsabotage.com/player.html?id=00-0036900) | CIN | 15 | 213 | 14.2 |
+| 5 | [Zay Flowers](https://starsofsabotage.com/player.html?id=00-0039064) | BAL | 14 | 210 | 15.0 |
+| 6 | [Malik Nabers](https://starsofsabotage.com/player.html?id=00-0039337) | NYG | 15 | 206 | 13.7 |
+| 7 | [Justin Jefferson](https://starsofsabotage.com/player.html?id=00-0036322) | MIN | 14 | 204 | 14.6 |
+| 8 | [Tetairoa McMillan](https://starsofsabotage.com/player.html?id=00-0040124) | CAR | 15 | 203 | 13.5 |
 | 9 | [Luther Burden III](https://starsofsabotage.com/player.html?id=00-0040735) | CHI | 15 | 184 | 12.3 |
 | 10 | [Garrett Wilson](https://starsofsabotage.com/player.html?id=00-0037740) | NYJ | 14 | 180 | 12.9 |
 
@@ -56,7 +56,7 @@ Free, ad-free stats site that ranks NFL players and team defenses by Sabotage po
 | 1 | [Trey McBride](https://starsofsabotage.com/player.html?id=00-0037744) | ARI | 15 | 233 | 15.5 |
 | 2 | [Harold Fannin Jr.](https://starsofsabotage.com/player.html?id=00-0040663) | CLE | 15 | 181 | 12.1 |
 | 3 | [Brock Bowers](https://starsofsabotage.com/player.html?id=00-0039338) | LV | 11 | 178 | 16.2 |
-| 4 | [Isaiah Likely](https://starsofsabotage.com/player.html?id=00-0037838) | NYG | 14 | 160 | 11.4 |
+| 4 | [Isaiah Likely](https://starsofsabotage.com/player.html?id=00-0037838) | NYG | 15 | 174 | 11.6 |
 | 5 | [T.J. Hockenson](https://starsofsabotage.com/player.html?id=00-0035229) | MIN | 14 | 151 | 10.8 |
 | 6 | [Tyler Warren](https://starsofsabotage.com/player.html?id=00-0040128) | IND | 13 | 151 | 11.6 |
 | 7 | [Mark Andrews](https://starsofsabotage.com/player.html?id=00-0034753) | BAL | 15 | 149 | 9.9 |
