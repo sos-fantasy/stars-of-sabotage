@@ -1,0 +1,6 @@
+{
+ "title": "Seahawks tight end targets by week 2026, AJ Barner 57 targets",
+ "description": "AJ Barner leads the Seahawks tight ends with 57 targets in 15 games. He had 3 targets in week 16, the team's last game. Seahawks tight ends, targets by week, 2026 season. Bye: week 11. Seahawks depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=SEA",
+ "alt_text": "Line chart of Seahawks tight ends targets by week. AJ Barner: 57 total, week 1 2, week 2 1, week 3 9, week 4 3, week 5 5, week 6 4, week 7 5, week 8 5, week 9 4, week 10 3, week 12 6, week 13 2, week 14 2, week 15 3, week 16 3; Eric Saubert: 9 total, week 1 0, week 2 1, week 3 2, week 4 0, week 5 0, week 6 1, week 7 1, week 8 0, week 9 1, week 10 0, week 12 0, week 13 0, week 14 1, week 15 2, week 16 0; Nick Kallerup: 2 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0, week 13 0, week 14 1, week 15 1, week 16 0; Elijah Arroyo: 2 total, week 1 0, week 2 1, week 3 0, week 4 0, week 5 1, week 6 0, week 7 0, week 8 0, week 9 0, week 10 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0."
+}
