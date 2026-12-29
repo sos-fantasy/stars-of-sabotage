@@ -1,0 +1,6 @@
+{
+ "title": "Anthony Richardson, Saboteur of the Week for week 16 of 2026",
+ "description": "Anthony Richardson earned a starring role in next week's blooper reel. 15 incompletions, 1 sack, 4 interceptions, 1 fumble (lost), and 10 carries. 102 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=16&to=16",
+ "alt_text": "Stars of Sabotage Saboteur of the Week card for week 16: Anthony Richardson, IND. Incompletions 15, 30 points; Interceptions 4, 40 points; Sack taken 1, 5 points; Fumble 1, 7 points; Fumble lost 1, 10 points; Carries 10, 10 points. Total 102 sabotage points."
+}
