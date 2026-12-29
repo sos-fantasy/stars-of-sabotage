@@ -1,0 +1,6 @@
+{
+ "title": "Steelers running back carries by week 2026, Jaylen Warren 212 carries",
+ "description": "Jaylen Warren leads the Steelers running backs with 212 carries in 15 games. He had 13 carries in week 16, the team's last game. Steelers running backs, rushing attempts by week, 2026 season. Bye: week 9. Steelers depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=PIT",
+ "alt_text": "Line chart of Steelers running backs rushing attempts by week. Jaylen Warren: 212 total, week 1 10, week 2 11, week 3 17, week 4 17, week 5 15, week 6 14, week 7 18, week 8 17, week 10 7, week 11 9, week 12 20, week 13 18, week 14 13, week 15 13, week 16 13; Rico Dowdle: 94 total, week 1 8, week 2 7, week 3 0, week 4 0, week 5 0, week 6 7, week 7 9, week 8 15, week 10 5, week 11 5, week 12 11, week 13 2, week 14 6, week 15 12, week 16 7; Lew Nichols: 11 total, week 1 0, week 2 0, week 3 1, week 4 0, week 5 1, week 6 0, week 7 0, week 8 0, week 10 6, week 11 0, week 12 0, week 13 2, week 14 0, week 15 0, week 16 1; Travis Homer: 6 total, week 1 0, week 2 2, week 3 1, week 4 2, week 5 0, week 6 0, week 7 0, week 8 0, week 10 1, week 11 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0."
+}
