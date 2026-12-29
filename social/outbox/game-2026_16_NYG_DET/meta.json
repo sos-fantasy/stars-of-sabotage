@@ -1,0 +1,42 @@
+{
+ "id": "game-2026_16_NYG_DET",
+ "type": "game",
+ "season": 2026,
+ "week": 16,
+ "status": "provisional",
+ "mode": "live",
+ "trim": 0,
+ "built": "2026-12-29T14:01:06+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Jared Goff",
+   "team": "DET",
+   "pts": 55
+  },
+  {
+   "rank": "2",
+   "name": "Jahmyr Gibbs",
+   "team": "DET",
+   "pts": 50
+  },
+  {
+   "rank": "3",
+   "name": "J.J. McCarthy",
+   "team": "NYG",
+   "pts": 38
+  },
+  {
+   "rank": "T-4",
+   "name": "Giants defense",
+   "team": "NYG",
+   "pts": 21
+  },
+  {
+   "rank": "T-4",
+   "name": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "pts": 21
+  }
+ ]
+}

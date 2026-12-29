@@ -1,0 +1,6 @@
+{
+ "title": "Top 5 fantasy football saboteurs from Lions 17, Giants 10 (week 16)",
+ "description": "2 fumbles (1 lost), 8 incompletions and 3 sacks. That was Jared Goff, and it was worth 55 points. Top 5 saboteurs from Lions 17, Giants 10 (week 16). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 5 saboteurs from Lions 17, Giants 10 (week 16), with Sabotage points: 1. Jared Goff DET 55; 2. Jahmyr Gibbs DET 50; 3. J.J. McCarthy NYG 38; T-4. Giants defense NYG 21; T-4. Tyrone Tracy Jr. NYG 21."
+}
