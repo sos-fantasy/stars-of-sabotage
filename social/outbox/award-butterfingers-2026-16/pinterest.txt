@@ -1,0 +1,6 @@
+{
+ "title": "Chuba Hubbard, Butterfingers Award for week 16 of 2026",
+ "description": "Somebody get Chuba Hubbard some stickum. 2 fumbles, 2 lost, 34 points. 65 Sabotage points in all. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=16&to=16",
+ "alt_text": "Stars of Sabotage Butterfingers Award card for week 16: Chuba Hubbard, CAR. Fumbles 2, 14 points; Fumbles lost 2, 20 points. Total 34 fumble points."
+}
