@@ -2,7 +2,7 @@
 
 Free, ad-free stats site that ranks NFL players and team defenses by Sabotage points, a fantasy football scoring system where bad plays score. Covers every regular season from 1999 to now.
 
-2026 season, through week 16 (provisional). Data last changed 2026-12-29. Top 10 at each position by total Sabotage points.
+2026 season, through week 16 (provisional). Data last changed 2026-12-31. Top 10 at each position by total Sabotage points.
 
 ## Quarterbacks
 
@@ -26,8 +26,8 @@ Free, ad-free stats site that ranks NFL players and team defenses by Sabotage po
 | 1 | [Jahmyr Gibbs](https://starsofsabotage.com/player.html?id=00-0039139) | DET | 14 | 486 | 34.7 |
 | 2 | [Jonathan Taylor](https://starsofsabotage.com/player.html?id=00-0036223) | IND | 15 | 443 | 29.5 |
 | 3 | [Chuba Hubbard](https://starsofsabotage.com/player.html?id=00-0036555) | CAR | 15 | 434 | 28.9 |
-| 4 | [James Cook](https://starsofsabotage.com/player.html?id=00-0037248) | BUF | 15 | 402 | 26.8 |
-| 5 | [Bijan Robinson](https://starsofsabotage.com/player.html?id=00-0038542) | ATL | 14 | 401 | 28.6 |
+| 4 | [Bijan Robinson](https://starsofsabotage.com/player.html?id=00-0038542) | ATL | 14 | 408 | 29.1 |
+| 5 | [James Cook](https://starsofsabotage.com/player.html?id=00-0037248) | BUF | 15 | 402 | 26.8 |
 | 6 | [Bucky Irving](https://starsofsabotage.com/player.html?id=00-0039361) | TB | 13 | 370 | 28.5 |
 | 7 | [Tony Pollard](https://starsofsabotage.com/player.html?id=00-0035261) | TEN | 15 | 369 | 24.6 |
 | 8 | [Derrick Henry](https://starsofsabotage.com/player.html?id=00-0032764) | BAL | 15 | 361 | 24.1 |

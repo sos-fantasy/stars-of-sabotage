@@ -29,14 +29,14 @@ Projected Sabotage points for week 17 of 2026, if the player plays. The likely r
 | Jonathan Taylor | IND | CLE | 25.2 | 15 to 37 |
 | James Cook III | BUF | MIA | 24.9 | 15 to 37 |
 | Christian McCaffrey | SF | PHI | 24.5 | 15 to 37 |
-| Ashton Jeanty | LV | ARI | 23.9 | 15 to 37 |
+| Ashton Jeanty | LV | ARI | 24.0 | 15 to 37 |
 | Omarion Hampton | LAC | KC | 23.6 | 15 to 37 |
 
 ## Wide receivers
 
 | Player | Team | Opponent | Projected | Likely range |
 | --- | --- | --- | --- | --- |
-| Ja'Marr Chase | CIN | BAL | 14.1 | 5 to 22 |
+| Ja'Marr Chase | CIN | BAL | 14.2 | 5 to 22 |
 | Justin Jefferson | MIN | NYJ | 13.0 | 5 to 22 |
 | Jaxon Smith-Njigba | SEA | CAR | 12.6 | 5 to 22 |
 | Tetairoa McMillan | CAR | SEA | 11.7 | 5 to 22 |
