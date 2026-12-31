@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-wr-2026-12-16-ATL",
-  "title": "Falcons wide receiver targets by week 2026, Drake London 112 targets",
-  "description": "Drake London leads the Falcons wide receivers with 112 targets in 13 games. He had 12 targets in week 14, the team's last game. Falcons wide receivers, targets by week, 2026 season. Bye: week 11. Falcons depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=ATL",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-16-ATL.jpg",
-  "image_bytes": 160941,
-  "published": "2026-12-17T00:00:46+00:00"
- },
- {
   "id": "team-te-2026-12-16-ATL",
   "title": "Falcons tight end targets by week 2026, Kyle Pitts Sr. 60 targets",
   "description": "Kyle Pitts Sr. leads the Falcons tight ends with 60 targets in 13 games. He had 7 targets in week 14, the team's last game. Falcons tight ends, targets by week, 2026 season. Bye: week 11. Falcons depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-30-HOU.jpg",
   "image_bytes": 173256,
   "published": "2026-12-30T22:00:45+00:00"
+ },
+ {
+  "id": "team-wr-2026-12-30-HOU",
+  "title": "Texans wide receiver targets by week 2026, Nico Collins 96 targets",
+  "description": "Nico Collins leads the Texans wide receivers with 96 targets in 15 games. Marvin Harrison Jr. had 8 targets in week 16, the team's last game. Texans wide receivers, targets by week, 2026 season. Bye: week 8. Texans depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=HOU",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-wr-2026-12-30-HOU.jpg",
+  "image_bytes": 171978,
+  "published": "2026-12-31T00:00:58+00:00"
  }
 ]

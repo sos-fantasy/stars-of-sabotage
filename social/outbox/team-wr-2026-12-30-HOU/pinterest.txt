@@ -1,0 +1,6 @@
+{
+ "title": "Texans wide receiver targets by week 2026, Nico Collins 96 targets",
+ "description": "Nico Collins leads the Texans wide receivers with 96 targets in 15 games. Marvin Harrison Jr. had 8 targets in week 16, the team's last game. Texans wide receivers, targets by week, 2026 season. Bye: week 8. Texans depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=HOU",
+ "alt_text": "Line chart of Texans wide receivers targets by week. Nico Collins: 96 total, week 1 10, week 2 0, week 3 0, week 4 8, week 5 7, week 6 5, week 7 5, week 9 4, week 10 16, week 11 5, week 12 8, week 13 7, week 14 9, week 15 7, week 16 5; Marvin Harrison Jr.: 42 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 4, week 7 4, week 9 3, week 10 0, week 11 0, week 12 4, week 13 6, week 14 8, week 15 5, week 16 8; Xavier Hutchinson: 89 total, week 1 6, week 2 9, week 3 6, week 4 5, week 5 5, week 6 3, week 7 6, week 9 5, week 10 9, week 11 3, week 12 3, week 13 7, week 14 10, week 15 6, week 16 6; Tank Dell: 39 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 1, week 9 9, week 10 4, week 11 4, week 12 6, week 13 5, week 14 3, week 15 7, week 16 0."
+}
