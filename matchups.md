@@ -9,7 +9,7 @@ Projected Sabotage points for week 17 of 2026, if the player plays. The likely r
 | Kyle McCord | MIA | BUF | 69.3 | 27 to 88 |
 | Jacoby Brissett | BAL | CIN | 61.3 | 27 to 88 |
 | Justin Herbert | LAC | KC | 59.8 | 27 to 88 |
-| Anthony Richardson Sr. | IND | CLE | 59.3 | 27 to 88 |
+| Anthony Richardson Sr. | IND | CLE | 58.9 | 27 to 88 |
 | Cam Ward | TEN | PIT | 57.9 | 27 to 88 |
 | Baker Mayfield | TB | LA | 56.7 | 24 to 91 |
 | C.J. Stroud | HOU | GB | 56.0 | 24 to 91 |
@@ -26,7 +26,7 @@ Projected Sabotage points for week 17 of 2026, if the player plays. The likely r
 | Chuba Hubbard | CAR | SEA | 29.8 | 15 to 37 |
 | Bijan Robinson | ATL | NO | 27.8 | 15 to 37 |
 | Kenneth Walker III | KC | LAC | 27.6 | 15 to 37 |
-| Jonathan Taylor | IND | CLE | 25.3 | 15 to 37 |
+| Jonathan Taylor | IND | CLE | 25.2 | 15 to 37 |
 | James Cook III | BUF | MIA | 24.9 | 15 to 37 |
 | Christian McCaffrey | SF | PHI | 24.5 | 15 to 37 |
 | Ashton Jeanty | LV | ARI | 23.9 | 15 to 37 |
@@ -53,7 +53,7 @@ Projected Sabotage points for week 17 of 2026, if the player plays. The likely r
 | --- | --- | --- | --- | --- |
 | Brock Bowers | LV | ARI | 12.0 | 4 to 19 |
 | Trey McBride | ARI | LV | 11.1 | 4 to 19 |
-| Harold Fannin Jr. | CLE | IND | 10.7 | 4 to 19 |
+| Harold Fannin Jr. | CLE | IND | 10.8 | 4 to 19 |
 | Tyler Warren | IND | CLE | 10.3 | 4 to 19 |
 | Isaiah Likely | NYG | DAL | 10.2 | 4 to 19 |
 | Travis Kelce | KC | LAC | 9.6 | 4 to 19 |
