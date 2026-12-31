@@ -102,7 +102,7 @@ async function culprits(season, week) {
       .sort((a, b) => b.sabotage_pts - a.sabotage_pts || a.player_display_name.localeCompare(b.player_display_name)).slice(0, 5);
     if (!rows.length) return;
     box.innerHTML = `<h2>Week ${week} top five</h2><ol class="top5">${rows.map((r, i) =>
-      `<li><span class="rk">${i + 1}</span><span class="nm"><a class="plink" href="player.html?id=${encodeURIComponent(r.player_id)}&season=${season}">${esc(r.player_display_name)}</a>
+      `<li><span class="rk">${i + 1}</span><span class="nm"><a class="plink" href="player.html?id=${encodeURIComponent(r.player_id)}${season === meta.season ? "" : `&season=${season}`}">${esc(r.player_display_name)}</a>
         <small>${esc(r.position)} · ${esc(NICK[r.team] || r.team)} vs ${esc(r.opponent_team)}</small></span><span class="v">${r.sabotage_pts}</span></li>`).join("")}</ol>
       <p class="hint"><a href="./?season=${season}&from=${week}&to=${week}">Full week ${week} leaderboard</a></p>`;
   } catch (e) { /* no scores for that season: leave empty */ }
