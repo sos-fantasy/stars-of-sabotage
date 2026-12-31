@@ -15,7 +15,9 @@ META = {"season": 2026, "first_season": 1999, "latest_week": 2, "updated_at": "2
         "data_hash": "abc", "scoring_version": "2026.1", "weeks": [{"week": 1, "status": "final"}, {"week": 2, "status": "provisional"}]}
 P_COLS = ["season", "player_id", "player_display_name", "position", "team", "g", "sabotage_pts"]
 PLAYERS = [[2026, "00-0000001", "Low Passer", "QB", "ARI", 2, 101], [2026, "00-0000002", "High Passer", "QB", "ATL", 2, 1185],
-           [2026, "00-0000003", "Full Back", "FB", "SF", 1, 9], [2025, "00-0000004", "Old Season", "QB", "NE", 17, 999]]
+           [2026, "00-0000003", "Full Back", "FB", "SF", 1, 9], [2025, "00-0000004", "Old Season", "QB", "NE", 17, 999],
+           [2003, "00-0000005", "Two Halves", "RB", "NE", 9, 50], [2004, "00-0000005", "Two Halves", "RB", "NE", 7, 40],
+           [2004, "00-0000006", "One Short", "WR", "NE", 15, 60]]
 DEF = [[2026, "ARI", 2, 37, 49], [2026, "CHI", 2, 60, 63]]
 
 
@@ -44,8 +46,11 @@ def test_robots_and_sitemap(site):
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     locs = [e.text for e in ET.parse(site / "sitemap.xml").getroot().findall("s:url/s:loc", ns)]
     assert locs[0] == "https://starsofsabotage.com/" and "https://starsofsabotage.com/about.html" in locs
-    assert not any("callback" in u or "player.html" in u for u in locs)
-    for u in locs:
+    assert not any("callback" in u for u in locs) and len(locs) == len(set(locs))
+    # 1 to 3 played in 2026 (1 or 2 games each); 4 has 17 games; 5 has 9 + 7 = 16; 6 has 15, one short.
+    pages, players = [[u for u in locs if ("player.html" in u) == want] for want in (False, True)]
+    assert players == [f"https://starsofsabotage.com/player.html?id=00-000000{n}" for n in (1, 2, 3, 4, 5)]
+    for u in pages:
         assert (site / (u.removeprefix(agents.BASE) or "index.html")).exists()
 
 

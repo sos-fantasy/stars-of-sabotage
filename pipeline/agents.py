@@ -1,7 +1,7 @@
 """Files that help search engines and AI agents read the site.
 
     robots.txt     crawl rules, AI-use preferences, sitemap address
-    sitemap.xml    every page worth indexing
+    sitemap.xml    every page worth indexing, players included
     llms.txt       what the site is, its pages, and where the data files are
     <page>.md      Markdown copies, served when a client asks for text/markdown
     JSON-LD        organization, website, page and dataset records in each page's head
@@ -16,8 +16,10 @@ import json
 import re
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
 
 BASE = "https://starsofsabotage.com/"
+MIN_CAREER_GAMES = 16   # sitemap cutoff for players with no game this season (owner, December 30, 2026)
 EMAIL = "starsofsabotage@gmail.com"
 SOCIAL = ["https://www.instagram.com/starsofsabotage/", "https://www.facebook.com/starsofsabotage",
           "https://x.com/starsofsabotage", "https://www.pinterest.com/starsofsabotage/"]
@@ -127,10 +129,22 @@ Sitemap: {BASE}sitemap.xml
 """
 
 
-def sitemap(names, meta: dict | None = None) -> str:
+def sitemap_players(seasons, season: int | None) -> list[str]:
+    """Ids of the players worth a sitemap line: everyone with a game this season, plus
+    anyone with MIN_CAREER_GAMES or more since 1999. The rest keep their pages, unlisted."""
+    games = {}
+    for r in seasons:
+        games[r["player_id"]] = games.get(r["player_id"], 0) + r["g"]
+    current = {r["player_id"] for r in seasons if r["season"] == season}
+    return sorted(p for p, g in games.items() if p in current or g >= MIN_CAREER_GAMES)
+
+
+def sitemap(names, meta: dict | None = None, players=()) -> str:
     day = ((meta or {}).get("updated_at") or "")[:10]
     rows = "".join(f"  <url><loc>{escape(url(n))}</loc>{f'<lastmod>{day}</lastmod>' if day and PAGES[n][2] else ''}</url>\n"
                    for n in names)
+    # No lastmod on players: a build date would claim changes most of those pages did not have.
+    rows += "".join(f"  <url><loc>{BASE}player.html?id={quote(p)}</loc></url>\n" for p in players)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             f"{rows}</urlset>\n")
 
@@ -300,6 +314,11 @@ def write(out: Path, meta: dict | None) -> list[str]:
         except Exception as e:
             print(f"[agents] {md_name(n)} skipped: {e!r}")
     (out / "robots.txt").write_text(robots())
-    (out / "sitemap.xml").write_text(sitemap(names, meta))
+    try:
+        players = sitemap_players(_objs(read("player-seasons.json")), (meta or {}).get("season"))
+    except Exception as e:
+        players = []
+        print(f"[agents] sitemap players skipped: {e!r}")
+    (out / "sitemap.xml").write_text(sitemap(names, meta, players))
     (out / "llms.txt").write_text(llms(names, md, (meta or {}).get("season")))
     return md

@@ -542,7 +542,9 @@ function paintTray() {
 function rowLink(r) {
   const season = isAll() ? (state.rows === "season" ? r.season : null) : state.season;
   if (r.isDef) return `defenses.html?team=${r.team}${season ? `&season=${season}` : ""}`;
-  return `player.html?id=${encodeURIComponent(r.pid)}${isAll() && state.rows === "career" ? "&season=career" : season ? `&season=${season}` : ""}`;
+  // A player's page opens on his latest season, so current-season links use his main address.
+  const past = season && season !== DATA.meta?.season;
+  return `player.html?id=${encodeURIComponent(r.pid)}${isAll() && state.rows === "career" ? "&season=career" : past ? `&season=${season}` : ""}`;
 }
 
 function downloadCSV() {
