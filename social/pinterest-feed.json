@@ -1,14 +1,5 @@
 [
  {
-  "id": "team-rb-2026-12-17-NYG",
-  "title": "Giants running back carries by week 2026, Cam Skattebo 154 carries",
-  "description": "Cam Skattebo leads the Giants running backs with 154 carries in 13 games. He had 11 carries in week 14, the team's last game. Giants running backs, rushing attempts by week, 2026 season. Bye: week 8. Giants depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
-  "link": "https://starsofsabotage.com/depth.html?team=NYG",
-  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-17-NYG.jpg",
-  "image_bytes": 165967,
-  "published": "2026-12-17T22:00:52+00:00"
- },
- {
   "id": "team-wr-2026-12-17-NYG",
   "title": "Giants wide receiver targets by week 2026, Malik Nabers 118 targets",
   "description": "Malik Nabers leads the Giants wide receivers with 118 targets in 13 games. He had 9 targets in week 14, the team's last game. Giants wide receivers, targets by week, 2026 season. Bye: week 8. Giants depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
@@ -448,5 +439,14 @@
   "image": "https://starsofsabotage.com/assets/social/auto/team-te-2026-12-30-HOU.jpg",
   "image_bytes": 157859,
   "published": "2026-12-31T02:00:51+00:00"
+ },
+ {
+  "id": "team-rb-2026-12-31-TEN",
+  "title": "Titans running back carries by week 2026, Tony Pollard 282 carries",
+  "description": "Tony Pollard leads the Titans running backs with 282 carries in 15 games. He had 19 carries in week 16, the team's last game. Titans running backs, rushing attempts by week, 2026 season. Bye: week 9. Titans depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+  "link": "https://starsofsabotage.com/depth.html?team=TEN",
+  "image": "https://starsofsabotage.com/assets/social/auto/team-rb-2026-12-31-TEN.jpg",
+  "image_bytes": 165042,
+  "published": "2026-12-31T22:00:49+00:00"
  }
 ]
