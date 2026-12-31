@@ -1,0 +1,6 @@
+{
+ "title": "Ka'imi Fairbairn, Kicker of the Week for week 16 of 2026",
+ "description": "In a league that rewards misses, Ka'imi Fairbairn was a franchise player this week. Missed from 50 and 54. 24 points. Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/?season=2026&from=16&to=16",
+ "alt_text": "Stars of Sabotage Kicker of the Week card for week 16: Ka'imi Fairbairn, HOU. Missed field goals 2, 24 points. Total 24 kicking points."
+}
