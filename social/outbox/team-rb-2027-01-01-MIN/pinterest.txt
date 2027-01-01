@@ -1,0 +1,6 @@
+{
+ "title": "Vikings running back carries by week 2026, Aaron Jones Sr. 185 carries",
+ "description": "Aaron Jones Sr. leads the Vikings running backs with 185 carries in 15 games. He had 13 carries in week 16, the team's last game. Vikings running backs, rushing attempts by week, 2026 season. Bye: week 6. Vikings depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=MIN",
+ "alt_text": "Line chart of Vikings running backs rushing attempts by week. Aaron Jones Sr.: 185 total, week 1 12, week 2 23, week 3 17, week 4 20, week 5 25, week 7 8, week 8 5, week 9 5, week 10 11, week 11 8, week 12 9, week 13 11, week 14 10, week 15 8, week 16 13; Jordan Mason: 127 total, week 1 15, week 2 0, week 3 0, week 4 0, week 5 0, week 7 15, week 8 8, week 9 6, week 10 16, week 11 11, week 12 12, week 13 14, week 14 12, week 15 8, week 16 10; DeeJay Dallas: 4 total, week 1 0, week 2 2, week 3 1, week 4 0, week 5 0, week 7 0, week 8 1, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0; Demond Claiborne: 6 total, week 1 0, week 2 0, week 3 3, week 4 3, week 5 0, week 7 0, week 8 0, week 9 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0."
+}
