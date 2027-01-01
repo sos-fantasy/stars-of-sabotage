@@ -1,0 +1,6 @@
+{
+ "title": "Titans tight end targets by week 2026, Gunnar Helm 59 targets",
+ "description": "Gunnar Helm leads the Titans tight ends with 59 targets in 15 games. He had 4 targets in week 16, the team's last game. Titans tight ends, targets by week, 2026 season. Bye: week 9. Titans depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=TEN",
+ "alt_text": "Line chart of Titans tight ends targets by week. Gunnar Helm: 59 total, week 1 5, week 2 2, week 3 4, week 4 1, week 5 1, week 6 0, week 7 4, week 8 9, week 10 4, week 11 3, week 12 4, week 13 1, week 14 10, week 15 7, week 16 4; Daniel Bellinger: 30 total, week 1 1, week 2 1, week 3 2, week 4 1, week 5 2, week 6 2, week 7 2, week 8 4, week 10 3, week 11 1, week 12 2, week 13 4, week 14 2, week 15 2, week 16 1; Kylen Granson: 1 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 1, week 6 0, week 7 0, week 8 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0; David Martin-Robinson: 0 total, week 1 0, week 2 0, week 3 0, week 4 0, week 5 0, week 6 0, week 7 0, week 8 0, week 10 0, week 11 0, week 12 0, week 13 0, week 14 0, week 15 0, week 16 0."
+}
