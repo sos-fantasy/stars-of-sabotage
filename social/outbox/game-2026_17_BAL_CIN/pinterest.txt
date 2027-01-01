@@ -1,0 +1,6 @@
+{
+ "title": "Top 7 fantasy football saboteurs from Bengals 37, Ravens 30 (week 17)",
+ "description": "Nobody broke more things than Joe Burrow: 23 incompletions, 2 sacks and 1 carry, worth 57 points. Top 7 saboteurs from Bengals 37, Ravens 30 (week 17). Every player ranked by the plays that hurt his team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/",
+ "alt_text": "Stars of Sabotage card ranking the top 7 saboteurs from Bengals 37, Ravens 30 (week 17), with Sabotage points: 1. Joe Burrow CIN 57; 2. Jacoby Brissett BAL 54; 3. Ravens defense BAL 42; 4. Bengals defense CIN 35; 5. Ja'Marr Chase CIN 24; 6. Justice Hill BAL 22; 7. Derrick Henry BAL 18."
+}

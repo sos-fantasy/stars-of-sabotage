@@ -1,0 +1,54 @@
+{
+ "id": "game-2026_17_BAL_CIN",
+ "type": "game",
+ "season": 2026,
+ "week": 17,
+ "status": "in_progress",
+ "mode": "live",
+ "trim": 0,
+ "built": "2027-01-01T14:00:42+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "pts": 57
+  },
+  {
+   "rank": "2",
+   "name": "Jacoby Brissett",
+   "team": "BAL",
+   "pts": 54
+  },
+  {
+   "rank": "3",
+   "name": "Ravens defense",
+   "team": "BAL",
+   "pts": 42
+  },
+  {
+   "rank": "4",
+   "name": "Bengals defense",
+   "team": "CIN",
+   "pts": 35
+  },
+  {
+   "rank": "5",
+   "name": "Ja'Marr Chase",
+   "team": "CIN",
+   "pts": 24
+  },
+  {
+   "rank": "6",
+   "name": "Justice Hill",
+   "team": "BAL",
+   "pts": 22
+  },
+  {
+   "rank": "7",
+   "name": "Derrick Henry",
+   "team": "BAL",
+   "pts": 18
+  }
+ ]
+}
