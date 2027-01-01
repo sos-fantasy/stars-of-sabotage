@@ -1,6 +1,6 @@
 # Depth Charts
 
-Starters for week 17 of 2026, with injury status in parentheses. Generated 2026-12-31.
+Starters for week 17 of 2026, with injury status in parentheses. Generated 2027-01-01.
 
 | Team | QB | RB | WR | TE | K |
 | --- | --- | --- | --- | --- | --- |
