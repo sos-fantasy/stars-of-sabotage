@@ -1,0 +1,60 @@
+{
+ "id": "leaders-sat-2026-16",
+ "type": "leaders",
+ "season": 2026,
+ "week": 16,
+ "status": "final",
+ "mode": "live",
+ "trim": 0,
+ "built": "2027-01-02T18:00:42+00:00",
+ "rows": [
+  {
+   "rank": "1",
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "pts": 17
+  },
+  {
+   "rank": "2",
+   "name": "Matthew Stafford",
+   "team": "LA",
+   "pts": 15
+  },
+  {
+   "rank": "T-3",
+   "name": "Daniel Jones",
+   "team": "ATL",
+   "pts": 14
+  },
+  {
+   "rank": "T-3",
+   "name": "Josh Allen",
+   "team": "BUF",
+   "pts": 14
+  },
+  {
+   "rank": "T-3",
+   "name": "Justin Herbert",
+   "team": "LAC",
+   "pts": 14
+  },
+  {
+   "rank": "T-6",
+   "name": "Jacoby Brissett",
+   "team": "BAL",
+   "pts": 12
+  },
+  {
+   "rank": "T-6",
+   "name": "Jordan Love",
+   "team": "GB",
+   "pts": 12
+  },
+  {
+   "rank": "T-6",
+   "name": "Trevor Lawrence",
+   "team": "JAX",
+   "pts": 12
+  }
+ ]
+}
