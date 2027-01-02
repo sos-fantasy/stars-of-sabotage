@@ -1,0 +1,18 @@
+{
+ "id": "superstar-2026-16",
+ "type": "superstar",
+ "season": 2026,
+ "week": 16,
+ "status": "final",
+ "mode": "live",
+ "trim": 0,
+ "built": "2027-01-02T14:04:07+00:00",
+ "rows": [
+  {
+   "name": "Panthers defense",
+   "value": 528,
+   "stat": "points_allowed",
+   "scope": "season"
+  }
+ ]
+}
