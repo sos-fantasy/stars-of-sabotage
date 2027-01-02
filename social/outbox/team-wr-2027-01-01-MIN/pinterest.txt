@@ -1,0 +1,6 @@
+{
+ "title": "Vikings wide receiver targets by week 2026, Justin Jefferson 139 targets",
+ "description": "Justin Jefferson leads the Vikings wide receivers with 139 targets in 15 games. He had 10 targets in week 16, the team's last game. Vikings wide receivers, targets by week, 2026 season. Bye: week 6. Vikings depth chart, snap counts and fantasy football usage for every NFL team at starsofsabotage.com.",
+ "link": "https://starsofsabotage.com/depth.html?team=MIN",
+ "alt_text": "Line chart of Vikings wide receivers targets by week. Justin Jefferson: 139 total, week 1 9, week 2 6, week 3 2, week 4 0, week 5 7, week 7 7, week 8 9, week 9 11, week 10 13, week 11 9, week 12 13, week 13 19, week 14 14, week 15 10, week 16 10; Jordan Addison: 62 total, week 1 2, week 2 5, week 3 9, week 4 6, week 5 0, week 7 3, week 8 8, week 9 3, week 10 0, week 11 0, week 12 0, week 13 5, week 14 5, week 15 9, week 16 7; Myles Price: 25 total, week 1 0, week 2 1, week 3 0, week 4 2, week 5 4, week 7 0, week 8 0, week 9 4, week 10 4, week 11 2, week 12 2, week 13 0, week 14 0, week 15 5, week 16 1; Tai Felton: 30 total, week 1 0, week 2 0, week 3 2, week 4 1, week 5 3, week 7 1, week 8 0, week 9 0, week 10 5, week 11 12, week 12 1, week 13 3, week 14 0, week 15 1, week 16 1."
+}
